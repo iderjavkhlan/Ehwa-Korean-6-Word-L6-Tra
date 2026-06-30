@@ -1,0 +1,16 @@
+{
+  "name": "이화한국어 6급 제6과 어휘",
+  "short_name": "6급 6과",
+  "description": "이화한국어 6급 제6과 단어 학습 — 한국어 ↔ Монгол / English / 中文(繁) / Tiếng Việt, 발음 듣기 · 다크 모드 지원",
+  "lang": "mn",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f0f4f8",
+  "theme_color": "#ea580c",
+  "icons": [
+    { "src": "icon192.png", "type": "image/png", "sizes": "192x192", "purpose": "any maskable" },
+    { "src": "icon512.png", "type": "image/png", "sizes": "512x512", "purpose": "any maskable" }
+  ]
+}

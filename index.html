@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="UTF-8">
+<script>(function(){try{var t=localStorage.getItem('ewha6-theme')||'light';document.documentElement.setAttribute('data-theme',t);var l=localStorage.getItem('ewha6-lang')||'mn';document.documentElement.setAttribute('lang',l);}catch(e){}})();</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>이화한국어 6급 어휘 — 제6과</title>
+<meta name="theme-color" content="#ea580c">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="6급 어휘">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon180.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon192.png">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f0f4f8;--surf:#ffffff;--surf2:#f8fafc;--surf3:#edf2f7;
+  --brd:#d1dbe8;--brd2:#a0b4cc;
+  --acc:#2563eb;--acc2:#ea580c;--acc3:#dc2626;--acc4:#d97706;--acc5:#7c3aed;
+  --txt:#1e293b;--muted:#64748b;--muted2:#94a3b8;
+  --r:14px;--r2:10px;
+  --shadow:0 2px 8px rgba(0,0,0,0.08);--shadow2:0 4px 16px rgba(0,0,0,0.12);
+  --ok-bg:#f0fdf4;--ok-bd:#86efac;--no-bg:#fef2f2;--no-bd:#fca5a5;
+  --warn-bg:#fffbeb;--warn-bd:#fde68a;--hover-bg:#fff7ed;
+  --front-g1:#ffffff;--front-g2:#f0f6ff;--front-bd:#bdd4f0;
+  --back-g1:#f0fdf8;--back-g2:#e8f5f0;--back-bd:#a0dcc8;
+  --hl-bg:rgba(37,99,235,0.08);--pos-bg:#fff7ed;--pos-bd:#bdd4f0;
+}
+[data-theme="dark"]{
+  --bg:#0f172a;--surf:#1b2536;--surf2:#212d42;--surf3:#2a3850;
+  --brd:#334155;--brd2:#475569;
+  --acc:#4f8ff7;--acc2:#fb923c;--acc3:#f87171;--acc4:#fbbf24;--acc5:#a78bfa;
+  --txt:#e2e8f0;--muted:#94a3b8;--muted2:#64748b;
+  --shadow:0 2px 8px rgba(0,0,0,0.45);--shadow2:0 4px 16px rgba(0,0,0,0.55);
+  --ok-bg:#10301d;--ok-bd:#2f7d4f;--no-bg:#3a1620;--no-bd:#a14452;
+  --warn-bg:#382c10;--warn-bd:#9a7b2a;--hover-bg:#2a2a18;
+  --front-g1:#1b2536;--front-g2:#172339;--front-bd:#36568a;
+  --back-g1:#13261c;--back-g2:#13211a;--back-bd:#2c6b52;
+  --hl-bg:rgba(96,165,250,0.20);--pos-bg:#2a2a18;--pos-bd:#36568a;
+}
+.lang-sel{font-size:12px;padding:4px 6px;border:1.5px solid var(--brd);border-radius:10px;background:var(--surf);color:var(--txt);font-family:inherit;cursor:pointer;outline:none}
+.theme-btn{font-size:14px;line-height:1;padding:5px 9px;border:1.5px solid var(--brd);border-radius:10px;background:var(--surf);color:var(--txt);cursor:pointer}
+.theme-btn:hover,.lang-sel:hover{border-color:var(--brd2)}
+.prog-wrap{flex-wrap:wrap;justify-content:flex-end}
+
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{background:var(--bg);color:var(--txt);font-family:'Noto Sans KR',sans-serif;min-height:100vh;display:flex;flex-direction:column}
+.topbar{background:var(--surf);border-bottom:1px solid var(--brd);padding:12px 16px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:200;box-shadow:var(--shadow)}
+.logo{font-size:14px;font-weight:700;color:var(--acc)}
+.logo span{color:var(--muted);font-size:11px;font-weight:400;display:block;margin-top:1px}
+.prog-wrap{display:flex;align-items:center;gap:8px}
+.prog-txt{font-size:11px;color:var(--muted);white-space:nowrap}
+.pbar{width:72px;height:3px;background:var(--brd);border-radius:2px;overflow:hidden}
+.pfill{height:100%;background:var(--acc);border-radius:2px;transition:width .4s}
+.tabs{background:var(--surf);border-bottom:1px solid var(--brd);display:flex;overflow-x:auto;scrollbar-width:none;padding:0 8px}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex-shrink:0;padding:12px 14px;font-size:12px;font-weight:500;color:var(--muted);border:none;background:transparent;cursor:pointer;border-bottom:2px solid transparent;transition:all .2s;white-space:nowrap;font-family:inherit}
+.tab.on{color:var(--acc);border-bottom-color:var(--acc);font-weight:700}
+.stats{display:flex;background:var(--surf);border-bottom:1px solid var(--brd)}
+.st{flex:1;text-align:center;padding:9px 4px;border-right:1px solid var(--brd)}
+.st:last-child{border:none}
+.sn{font-size:17px;font-weight:700}
+.sl{font-size:10px;color:var(--muted);margin-top:1px}
+.main{flex:1;padding:16px;display:flex;flex-direction:column;align-items:center}
+/* FLASHCARD */
+#pg-card{width:100%;max-width:460px}
+.fc-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px;flex-wrap:wrap;gap:8px}
+.fc-cnt-wrap{display:flex;align-items:center;gap:6px}
+#fc-num-input{width:54px;padding:5px 8px;font-size:13px;font-weight:600;border:1.5px solid var(--brd);border-radius:8px;background:var(--surf2);color:var(--acc);font-family:inherit;text-align:center;outline:none;-moz-appearance:textfield;box-shadow:var(--shadow)}
+#fc-num-input::-webkit-outer-spin-button,#fc-num-input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+#fc-num-input:focus{border-color:var(--acc)}
+.fc-cnt{font-size:12px;color:var(--muted)}
+.fc-filters{display:flex;gap:5px;flex-wrap:wrap}
+.fc-set{font-size:11px;padding:5px 12px;border-radius:14px;border:1.5px solid var(--brd);background:var(--surf);color:var(--muted);font-family:inherit;cursor:pointer;transition:all .15s;font-weight:500}
+.fc-set.on{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:700}
+.fc-search-wrap{position:relative;width:100%;margin-bottom:14px}
+.fc-search{width:100%;padding:10px 36px 10px 14px;font-size:14px;border:1.5px solid var(--brd);border-radius:var(--r2);background:var(--surf);color:var(--txt);font-family:inherit;outline:none;box-shadow:var(--shadow)}
+.fc-search:focus{border-color:var(--acc)}
+.fc-search-clear{position:absolute;right:10px;top:50%;transform:translateY(-50%);border:none;background:transparent;color:var(--muted2);font-size:18px;cursor:pointer;line-height:1;padding:2px 6px;display:none}
+.fc-search-clear.on{display:block}
+.fc-empty-msg{text-align:center;padding:40px 20px;display:flex;flex-direction:column;align-items:center;gap:10px}
+.fc-empty-ico{font-size:48px}
+.fc-empty-txt{font-size:16px;font-weight:600;color:var(--muted)}
+.fc-empty-sub{font-size:12px;color:var(--muted2)}
+.scene{width:100%;perspective:1200px;margin-bottom:16px}
+.card{width:100%;min-height:320px;position:relative;transform-style:preserve-3d;transition:transform .5s cubic-bezier(.4,0,.2,1);cursor:pointer;border-radius:var(--r)}
+.card.flip{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;border-radius:var(--r);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px 20px;border:1.5px solid var(--brd);box-shadow:var(--shadow2)}
+.front{background:linear-gradient(145deg,var(--front-g1),var(--front-g2));border-color:var(--front-bd)}
+.back{background:linear-gradient(145deg,var(--back-g1),var(--back-g2));border-color:var(--back-bd);transform:rotateY(180deg)}
+.fc-hint{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.1em;margin-bottom:14px;font-weight:600}
+.fc-word{font-family:'Noto Serif KR',serif;font-size:34px;font-weight:600;color:var(--acc);text-align:center;line-height:1.3;margin-bottom:6px}
+.fc-pos{font-size:12px;color:var(--muted);margin-bottom:4px}
+.spk{border:none;background:transparent;cursor:pointer;font-size:14px;line-height:1;padding:3px 5px;border-radius:7px;color:var(--acc);transition:background .15s;vertical-align:middle}
+.spk:hover{background:var(--surf3)}
+.spk:active{transform:scale(.9)}
+.spk-lg{font-size:22px;padding:6px 10px;border:1.5px solid var(--brd);background:var(--surf);box-shadow:var(--shadow);margin-top:10px}
+.spk-lg:hover{background:var(--hover-bg);border-color:var(--acc)}
+.fill-spk{font-size:12px;font-weight:600;border:1.5px solid var(--brd);background:var(--surf2);padding:7px 12px;border-radius:8px;margin-bottom:10px}
+.fill-spk:hover{background:var(--hover-bg);border-color:var(--acc)}
+.fc-tap{font-size:11px;color:var(--muted2);margin-top:18px}
+.bk-mong{font-size:19px;font-weight:700;color:var(--acc2);text-align:center;margin-bottom:10px;line-height:1.4}
+.bk-hanja{font-size:12px;color:var(--muted);margin-bottom:8px;text-align:left;line-height:2;padding:8px 12px;background:var(--surf3);border-radius:8px;width:100%;border:1px solid var(--brd)}
+.bk-kdef{font-size:12px;color:var(--acc);text-align:center;margin-bottom:8px;font-weight:500}
+.bk-ex{font-size:12px;color:var(--muted);text-align:left;line-height:1.0;border-top:1px solid var(--brd);padding-top:10px;margin-top:6px;width:100%;display:flex;flex-direction:column;gap:8px}
+.ex-sent-item{display:flex;gap:7px;align-items:flex-start;font-style:italic;line-height:1.65}
+.ex-sent-num{font-size:10px;font-weight:700;color:var(--acc4);flex-shrink:0;margin-top:3px;letter-spacing:.03em}
+.ex-sent-txt{font-size:12px;color:var(--muted);line-height:1.65}
+.ex-sent-txt .hl{color:var(--acc);font-weight:700;font-style:normal;background:var(--hl-bg);padding:1px 3px;border-radius:3px}
+.fc-btns{display:flex;gap:10px;width:100%;justify-content:center;margin-bottom:12px}
+.ab{flex:1;max-width:130px;padding:12px;border-radius:var(--r2);border:none;font-size:13px;font-weight:700;font-family:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px;transition:all .15s;box-shadow:var(--shadow)}
+.ab:active{transform:scale(.96)}
+.ab sub{font-size:10px;opacity:.7;font-weight:400}
+.a-no{background:var(--no-bg);color:var(--acc3);border:1.5px solid var(--no-bd)}
+.a-sk{background:var(--surf2);color:var(--muted);border:1.5px solid var(--brd);max-width:72px}
+.a-ok{background:var(--ok-bg);color:var(--acc2);border:1.5px solid var(--ok-bd)}
+.fc-nav{display:flex;gap:8px;justify-content:center}
+.nb{padding:8px 18px;border-radius:8px;border:1.5px solid var(--brd);background:var(--surf);color:var(--txt);font-size:12px;font-family:inherit;cursor:pointer;transition:all .15s;font-weight:500;box-shadow:var(--shadow)}
+.nb:hover{background:var(--surf3);border-color:var(--brd2)}
+.nb:disabled{opacity:.35;cursor:default}
+/* MC QUIZ */
+#pg-quiz{width:100%;max-width:460px}
+.qpbar{width:100%;height:4px;background:var(--brd);border-radius:2px;margin-bottom:14px;overflow:hidden}
+.qpfill{height:100%;background:var(--acc5);border-radius:2px;transition:width .3s}
+.qbox{background:var(--surf);border:1.5px solid var(--brd);border-radius:var(--r);padding:20px;margin-bottom:12px;text-align:center;box-shadow:var(--shadow)}
+.qlbl{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.1em;margin-bottom:10px;font-weight:600}
+.qword{font-family:'Noto Serif KR',serif;font-size:26px;font-weight:600;color:var(--acc);margin-bottom:4px;line-height:1.35}
+.qpos{font-size:12px;color:var(--muted)}
+.qopts{display:flex;flex-direction:column;gap:8px}
+.qopt{padding:13px 16px;border-radius:var(--r2);border:1.5px solid var(--brd);background:var(--surf);color:var(--txt);font-size:13px;font-family:inherit;cursor:pointer;text-align:left;transition:all .15s;line-height:1.4;box-shadow:var(--shadow)}
+.qopt:hover:not(:disabled){border-color:var(--acc);background:var(--hover-bg)}
+.qopt.ok{background:var(--ok-bg);border-color:var(--acc2);color:var(--acc2);font-weight:600}
+.qopt.no{background:var(--no-bg);border-color:var(--acc3);color:var(--acc3)}
+.qopt:disabled{cursor:default}
+.qexpl{margin-top:10px;padding:12px;background:var(--surf2);border-radius:10px;font-size:11px;color:var(--muted);line-height:1.7;display:none;border:1px solid var(--brd)}
+.qexpl.on{display:block}
+.qnext{margin-top:12px;width:100%;padding:12px;border-radius:var(--r2);background:var(--acc);border:none;color:#fff;font-size:14px;font-weight:700;font-family:inherit;cursor:pointer;display:none;box-shadow:var(--shadow)}
+.qnext.on{display:block}
+/* FILL QUIZ */
+#pg-fill{width:100%;max-width:520px}
+.fill-prow{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+.fill-ptxt{font-size:12px;color:var(--muted)}
+.fill-score{font-size:12px;color:var(--acc2);font-weight:700}
+.fill-q{background:var(--surf);border:1.5px solid var(--brd);border-radius:var(--r);padding:18px;margin-bottom:12px;box-shadow:var(--shadow)}
+.fill-meta{display:flex;align-items:center;gap:6px;margin-bottom:12px;flex-wrap:wrap}
+.fill-pos{font-size:11px;color:var(--acc);padding:3px 9px;border-radius:10px;border:1.5px solid var(--pos-bd);background:var(--pos-bg);font-weight:600}
+.fill-cat-badge{font-size:11px;color:var(--acc4);padding:3px 9px;border-radius:10px;border:1.5px solid var(--warn-bd);background:var(--warn-bg);font-weight:500}
+.fill-num{font-size:11px;color:var(--muted);margin-left:auto}
+.fill-sent{font-size:14px;line-height:2;color:var(--txt);margin-bottom:14px;word-break:keep-all}
+.fill-sent .blank{display:inline-block;min-width:70px;padding:2px 10px;border-bottom:2.5px solid var(--acc);color:var(--acc);font-weight:700;border-radius:4px 4px 0 0;transition:all .2s}
+.fill-sent .blank.rev{border-color:var(--acc2);color:var(--acc2);background:var(--ok-bg)}
+.fill-choices{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}
+.fill-ch{padding:10px 12px;border-radius:var(--r2);border:1.5px solid var(--brd);background:var(--surf2);color:var(--txt);font-size:12px;font-family:inherit;cursor:pointer;text-align:center;transition:all .15s;line-height:1.4;font-weight:500}
+.fill-ch:hover:not(:disabled){border-color:var(--acc);background:var(--hover-bg)}
+.fill-ch.ok{background:var(--ok-bg);border-color:var(--acc2);color:var(--acc2);font-weight:700}
+.fill-ch.no{background:var(--no-bg);border-color:var(--acc3);color:var(--acc3)}
+.fill-ch:disabled{cursor:default}
+.fill-hint{font-size:11px;color:var(--muted);padding:9px 12px;background:var(--surf2);border-radius:8px;margin-bottom:8px;line-height:1.65;display:none;border:1px solid var(--brd)}
+.fill-hint.on{display:block}
+.fill-nav{display:flex;gap:8px}
+.btn-hint{flex:1;padding:11px;border-radius:var(--r2);background:var(--surf2);color:var(--muted);border:1.5px solid var(--brd);font-size:12px;font-family:inherit;cursor:pointer;font-weight:500}
+.btn-hint:hover{background:var(--surf3)}
+.btn-fnext{flex:1;padding:11px;border-radius:var(--r2);background:var(--acc);color:#fff;border:none;font-size:13px;font-weight:700;font-family:inherit;cursor:pointer;display:none;box-shadow:var(--shadow)}
+.btn-fnext.on{display:block}
+.fill-restart{width:100%;padding:12px;border-radius:var(--r2);background:var(--surf2);color:var(--txt);border:1.5px solid var(--brd);font-size:13px;font-family:inherit;cursor:pointer;margin-top:10px;display:none;font-weight:500}
+.fill-restart.on{display:block}
+/* LIST */
+#pg-list{width:100%;max-width:520px}
+.srch{width:100%;padding:10px 14px;font-size:14px;border:1.5px solid var(--brd);border-radius:var(--r2);background:var(--surf);color:var(--txt);font-family:inherit;margin-bottom:10px;outline:none;box-shadow:var(--shadow)}
+.srch:focus{border-color:var(--acc)}
+.frow{display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap}
+.fb{padding:5px 12px;border-radius:14px;border:1.5px solid var(--brd);background:var(--surf);color:var(--muted);font-size:11px;font-family:inherit;cursor:pointer;transition:all .15s;font-weight:500}
+.fb.on{background:var(--acc);color:#fff;border-color:var(--acc);font-weight:700}
+.wlist{display:flex;flex-direction:column;gap:7px}
+.wi{background:var(--surf);border:1.5px solid var(--brd);border-radius:var(--r);overflow:hidden;transition:all .15s;box-shadow:var(--shadow)}
+.wi:hover{border-color:var(--brd2)}
+.wi.known{border-left:4px solid var(--acc2)}
+.wi.unknown{border-left:4px solid var(--acc3)}
+.wi-head{display:flex;align-items:flex-start;gap:10px;padding:12px 14px;cursor:pointer}
+.wi-wc{min-width:90px;flex-shrink:0}
+.wi-word{font-family:'Noto Serif KR',serif;font-size:15px;font-weight:600;color:var(--acc);line-height:1.35}
+.wi-pos{font-size:10px;color:var(--muted);margin-top:2px;font-weight:500}
+.wi-ic{flex:1}
+.wi-mong{font-size:13px;color:var(--acc2);font-weight:600;line-height:1.4}
+.wi-kdef{font-size:11px;color:var(--muted);margin-top:2px}
+.wi-st{width:22px;height:22px;border-radius:50%;border:1.5px solid var(--brd);display:flex;align-items:center;justify-content:center;font-size:11px;flex-shrink:0;margin-top:2px;cursor:pointer;transition:all .15s;font-weight:700}
+.wi-st.known{background:var(--ok-bg);border-color:var(--acc2);color:var(--acc2)}
+.wi-st.unknown{background:var(--no-bg);border-color:var(--acc3);color:var(--acc3)}
+.wi-body{display:none;padding:0 14px 14px}
+.wi.open .wi-body{display:block}
+.wi-hanja{font-size:12px;color:var(--muted);margin-bottom:10px;line-height:2;padding:9px 12px;background:var(--surf2);border-radius:8px;border:1px solid var(--brd)}
+.ex-list{display:flex;flex-direction:column;gap:7px}
+.ex-item{background:var(--surf2);border-radius:8px;padding:10px 12px;border-left:3px solid var(--acc4)}
+.ex-num{font-size:10px;color:var(--acc4);font-weight:700;margin-bottom:4px;text-transform:uppercase;letter-spacing:.05em}
+.ex-sent{font-size:12px;color:var(--txt);line-height:1.7}
+/* DONE */
+.done{display:none;flex-direction:column;align-items:center;padding:40px 20px;text-align:center;gap:14px;width:100%}
+.done.on{display:flex}
+.done-ico{font-size:60px}
+.done-t{font-size:22px;font-weight:700;color:var(--acc2)}
+.done-s{font-size:13px;color:var(--muted);line-height:1.6;max-width:320px}
+.done-btn{padding:12px 32px;border-radius:var(--r2);background:var(--acc);border:none;color:#fff;font-size:14px;font-weight:700;font-family:inherit;cursor:pointer;box-shadow:var(--shadow)}
+.hidden{display:none!important}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div><div class="logo">이화한국어 6급 제6과<span id="subtitle" data-i18n="subtitle">77 үг · 231 жишээ өгүүлбэр · 6급 어휘</span></div></div>
+  <div class="prog-wrap">
+    <select id="langSel" class="lang-sel" onchange="setLang(this.value)" aria-label="Language"><option value="mn">🇲🇳 МН</option><option value="en">🇬🇧 EN</option><option value="zh">🇹🇼 中</option><option value="vi">🇻🇳 VI</option></select>
+    <button id="themeBtn" class="theme-btn" onclick="toggleTheme()" aria-label="Theme">🌙</button>
+    <button id="installBtn" data-i18n="install" onclick="doInstall()" style="display:none;align-items:center;gap:3px;font-size:11px;font-weight:700;color:#fff;background:var(--acc);border:none;border-radius:12px;padding:5px 10px;cursor:pointer;font-family:inherit">⬇ Суулгах</button>
+    <span class="prog-txt" id="prog-txt">0/77</span><div class="pbar"><div class="pfill" id="pfill" style="width:0%"></div></div>
+  </div>
+</div>
+<div class="tabs">
+  <button class="tab on" data-i18n="tab_card" onclick="goTab('card',this)">🃏 Карт</button>
+  <button class="tab" data-i18n="tab_quiz" onclick="goTab('quiz',this)">📝 MC тест</button>
+  <button class="tab" data-i18n="tab_fill" onclick="goTab('fill',this)">✍️ TOPIK тест</button>
+  <button class="tab" data-i18n="tab_list" onclick="goTab('list',this)">📋 Жагсаалт</button>
+</div>
+<div class="stats">
+  <div class="st"><div class="sn" style="color:var(--acc)" id="s-all">77</div><div class="sl" data-i18n="stat_all">Нийт</div></div>
+  <div class="st"><div class="sn" style="color:var(--acc2)" id="s-kn">0</div><div class="sl" data-i18n="stat_known">Мэдэх</div></div>
+  <div class="st"><div class="sn" style="color:var(--acc3)" id="s-uk">0</div><div class="sl" data-i18n="stat_unknown">Мэдэхгүй</div></div>
+  <div class="st"><div class="sn" style="color:var(--acc4)" id="s-pct">0%</div><div class="sl" data-i18n="stat_progress">Явц</div></div>
+</div>
+<div class="main">
+<!-- CARD -->
+<div id="pg-card">
+  <div class="fc-top">
+    <div class="fc-cnt-wrap">
+      <input type="number" id="fc-num-input" min="1" placeholder="1" oninput="jumpToCard(this.value)">
+      <span class="fc-cnt" id="fc-cnt">/ 77</span>
+    </div>
+    <div class="fc-filters">
+      <button class="fc-set on" data-i18n="filter_all" onclick="setDeck('all',this)">Бүгд</button>
+      <button class="fc-set" onclick="setDeck('s1',this)">어휘 ①</button>
+      <button class="fc-set" onclick="setDeck('s2',this)">어휘 ②</button>
+      <button class="fc-set" data-i18n="filter_unknown" onclick="setDeck('uk',this)">Мэдэхгүй</button>
+    </div>
+  </div>
+  <div class="fc-search-wrap">
+    <input class="fc-search" type="text" id="fc-search" data-i18n-ph="card_search_ph" placeholder="🔍 Карт дотроос үг хайх... (예: 발효, 국보, аялал...)" oninput="fcSearch(this.value)">
+    <button class="fc-search-clear" id="fc-search-clear" onclick="clearFcSearch()">✕</button>
+  </div>
+  <div id="fc-empty" class="fc-empty-msg" style="display:none">
+    <div class="fc-empty-ico">📭</div>
+    <div class="fc-empty-txt" id="fc-empty-txt">Үг олдсонгүй</div>
+    <div class="fc-empty-sub" data-i18n="card_empty_sub">Шүүлтүүр эсвэл хайлтаа өөрчилнө үү</div>
+  </div>
+  <div class="scene"><div class="card" id="fc-card" onclick="flipCard()">
+    <div class="face front"><div class="fc-hint" data-i18n="front_hint">Солонгос үг</div><div class="fc-word" id="fc-w"></div><div class="fc-pos" id="fc-p"></div><button class="spk spk-lg" id="fc-spk" onclick="speakWord(event)" aria-label="дуудлага сонсох">🔊</button><div class="fc-tap" data-i18n="tap_flip">👆 дарж орчуулга харах</div></div>
+    <div class="face back"><div class="fc-hint" data-i18n="back_hint">Орчуулга</div><div class="bk-mong" id="bk-m"></div><div class="bk-hanja" id="bk-h"></div><div class="bk-kdef" id="bk-k"></div><div class="bk-ex" id="bk-e"></div></div>
+  </div></div>
+  <div class="fc-btns" id="fc-btns" style="display:none">
+    <button class="ab a-no" onclick="markFC(false)">✗<sub data-i18n="btn_no">Мэдэхгүй</sub></button>
+    <button class="ab a-sk" onclick="nextFC()">→<sub data-i18n="btn_skip">Алгасах</sub></button>
+    <button class="ab a-ok" onclick="markFC(true)">✓<sub data-i18n="btn_yes">Мэдэх</sub></button>
+  </div>
+  <div class="fc-nav" id="fc-nav">
+    <button class="nb" id="fc-prev" data-i18n="nav_prev" onclick="prevFC()">‹ Өмнөх</button>
+    <button class="nb" data-i18n="nav_shuffle" onclick="shuffleFC()">⇄ Холих</button>
+    <button class="nb" id="fc-next" data-i18n="nav_next" onclick="nextFC()">Дараах ›</button>
+  </div>
+  <div class="done" id="fc-done"><div class="done-ico">🎉</div><div class="done-t" data-i18n="done_card">Дууслаа!</div><div class="done-s" id="fc-done-s"></div><button class="done-btn" data-i18n="restart" onclick="restartFC()">Дахин эхлэх</button></div>
+</div>
+<!-- MC QUIZ -->
+<div id="pg-quiz" class="hidden">
+  <div class="qpbar"><div class="qpfill" id="qpf" style="width:0%"></div></div>
+  <div class="qbox" id="qbox"><div class="qlbl" data-i18n="quiz_prompt">Монгол орчуулгыг сонго</div><div class="qword" id="q-w"></div><div class="qpos" id="q-p"></div><button class="spk spk-lg" onclick="speakQWord(event)" aria-label="дуудлага сонсох">🔊</button></div>
+  <div class="qopts" id="q-opts"></div>
+  <div class="qexpl" id="q-expl"></div>
+  <button class="qnext" id="q-next" onclick="qNext()">Дараах →</button>
+  <div class="done" id="q-done"><div class="done-ico">🏆</div><div class="done-t" data-i18n="done_quiz">MC тест дууслаа!</div><div class="done-s" id="q-done-s"></div><button class="done-btn" data-i18n="retry_quiz" onclick="startQ()">Дахин тест өгөх</button></div>
+</div>
+<!-- FILL QUIZ -->
+<div id="pg-fill" class="hidden">
+  <div class="fill-prow"><span class="fill-ptxt" id="fill-ptxt">1 / 30</span><span class="fill-score" id="fill-sc">✓ 0 / 0</span></div>
+  <div class="fill-q" id="fill-q">
+    <div class="fill-meta" id="fill-meta"></div>
+    <button class="spk fill-spk" onclick="speakFillSent(event)" aria-label="өгүүлбэр сонсох" data-i18n="fill_listen">🔊 Өгүүлбэр сонсох</button>
+    <div class="fill-sent" id="fill-sent"></div>
+    <div class="fill-choices" id="fill-ch"></div>
+    <div class="fill-hint" id="fill-hint"></div>
+    <div class="fill-nav">
+      <button class="btn-hint" data-i18n="fill_hint_btn" onclick="showHint()">💡 Тайлбар харах</button>
+      <button class="btn-fnext" id="fill-next" data-i18n="fill_next" onclick="nextFill()" style="display:none">Дараах →</button>
+    </div>
+  </div>
+  <button class="fill-restart" id="fill-restart" data-i18n="fill_restart" onclick="startFill()">🔄 Дахин эхлэх</button>
+  <div class="done" id="fill-done"><div class="done-ico">🌟</div><div class="done-t" data-i18n="done_fill">TOPIK тест дууслаа!</div><div class="done-s" id="fill-done-s"></div><button class="done-btn" data-i18n="retry_quiz" onclick="startFill()">Дахин тест өгөх</button></div>
+</div>
+<!-- LIST -->
+<div id="pg-list" class="hidden">
+  <input class="srch" type="text" data-i18n-ph="list_search_ph" placeholder="Үг хайх... (예: 발효, 국보, аялал...)" oninput="onSrch(this.value)">
+  <div class="frow">
+    <button class="fb on" data-i18n="list_filter_all" onclick="listFilt('all',this)">Бүгд (77)</button>
+    <button class="fb" data-i18n="list_filter_known" onclick="listFilt('known',this)">Мэдэх</button>
+    <button class="fb" data-i18n="list_filter_unknown" onclick="listFilt('unknown',this)">Мэдэхгүй</button>
+    <button class="fb" data-i18n="list_filter_new" onclick="listFilt('new',this)">Шинэ</button>
+    <button class="fb" onclick="listFilt('s1',this)">어휘 ①</button>
+    <button class="fb" onclick="listFilt('s2',this)">어휘 ②</button>
+  </div>
+  <div class="wlist" id="wlist"></div>
+  <button onclick="resetProgress()" style="width:100%;margin-top:16px;padding:11px;border-radius:var(--r2);background:var(--surf2);color:var(--acc3);border:1.5px solid var(--no-bd);font-size:12px;font-family:inherit;font-weight:600;cursor:pointer" data-i18n="reset_btn">🗑 Бүх дэвшлийг цэвэрлэх</button>
+</div>
+</div>
+<script>
+const VOCAB=[{"word": "본전", "pos": "(명사)", "hanja": "本(근본 본)=үндсэн\n錢(돈 전)=мөнгө", "mongolian": "үндсэн хөрөнгө, анхны мөнгө (ашиг алдагдалгүй)", "korean_def": "장사나 사업에 처음 들인 돈", "example": "본전이라도 건지려고 서둘러 팔았다.", "set": 3}, {"word": "회수하다", "pos": "(동사)", "hanja": "回(돌 회)=эргэх\n收(거둘 수)=хураах", "mongolian": "эргүүлэн авах, буцаан цуглуулах", "korean_def": "빌려주거나 내준 것을 도로 거두어들이다", "example": "회사는 불량 제품을 전부 회수했다.", "set": 3}, {"word": "주택 마련 적금", "pos": "(명사)", "hanja": "住(살 주)=амьдрах\n宅(집 택)=байшин\n積(쌓을 적)=хуримтлуулах\n金(쇠 금)=мөнгө", "mongolian": "орон сууц авах зорилгот хадгаламж", "korean_def": "집을 사기 위해 정기적으로 붓는 저축", "example": "그는 주택 마련 적금을 매달 꾸준히 넣고 있다.", "set": 3}, {"word": "대폭", "pos": "(부사)", "hanja": "大(클 대)=их\n幅(폭 폭)=өргөн", "mongolian": "ихээхэн хэмжээгээр, эрс", "korean_def": "큰 폭으로, 많이", "example": "회사는 임금을 대폭 올렸다.", "set": 3}, {"word": "인상되다", "pos": "(동사)", "hanja": "引(끌 인)=татах\n上(위 상)=дээш", "mongolian": "(үнэ, цалин) нэмэгдэх, өсөх", "korean_def": "가격이나 등급 등이 위로 올라가다", "example": "다음 달부터 버스 요금이 인상된다.", "set": 3}, {"word": "영업", "pos": "(명사)", "hanja": "營(경영할 영)=удирдах\n業(업 업)=бизнес", "mongolian": "үйл ажиллагаа, борлуулалт, бизнес", "korean_def": "이익을 얻기 위해 하는 사업 활동", "example": "그 가게는 밤늦게까지 영업을 한다.", "set": 3}, {"word": "실적", "pos": "(명사)", "hanja": "實(열매 실)=бодит\n績(길쌈 적)=амжилт", "mongolian": "бодит үр дүн, гүйцэтгэл, ажлын амжилт", "korean_def": "실제로 이룬 업적이나 성과", "example": "이번 분기 영업 실적이 좋아졌다.", "set": 3}, {"word": "성과급", "pos": "(명사)", "hanja": "成(이룰 성)=бүтээх\n果(열매 과)=үр дүн\n給(줄 급)=цалин", "mongolian": "үр дүнгийн урамшуулал, гүйцэтгэлийн нэмэгдэл", "korean_def": "일의 성과에 따라 더 주는 돈", "example": "직원들은 좋은 실적으로 성과급을 받았다.", "set": 3}, {"word": "창업하다", "pos": "(동사)", "hanja": "創(비롯할 창)=эхлүүлэх\n業(업 업)=бизнес", "mongolian": "бизнес эхлүүлэх, аж ахуй байгуулах", "korean_def": "새로 사업을 시작하다", "example": "그는 작은 카페를 창업했다.", "set": 3}, {"word": "여윳돈", "pos": "(명사)", "hanja": "고유어", "mongolian": "илүүдэл мөнгө, чөлөөт мөнгө", "korean_def": "쓰고 남아 여유가 있는 돈", "example": "여윳돈이 생기면 저축을 한다.", "set": 3}, {"word": "목돈", "pos": "(명사)", "hanja": "고유어", "mongolian": "бөөн мөнгө, том дүнгийн мөнгө", "korean_def": "한꺼번에 모인 비교적 큰돈", "example": "적금을 들어 목돈을 마련했다.", "set": 3}, {"word": "의사", "pos": "(명사)", "hanja": "意(뜻 의)=санаа\n思(생각 사)=бодол  ※'의사(醫師, эмч)'와 다른 단어", "mongolian": "санаа зорилго, хүсэл (хийх гэсэн санаа)", "korean_def": "무엇을 하려는 생각이나 마음", "example": "그는 회사를 그만둘 의사를 밝혔다.", "set": 3}, {"word": "추첨하다", "pos": "(동사)", "hanja": "抽(뽑을 추)=сугалах\n籤(제비 첨)=сугалаа", "mongolian": "сугалаа татах, шавга татах", "korean_def": "제비를 뽑아 결정하다", "example": "당첨자를 공정하게 추첨했다.", "set": 3}, {"word": "재방문", "pos": "(명사)", "hanja": "再(두 재)=дахин\n訪(찾을 방)=зочлох\n問(물을 문)=асуух", "mongolian": "дахин зочлох, дахин ирэх", "korean_def": "다시 찾아옴", "example": "서비스가 좋아 재방문이 잦은 식당이다.", "set": 3}, {"word": "용이하다", "pos": "(형용사)", "hanja": "容(얼굴 용)=агуулах\n易(쉬울 이)=амар", "mongolian": "амар хялбар, дөхөм", "korean_def": "어렵지 않고 하기 쉽다", "example": "사용법이 간단해서 접근이 용이하다.", "set": 3}, {"word": "상징성", "pos": "(명사)", "hanja": "象(코끼리 상)=дүрс\n徵(부를 징)=тэмдэг\n性(성품 성)=шинж", "mongolian": "бэлгэдлийн чанар, бэлгэдлийн утга", "korean_def": "어떤 것을 대표해 나타내는 성질", "example": "이 건물은 도시의 상징성을 지닌다.", "set": 3}, {"word": "다수", "pos": "(명사)", "hanja": "多(많을 다)=олон\n數(셈 수)=тоо", "mongolian": "олонх, олон тоо", "korean_def": "수가 많음. 많은 수", "example": "다수의 의견을 존중해야 한다.", "set": 3}, {"word": "소수", "pos": "(명사)", "hanja": "少(적을 소)=цөөн\n數(셈 수)=тоо", "mongolian": "цөөнх, цөөн тоо", "korean_def": "적은 수", "example": "소수의 의견도 귀 기울여야 한다.", "set": 3}, {"word": "원가", "pos": "(명사)", "hanja": "原(근원 원)=үндэс\n價(값 가)=үнэ", "mongolian": "өртөг, анхны үнэ", "korean_def": "물건을 만드는 데 든 본디의 값", "example": "재료비가 올라 원가가 상승했다.", "set": 3}, {"word": "인건비", "pos": "(명사)", "hanja": "人(사람 인)=хүн\n件(물건 건)=зүйл\n費(쓸 비)=зардал", "mongolian": "цалин хөлсний зардал, хөдөлмөрийн зардал", "korean_def": "사람을 쓰는 데 드는 비용", "example": "인건비 부담으로 직원을 줄였다.", "set": 3}, {"word": "복리 후생", "pos": "(명사)", "hanja": "福(복 복)=хишиг\n利(이로울 리)=ашиг\n厚(두터울 후)=өтгөн\n生(날 생)=амьдрал", "mongolian": "ажилчдын халамж, нийгмийн хангамж", "korean_def": "직원의 생활을 돕기 위한 여러 혜택", "example": "그 회사는 복리 후생이 잘 갖춰져 있다.", "set": 3}, {"word": "변두리", "pos": "(명사)", "hanja": "고유어", "mongolian": "захын хороолол, хот захын зах хязгаар", "korean_def": "도시의 중심에서 멀리 떨어진 가장자리", "example": "그는 도시 변두리의 작은 집에 산다.", "set": 3}, {"word": "원재료", "pos": "(명사)", "hanja": "原(근원 원)=үндэс\n材(재목 재)=материал\n料(헤아릴 료)=түүхий эд", "mongolian": "түүхий эд, анхдагч материал", "korean_def": "물건을 만드는 데 바탕이 되는 재료", "example": "원재료 값이 올라 제품 가격도 올랐다.", "set": 3}, {"word": "임대료", "pos": "(명사)", "hanja": "賃(품삯 임)=хөлс\n貸(빌릴 대)=түрээслэх\n料(헤아릴 료)=төлбөр", "mongolian": "түрээсийн төлбөр", "korean_def": "건물이나 땅을 빌린 값으로 내는 돈", "example": "가게 임대료가 부담스럽게 올랐다.", "set": 3}, {"word": "실직하다", "pos": "(동사)", "hanja": "失(잃을 실)=алдах\n職(직분 직)=ажил", "mongolian": "ажилгүй болох, ажлаа алдах", "korean_def": "직장을 잃다", "example": "그는 갑작스럽게 실직하여 생활이 어려워졌다.", "set": 3}, {"word": "대박", "pos": "(명사)", "hanja": "고유어", "mongolian": "асар амжилт, том хожил", "korean_def": "어떤 일이 크게 잘되어 큰 이익을 봄", "example": "그 가게는 개업하자마자 대박이 났다.", "set": 3}, {"word": "소매", "pos": "(명사)", "hanja": "小(작을 소)=жижиг\n賣(팔 매)=худалдах", "mongolian": "жижиглэн худалдаа", "korean_def": "물건을 낱개로 직접 소비자에게 파는 일", "example": "이 제품은 소매로도 살 수 있다.", "set": 3}, {"word": "도매", "pos": "(명사)", "hanja": "都(도읍 도)=бөөн\n賣(팔 매)=худалдах", "mongolian": "бөөний худалдаа", "korean_def": "물건을 한꺼번에 많이 파는 일", "example": "도매로 사면 훨씬 저렴하다.", "set": 3}, {"word": "원산지", "pos": "(명사)", "hanja": "原(근원 원)=үндэс\n産(낳을 산)=үйлдвэрлэх\n地(땅 지)=газар", "mongolian": "гарал үүслийн газар, үйлдвэрлэсэн газар", "korean_def": "물건이 처음 생산된 곳", "example": "농산물의 원산지를 꼭 확인한다.", "set": 3}, {"word": "직거래", "pos": "(명사)", "hanja": "直(곧을 직)=шууд\n去(갈 거)=явах\n來(올 래)=ирэх", "mongolian": "шууд худалдаа, зуучгүй арилжаа", "korean_def": "중간 상인을 거치지 않고 직접 사고팖", "example": "농민과 직거래로 신선한 채소를 산다.", "set": 3}, {"word": "사업체", "pos": "(명사)", "hanja": "事(일 사)=хэрэг\n業(업 업)=бизнес\n體(몸 체)=байгууллага", "mongolian": "аж ахуйн нэгж, пүүс байгууллага", "korean_def": "사업을 하는 회사나 조직", "example": "그는 작은 사업체를 운영한다.", "set": 3}, {"word": "각오", "pos": "(명사)", "hanja": "覺(깨달을 각)=ухаарах\n悟(깨달을 오)=ойлгох", "mongolian": "бэлэн байх шийдвэр, зориг, бэлтгэл", "korean_def": "어려움을 이겨 내겠다는 마음의 준비", "example": "그는 굳은 각오로 일을 시작했다.", "set": 3}, {"word": "매진하다", "pos": "(동사)", "hanja": "邁(갈 매)=урагшлах\n進(나아갈 진)=ахих", "mongolian": "бүх хүчээ зориулж зүтгэх, урагшлах", "korean_def": "어떤 일에 온 힘을 다해 나아가다", "example": "그는 연구에 밤낮없이 매진했다.", "set": 3}, {"word": "노화", "pos": "(명사)", "hanja": "老(늙을 로)=хөгших\n化(될 화)=болох", "mongolian": "хөгшрөлт, насжилт, муудах", "korean_def": "나이가 들면서 몸이나 기능이 쇠해지는 일", "example": "규칙적인 운동은 노화를 늦춘다.", "set": 3}, {"word": "탁월하다", "pos": "(형용사)", "hanja": "卓(높을 탁)=өндөр\n越(넘을 월)=давах", "mongolian": "онцгой давуу, гойд гарамгай", "korean_def": "남보다 두드러지게 뛰어나다", "example": "그는 사업 수완이 탁월하다.", "set": 3}, {"word": "잠재력", "pos": "(명사)", "hanja": "潛(잠길 잠)=далд\n在(있을 재)=байх\n力(힘 력)=хүч", "mongolian": "далд боломж, нөөц хүч, потенциал", "korean_def": "겉으로 드러나지 않은 속에 숨은 힘", "example": "그 선수는 큰 잠재력을 지니고 있다.", "set": 3}, {"word": "창출하다", "pos": "(동사)", "hanja": "創(비롯할 창)=үүсгэх\n出(날 출)=гаргах", "mongolian": "бий болгох, шинээр бүтээж гаргах", "korean_def": "전에 없던 것을 처음으로 만들어 내다", "example": "새로운 일자리를 창출하는 정책이 중요하다.", "set": 3}, {"word": "점유율", "pos": "(명사)", "hanja": "占(차지할 점)=эзлэх\n有(있을 유)=байх\n率(비율 율)=хувь", "mongolian": "эзлэх хувь, зах зээлийн хувь", "korean_def": "전체 가운데 차지하는 비율", "example": "그 회사의 시장 점유율이 1위이다.", "set": 3}, {"word": "발목을 잡다", "pos": "(관용구)", "hanja": "고유어 (관용구)", "mongolian": "хөлийн шагайнаас барих — саад болох, хойш татах", "korean_def": "어떤 일이 잘되지 못하게 방해하거나 막다", "example": "과거의 실수가 그의 발목을 잡았다.", "set": 4}, {"word": "지점", "pos": "(명사)", "hanja": "支(지탱할 지)=салаа\n店(가게 점)=дэлгүүр", "mongolian": "салбар (дэлгүүр, банк г.м.)", "korean_def": "본점에서 갈라져 나온 가게나 사무소", "example": "회사는 전국에 여러 지점을 두고 있다.", "set": 4}, {"word": "궁극적", "pos": "(명사)", "hanja": "窮(다할 궁)=эцэс\n極(다할 극)=хязгаар\n的(과녁 적)=шинж", "mongolian": "эцсийн, гол төгсгөлийн", "korean_def": "더는 갈 수 없는 마지막에 이르는 것", "example": "궁극적인 목표는 모두의 행복이다.", "set": 4}, {"word": "증대시키다", "pos": "(동사)", "hanja": "增(더할 증)=нэмэх\n大(클 대)=их", "mongolian": "нэмэгдүүлэх, өсгөх, ихэсгэх", "korean_def": "양이나 정도를 더 크게 늘리다", "example": "회사는 생산성을 증대시키는 방안을 찾고 있다.", "set": 4}, {"word": "탐색", "pos": "(명사)", "hanja": "探(찾을 탐)=хайх\n索(찾을 색)=эрэх", "mongolian": "эрэл хайгуул, судлан тандах", "korean_def": "드러나지 않은 것을 찾아 살핌", "example": "새로운 시장을 탐색하는 중이다.", "set": 4}, {"word": "수월하다", "pos": "(형용사)", "hanja": "고유어", "mongolian": "амар хялбар, төвөггүй", "korean_def": "까다롭거나 힘들지 않아 하기 쉽다", "example": "길이 뚫려서 이동이 한결 수월해졌다.", "set": 4}, {"word": "절감", "pos": "(명사)", "hanja": "節(마디 절)=хэмнэх\n減(덜 감)=хорогдуулах", "mongolian": "хэмнэлт, бууруулалт (зардал)", "korean_def": "아끼어 줄임", "example": "비용 절감을 위해 노력하고 있다.", "set": 4}, {"word": "식재료", "pos": "(명사)", "hanja": "食(밥 식)=хоол\n材(재목 재)=материал\n料(헤아릴 료)=орц", "mongolian": "хүнсний түүхий эд, хоолны орц", "korean_def": "음식을 만드는 데 쓰는 재료", "example": "신선한 식재료로 요리를 만든다.", "set": 4}, {"word": "거머리", "pos": "(명사)", "hanja": "고유어", "mongolian": "хануур хорхой; (зүйрлэл) наалдсан/ховдог хүн", "korean_def": "피를 빠는 벌레; (비유) 끈질기게 괴롭히는 사람", "example": "거머리가 다리에 달라붙었다.", "set": 4}, {"word": "의약품", "pos": "(명사)", "hanja": "醫(의원 의)=анагаах\n藥(약 약)=эм\n品(물건 품)=бараа", "mongolian": "эм тариа, эмийн бүтээгдэхүүн", "korean_def": "병을 치료하거나 예방하는 약", "example": "의약품은 약사의 안내에 따라 사야 한다.", "set": 4}, {"word": "경품", "pos": "(명사)", "hanja": "景(볕 경)=байдал\n品(물건 품)=бараа", "mongolian": "бэлэг (худалдан авалтын), сугалааны шагнал", "korean_def": "손님을 끌기 위해 곁들여 주는 상품", "example": "행사장에서 다양한 경품을 나눠 줬다.", "set": 4}, {"word": "약관", "pos": "(명사)", "hanja": "約(맺을 약)=гэрээ\n款(항목 관)=зүйл заалт  ※원래 목록의 '악관'을 '약관'으로 추정", "mongolian": "гэрээний нөхцөл, журмын заалт", "korean_def": "계약의 내용을 미리 정해 놓은 조항", "example": "가입 전에 약관을 꼼꼼히 읽어야 한다.", "set": 4}, {"word": "개정", "pos": "(명사)", "hanja": "改(고칠 개)=засах\n正(바를 정)=зөв", "mongolian": "засвар, өөрчлөлт (хууль/журам)", "korean_def": "이미 정해진 것을 고쳐 바르게 함", "example": "법률 개정이 곧 이루어질 예정이다.", "set": 4}, {"word": "등을 돌리다", "pos": "(관용구)", "hanja": "고유어 (관용구)", "mongolian": "нуруугаа эргүүлэх — нүүр буруулах, орхих", "korean_def": "관계를 끊거나 외면하다", "example": "친구마저 그에게 등을 돌리고 떠났다.", "set": 4}, {"word": "상호", "pos": "(명사)", "hanja": "商(장사 상)=наймаа\n號(이름 호)=нэр  ※'상호(相互, харилцан)'와 다른 단어", "mongolian": "пүүсийн нэр, худалдааны нэр", "korean_def": "가게나 회사의 이름", "example": "새 가게의 상호를 무엇으로 할지 고민했다.", "set": 4}, {"word": "업종", "pos": "(명사)", "hanja": "業(업 업)=бизнес\n種(씨 종)=төрөл", "mongolian": "бизнесийн төрөл, салбар", "korean_def": "사업이나 영업의 종류", "example": "요즘 인기 있는 업종을 알아보고 있다.", "set": 4}, {"word": "건전하다", "pos": "(형용사)", "hanja": "健(굳셀 건)=эрүүл\n全(온전할 전)=бүрэн", "mongolian": "эрүүл саруул, зөв төлөв (бодол, нийгэм)", "korean_def": "생각이나 상태가 바르고 탈이 없다", "example": "건전한 소비 습관을 기르는 것이 좋다.", "set": 4}, {"word": "견주다", "pos": "(동사)", "hanja": "고유어", "mongolian": "харьцуулах, зэрэгцүүлэх", "korean_def": "둘 이상의 것을 서로 대어 보다", "example": "다른 제품과 견주어 보아도 품질이 뛰어나다.", "set": 4}, {"word": "접전", "pos": "(명사)", "hanja": "接(이을 접)=ойртох\n戰(싸움 전)=тулаан", "mongolian": "ширүүн өрсөлдөөн, тэнцүү тэмцэл", "korean_def": "우열을 가리기 힘든 치열한 싸움", "example": "두 팀의 접전 끝에 승부가 갈렸다.", "set": 4}, {"word": "한 치", "pos": "(명사)", "hanja": "고유어 (한 치 ≈ 3cm, '아주 조금'의 뜻)", "mongolian": "нэг ч ширхэг, өчүүхэн төдий (огт)", "korean_def": "아주 조금. 매우 적은 정도", "example": "그는 한 치의 양보도 없이 맞섰다.", "set": 4}, {"word": "팽팽하다", "pos": "(형용사)", "hanja": "고유어", "mongolian": "чанга татсан; (хүч) тэнцүү, ширүүн өрсөлдөөнтэй", "korean_def": "양쪽의 힘이 서로 비슷하여 맞서다", "example": "두 팀의 경기는 끝까지 팽팽하게 이어졌다.", "set": 4}, {"word": "당선되다", "pos": "(동사)", "hanja": "當(마땅 당)=онох\n選(가릴 선)=сонгох", "mongolian": "сонгогдох, шалгарах (сонгууль/уралдаанд)", "korean_def": "선거나 심사에서 뽑히다", "example": "그는 시장에 당선되어 큰 기대를 받았다.", "set": 4}, {"word": "손색", "pos": "(명사)", "hanja": "遜(겸손할 손)=дутах\n色(빛 색)=өнгө", "mongolian": "дутагдал, дорддол ('손색이 없다'=огт дутахгүй)", "korean_def": "다른 것과 비교하여 못한 점", "example": "그의 작품은 명작과 견주어도 손색이 없다.", "set": 4}, {"word": "손에 땀을 쥐다", "pos": "(관용구)", "hanja": "고유어 (관용구)", "mongolian": "гартаа хөлс атгах — амь шохорхон ширтэх, түгшин харах", "korean_def": "아슬아슬하여 마음이 몹시 긴장되다", "example": "관중들은 손에 땀을 쥐고 경기를 지켜봤다.", "set": 4}, {"word": "골대", "pos": "(명사)", "hanja": "고유어 (골+대)", "mongolian": "хаалганы шон, голын хүрээ", "korean_def": "축구나 농구 등에서 골을 이루는 기둥", "example": "공이 골대를 맞고 튕겨 나왔다.", "set": 4}, {"word": "환호성을 지르다", "pos": "(관용구)", "hanja": "고유어 (관용구)", "mongolian": "баярын хашгираан тавих, бахдан хашгирах", "korean_def": "기뻐서 크게 소리를 지르다", "example": "골이 들어가자 관중이 환호성을 지르며 일어섰다.", "set": 4}, {"word": "예년", "pos": "(명사)", "hanja": "例(법식 례)=жишиг\n年(해 년)=жил", "mongolian": "ердийн жил, жил бүрийн дундаж", "korean_def": "보통의 해. 여느 해", "example": "올해는 예년보다 비가 많이 왔다.", "set": 4}, {"word": "고공 행진", "pos": "(명사)", "hanja": "高(높을 고)=өндөр\n空(빌 공)=агаар\n行(다닐 행)=явах\n進(나아갈 진)=ахих", "mongolian": "тэнгэр баганадсан өсөлт, өндөрт өгсөх (үнэ)", "korean_def": "물가나 수치가 높은 수준을 계속 유지함", "example": "물가가 고공 행진을 계속하고 있다.", "set": 4}, {"word": "무릎을 꿇다", "pos": "(관용구)", "hanja": "고유어 (관용구)", "mongolian": "өвдөг сөгдөх — бууж өгөх, ялагдах", "korean_def": "굴복하거나 항복하다", "example": "강팀도 결국 무릎을 꿇고 말았다.", "set": 4}, {"word": "순위를 다투다", "pos": "(관용구)", "hanja": "고유어 (관용구)", "mongolian": "байр эзлэхээр өрсөлдөх, эрэмбэлэлд тэмцэлдэх", "korean_def": "등수를 두고 치열하게 경쟁하다", "example": "두 선수가 1위 순위를 다투고 있다.", "set": 4}, {"word": "승패를 가르다", "pos": "(관용구)", "hanja": "고유어 (관용구)", "mongolian": "ялалт ялагдлыг тодорхойлох/шийдэх", "korean_def": "이기고 지는 것을 결정하다", "example": "마지막 한 골이 승패를 가르고 말았다.", "set": 4}, {"word": "어깨를 견주다", "pos": "(관용구)", "hanja": "고유어 (관용구)", "mongolian": "мөр зэрэгцэх, эн тэнцэх", "korean_def": "서로 비슷한 위치에서 맞서거나 비교되다", "example": "그 기업은 세계적 회사와 어깨를 견주게 되었다.", "set": 4}, {"word": "접전을 벌이다", "pos": "(관용구)", "hanja": "고유어 (관용구)", "mongolian": "ширүүн тулаан/өрсөлдөөн өрнүүлэх", "korean_def": "우열을 가리기 힘든 치열한 경쟁을 하다", "example": "두 팀이 막판까지 접전을 벌이고 있다.", "set": 4}, {"word": "금상첨화", "pos": "(사자성어)", "hanja": "錦(비단 금)=торго\n上(위 상)=дээр\n添(더할 첨)=нэмэх\n花(꽃 화)=цэцэг", "mongolian": "торгон дээр цэцэг нэмэх — сайн дээр улам сайжрах", "korean_def": "좋은 일에 또 좋은 일이 더해짐", "example": "맛도 좋고 값도 싸니 금상첨화이다.", "set": 4}, {"word": "일확천금", "pos": "(사자성어)", "hanja": "一(한 일)=нэг\n攫(움킬 확)=шүүрэх\n千(일천 천)=мянга\n金(쇠 금)=алт", "mongolian": "нэг дор асар их баялаг олох", "korean_def": "단번에 큰돈을 얻음", "example": "일확천금을 노리다가 큰 빚을 졌다.", "set": 4}, {"word": "천정부지", "pos": "(사자성어)", "hanja": "天(하늘 천)=тэнгэр\n井(우물 정)=тааз\n不(아니 불)=үгүй\n知(알 지)=мэдэх", "mongolian": "тааз мэдэхгүй өсөх — тэнгэр баганадан өсөх (үнэ)", "korean_def": "물가 등이 한없이 높이 오름", "example": "집값이 천정부지로 치솟았다.", "set": 4}, {"word": "견물생심", "pos": "(사자성어)", "hanja": "見(볼 견)=харах\n物(물건 물)=эд зүйл\n生(날 생)=төрөх\n心(마음 심)=сэтгэл", "mongolian": "юм харвал авах сэтгэл төрөх", "korean_def": "물건을 보면 갖고 싶은 욕심이 생김", "example": "견물생심이라고 막상 보니 사고 싶어졌다.", "set": 4}, {"word": "다다익선", "pos": "(사자성어)", "hanja": "多(많을 다)=олон\n多(많을 다)=олон\n益(더할 익)=улам\n善(착할 선)=сайн", "mongolian": "их байх тусам сайн", "korean_def": "많으면 많을수록 더 좋음", "example": "경험은 다다익선이라 많을수록 좋다.", "set": 4}, {"word": "소탐대실", "pos": "(사자성어)", "hanja": "小(작을 소)=жижиг\n貪(탐낼 탐)=шунах\n大(클 대)=их\n失(잃을 실)=алдах", "mongolian": "бага зүйлд шунаж их зүйлээ алдах", "korean_def": "작은 것을 욕심내다 큰 것을 잃음", "example": "눈앞의 이익만 좇다 소탐대실하고 말았다.", "set": 4}];
+const SENTS={"본전": ["본전이라도 건지려고 서둘러 팔았다.", "도박으로 본전도 못 찾고 다 잃었다.", "적어도 본전은 회수해야 손해가 없다."], "회수하다": ["회사는 불량 제품을 전부 회수했다.", "빌려준 돈을 회수하는 데 시간이 걸렸다.", "투자금을 회수하여 손실을 줄였다."], "주택 마련 적금": ["그는 주택 마련 적금을 매달 꾸준히 넣고 있다.", "주택 마련 적금 덕분에 내 집 마련의 꿈을 이뤘다.", "월급의 일부를 주택 마련 적금으로 모은다."], "대폭": ["회사는 임금을 대폭 올렸다.", "정책이 대폭 수정되었다.", "가격을 대폭 낮춰 손님을 끌었다."], "인상되다": ["다음 달부터 버스 요금이 인상된다.", "원가가 오르면서 제품 가격이 인상되었다.", "최저임금이 인상되어 노동자들이 환영했다."], "영업": ["그 가게는 밤늦게까지 영업을 한다.", "영업 실적이 꾸준히 늘고 있다.", "새 지점이 오늘부터 영업을 시작했다."], "실적": ["이번 분기 영업 실적이 좋아졌다.", "그는 뛰어난 실적으로 승진했다.", "실적이 부진해 대책이 필요하다."], "성과급": ["직원들은 좋은 실적으로 성과급을 받았다.", "성과급 제도가 직원들의 의욕을 높였다.", "올해는 성과급이 작년보다 늘었다."], "창업하다": ["그는 작은 카페를 창업했다.", "청년들이 창업하는 사례가 늘고 있다.", "창업한 지 일 년 만에 큰 성공을 거두었다."], "여윳돈": ["여윳돈이 생기면 저축을 한다.", "여윳돈으로 작은 투자를 시작했다.", "여윳돈이 없어 여행을 미뤘다."], "목돈": ["적금을 들어 목돈을 마련했다.", "목돈이 들어가는 일이라 신중해야 한다.", "그는 목돈을 모아 집을 샀다."], "의사": ["그는 회사를 그만둘 의사를 밝혔다.", "양측은 협력할 의사가 있음을 확인했다.", "본인의 의사를 분명히 말해야 한다."], "추첨하다": ["당첨자를 공정하게 추첨했다.", "경품은 추첨하여 나눠 줄 예정이다.", "번호를 추첨하는 행사가 열렸다."], "재방문": ["서비스가 좋아 재방문이 잦은 식당이다.", "재방문 고객에게 할인을 제공한다.", "만족한 손님은 재방문으로 이어진다."], "용이하다": ["사용법이 간단해서 접근이 용이하다.", "교통이 편리해 이동이 용이한 위치이다.", "자료가 잘 정리되어 검색이 용이하게 되었다."], "상징성": ["이 건물은 도시의 상징성을 지닌다.", "그 행사는 큰 상징성을 가진다.", "색깔에도 나름의 상징성이 담겨 있다."], "다수": ["다수의 의견을 존중해야 한다.", "회의에서 다수가 그 안에 찬성했다.", "다수를 차지한 쪽이 결정권을 가진다."], "소수": ["소수의 의견도 귀 기울여야 한다.", "반대한 사람은 소수에 불과했다.", "소수를 배려하는 사회가 성숙한 사회다."], "원가": ["재료비가 올라 원가가 상승했다.", "원가를 낮춰야 이익이 늘어난다.", "판매가는 원가에 이윤을 더해 정한다."], "인건비": ["인건비 부담으로 직원을 줄였다.", "인건비가 전체 비용의 큰 부분을 차지한다.", "자동화로 인건비를 절감했다."], "복리 후생": ["그 회사는 복리 후생이 잘 갖춰져 있다.", "좋은 복리 후생 덕분에 직원 만족도가 높다.", "복리 후생을 강화해 인재를 붙잡았다."], "변두리": ["그는 도시 변두리의 작은 집에 산다.", "변두리에는 아직 빈터가 많다.", "임대료가 싼 변두리로 가게를 옮겼다."], "원재료": ["원재료 값이 올라 제품 가격도 올랐다.", "신선한 원재료로 음식을 만든다.", "원재료를 안정적으로 공급받는 것이 중요하다."], "임대료": ["가게 임대료가 부담스럽게 올랐다.", "매달 임대료를 제때 낸다.", "임대료가 싼 곳을 찾아 이사했다."], "실직하다": ["그는 갑작스럽게 실직하여 생활이 어려워졌다.", "실직한 사람들을 돕는 제도가 마련되었다.", "경기가 나빠지자 실직하는 사람이 늘었다."], "대박": ["그 가게는 개업하자마자 대박이 났다.", "신제품이 대박을 터뜨렸다.", "작은 가게가 대박을 꿈꾸며 시작됐다."], "소매": ["이 제품은 소매로도 살 수 있다.", "소매 가격이 도매가보다 비싸다.", "그는 소매업을 오래 해 왔다."], "도매": ["도매로 사면 훨씬 저렴하다.", "그는 채소를 도매로 떼어 온다.", "도매 시장은 새벽부터 붐빈다."], "원산지": ["농산물의 원산지를 꼭 확인한다.", "이 커피의 원산지는 에티오피아이다.", "원산지 표시는 법으로 정해져 있다."], "직거래": ["농민과 직거래로 신선한 채소를 산다.", "중간 상인을 거치지 않는 직거래가 늘었다.", "직거래는 값이 싸고 믿을 만하다."], "사업체": ["그는 작은 사업체를 운영한다.", "여러 사업체가 한 건물에 모여 있다.", "사업체를 키워 직원을 더 뽑았다."], "각오": ["그는 굳은 각오로 일을 시작했다.", "실패해도 다시 일어설 각오가 되어 있다.", "각오를 단단히 하고 도전했다."], "매진하다": ["그는 연구에 밤낮없이 매진했다.", "목표 달성을 위해 매진하는 자세가 필요하다.", "선수들은 우승을 위해 훈련에 매진하고 있다."], "노화": ["규칙적인 운동은 노화를 늦춘다.", "피부 노화를 막는 방법을 찾는다.", "기계도 시간이 지나면 노화가 진행된다."], "탁월하다": ["그는 사업 수완이 탁월하다.", "탁월한 능력으로 회사를 키웠다.", "그녀의 판단력은 정말 탁월하다."], "잠재력": ["그 선수는 큰 잠재력을 지니고 있다.", "시장의 잠재력을 높이 평가했다.", "잠재력을 끌어내는 교육이 필요하다."], "창출하다": ["새로운 일자리를 창출하는 정책이 중요하다.", "회사는 큰 이익을 창출했다.", "가치를 창출하는 기업이 살아남는다."], "점유율": ["그 회사의 시장 점유율이 1위이다.", "점유율을 높이려고 가격을 낮췄다.", "신제품이 빠르게 점유율을 늘렸다."], "발목을 잡다": ["과거의 실수가 그의 발목을 잡았다.", "자금 부족이 사업의 발목을 잡고 있다.", "사소한 문제가 끝내 발목을 잡는 일이 많다."], "지점": ["회사는 전국에 여러 지점을 두고 있다.", "새 지점이 시내에 문을 열었다.", "가까운 지점에서 상담을 받았다."], "궁극적": ["궁극적인 목표는 모두의 행복이다.", "궁극적으로 우리는 같은 곳을 향한다.", "궁극적 해결책을 찾아야 한다."], "증대시키다": ["회사는 생산성을 증대시키는 방안을 찾고 있다.", "수출을 늘려 수익을 증대시키고자 노력했다.", "광고가 매출을 증대시키는 데 큰 역할을 했다."], "탐색": ["새로운 시장을 탐색하는 중이다.", "정보 탐색에 많은 시간을 쏟았다.", "가능성을 탐색하기 위한 조사가 진행됐다."], "수월하다": ["길이 뚫려서 이동이 한결 수월해졌다.", "미리 준비하니 일 처리가 수월하다.", "좋은 도구 덕분에 작업이 수월하게 진행됐다."], "절감": ["비용 절감을 위해 노력하고 있다.", "에너지 절감 효과가 뚜렷했다.", "원가 절감으로 가격 경쟁력을 갖췄다."], "식재료": ["신선한 식재료로 요리를 만든다.", "식재료 값이 올라 외식비도 올랐다.", "남은 식재료로 간단한 음식을 했다."], "거머리": ["거머리가 다리에 달라붙었다.", "그는 거머리처럼 돈을 뜯어 갔다.", "빚이 거머리같이 그를 따라다녔다."], "의약품": ["의약품은 약사의 안내에 따라 사야 한다.", "이 의약품은 처방전이 필요하다.", "의약품을 안전하게 보관해야 한다."], "경품": ["행사장에서 다양한 경품을 나눠 줬다.", "경품에 당첨되어 기분이 좋았다.", "경품 행사로 손님이 몰렸다."], "약관": ["가입 전에 약관을 꼼꼼히 읽어야 한다.", "약관에 동의해야 서비스를 쓸 수 있다.", "회사는 불리한 약관을 개정했다."], "개정": ["법률 개정이 곧 이루어질 예정이다.", "규정 개정으로 절차가 간단해졌다.", "약관 개정 사항을 고객에게 알렸다."], "등을 돌리다": ["친구마저 그에게 등을 돌리고 떠났다.", "소비자들이 그 브랜드에 등을 돌리는 추세이다.", "그는 모두에게 등을 돌리며 혼자가 되었다."], "상호": ["새 가게의 상호를 무엇으로 할지 고민했다.", "상호를 등록해야 사업을 시작할 수 있다.", "그 식당은 상호를 바꾼 뒤 손님이 늘었다."], "업종": ["요즘 인기 있는 업종을 알아보고 있다.", "같은 업종끼리 경쟁이 치열하다.", "그는 전혀 다른 업종으로 사업을 바꿨다."], "건전하다": ["건전한 소비 습관을 기르는 것이 좋다.", "그는 건전한 가치관을 가진 청년이다.", "건전하게 운영되는 기업이 오래간다."], "견주다": ["다른 제품과 견주어 보아도 품질이 뛰어나다.", "그의 실력은 전문가와 견주어도 손색이 없다.", "두 작품을 견주고 나서야 차이를 알았다."], "접전": ["두 팀의 접전 끝에 승부가 갈렸다.", "선거는 막판까지 접전이었다.", "손에 땀을 쥐는 접전이 펼쳐졌다."], "한 치": ["그는 한 치의 양보도 없이 맞섰다.", "한 치 앞도 보이지 않는 안갯속이었다.", "두 팀은 한 치의 물러섬도 없이 싸웠다."], "팽팽하다": ["두 팀의 경기는 끝까지 팽팽하게 이어졌다.", "양측의 의견이 팽팽하여 합의가 어려웠다.", "팽팽한 긴장감 속에서 회의가 진행됐다."], "당선되다": ["그는 시장에 당선되어 큰 기대를 받았다.", "공모전에서 그의 작품이 당선되었다.", "당선된 후보가 소감을 밝혔다."], "손색": ["그의 작품은 명작과 견주어도 손색이 없다.", "국산품도 외제에 손색이 없다.", "신인이지만 베테랑에 손색없는 실력이다."], "손에 땀을 쥐다": ["관중들은 손에 땀을 쥐고 경기를 지켜봤다.", "손에 땀을 쥐는 명승부가 펼쳐졌다.", "결과를 기다리며 손에 땀을 쥐게 되었다."], "골대": ["공이 골대를 맞고 튕겨 나왔다.", "골대 앞에서 아쉽게 골을 놓쳤다.", "슛이 골대를 살짝 빗나갔다."], "환호성을 지르다": ["골이 들어가자 관중이 환호성을 지르며 일어섰다.", "우승 소식에 모두가 환호성을 지르고 기뻐했다.", "사람들은 환호성을 지르기 시작했다."], "예년": ["올해는 예년보다 비가 많이 왔다.", "예년과 비슷한 수준의 수확을 거뒀다.", "기온이 예년에 비해 높은 편이다."], "고공 행진": ["물가가 고공 행진을 계속하고 있다.", "기름값이 고공 행진을 멈추지 않는다.", "부동산 가격이 고공 행진을 이어 갔다."], "무릎을 꿇다": ["강팀도 결국 무릎을 꿇고 말았다.", "그는 끝까지 싸웠지만 무릎을 꿇었다.", "어떤 어려움에도 무릎을 꿇지 않았다."], "순위를 다투다": ["두 선수가 1위 순위를 다투고 있다.", "막판까지 순위를 다투는 치열한 경쟁이었다.", "여러 팀이 상위 순위를 다투며 접전을 펼쳤다."], "승패를 가르다": ["마지막 한 골이 승패를 가르고 말았다.", "작은 실수가 승패를 가르는 경우가 많다.", "연장전이 결국 승패를 가르며 끝났다."], "어깨를 견주다": ["그 기업은 세계적 회사와 어깨를 견주게 되었다.", "신생 팀이 강팀과 어깨를 견주며 선전했다.", "이제는 선진국과 어깨를 견주는 수준이다."], "접전을 벌이다": ["두 팀이 막판까지 접전을 벌이고 있다.", "손에 땀을 쥐는 접전을 벌이는 경기였다.", "후보들이 치열한 접전을 벌이며 표를 모았다."], "금상첨화": ["맛도 좋고 값도 싸니 금상첨화이다.", "경치도 좋은데 날씨까지 맑으니 금상첨화였다.", "실력에 운까지 따르니 그야말로 금상첨화다."], "일확천금": ["일확천금을 노리다가 큰 빚을 졌다.", "일확천금의 꿈은 헛된 경우가 많다.", "그는 일확천금을 바라며 도박에 빠졌다."], "천정부지": ["집값이 천정부지로 치솟았다.", "기름값이 천정부지로 올라 부담이 크다.", "물가가 천정부지인 시대이다."], "견물생심": ["견물생심이라고 막상 보니 사고 싶어졌다.", "견물생심을 경계해 충동구매를 줄였다.", "좋은 물건을 보면 견물생심이 생기기 마련이다."], "다다익선": ["경험은 다다익선이라 많을수록 좋다.", "자료는 다다익선이니 충분히 모으자.", "응원은 다다익선, 많을수록 힘이 난다."], "소탐대실": ["눈앞의 이익만 좇다 소탐대실하고 말았다.", "작은 것을 아끼려다 소탐대실할 수 있다.", "소탐대실의 어리석음을 범하지 말아야 한다."]};
+const FILL_RAW=[{"w": "본전", "p": "(명사)", "cat": "noun", "m": "үндсэн хөрөнгө, анхны мөнгө (ашиг алдагдалгүй)", "k": "장사나 사업에 처음 들인 돈", "s": "본전이라도 건지려고 서둘러 팔았다.", "n": 1, "d": ["주택 마련 적금", "영업", "실적"]}, {"w": "본전", "p": "(명사)", "cat": "noun", "m": "үндсэн хөрөнгө, анхны мөнгө (ашиг алдагдалгүй)", "k": "장사나 사업에 처음 들인 돈", "s": "도박으로 본전도 못 찾고 다 잃었다.", "n": 2, "d": ["주택 마련 적금", "영업", "실적"]}, {"w": "본전", "p": "(명사)", "cat": "noun", "m": "үндсэн хөрөнгө, анхны мөнгө (ашиг алдагдалгүй)", "k": "장사나 사업에 처음 들인 돈", "s": "적어도 본전은 회수해야 손해가 없다.", "n": 3, "d": ["주택 마련 적금", "영업", "실적"]}, {"w": "회수하다", "p": "(동사)", "cat": "verb", "m": "эргүүлэн авах, буцаан цуглуулах", "k": "빌려주거나 내준 것을 도로 거두어들이다", "s": "회사는 불량 제품을 전부 회수했다.", "n": 1, "d": ["창업하다", "추첨하다", "실직하다"]}, {"w": "회수하다", "p": "(동사)", "cat": "verb", "m": "эргүүлэн авах, буцаан цуглуулах", "k": "빌려주거나 내준 것을 도로 거두어들이다", "s": "빌려준 돈을 회수하는 데 시간이 걸렸다.", "n": 2, "d": ["창업하다", "추첨하다", "실직하다"]}, {"w": "회수하다", "p": "(동사)", "cat": "verb", "m": "эргүүлэн авах, буцаан цуглуулах", "k": "빌려주거나 내준 것을 도로 거두어들이다", "s": "투자금을 회수하여 손실을 줄였다.", "n": 3, "d": ["창업하다", "추첨하다", "실직하다"]}, {"w": "주택 마련 적금", "p": "(명사)", "cat": "noun", "m": "орон сууц авах зорилгот хадгаламж", "k": "집을 사기 위해 정기적으로 붓는 저축", "s": "그는 주택 마련 적금을 매달 꾸준히 넣고 있다.", "n": 1, "d": ["실적", "성과급", "여윳돈"]}, {"w": "주택 마련 적금", "p": "(명사)", "cat": "noun", "m": "орон сууц авах зорилгот хадгаламж", "k": "집을 사기 위해 정기적으로 붓는 저축", "s": "주택 마련 적금 덕분에 내 집 마련의 꿈을 이뤘다.", "n": 2, "d": ["실적", "성과급", "여윳돈"]}, {"w": "주택 마련 적금", "p": "(명사)", "cat": "noun", "m": "орон сууц авах зорилгот хадгаламж", "k": "집을 사기 위해 정기적으로 붓는 저축", "s": "월급의 일부를 주택 마련 적금으로 모은다.", "n": 3, "d": ["실적", "성과급", "여윳돈"]}, {"w": "대폭", "p": "(부사)", "cat": "adv", "m": "ихээхэн хэмжээгээр, эрс", "k": "큰 폭으로, 많이", "s": "회사는 임금을 대폭 올렸다.", "n": 1, "d": ["인상되다", "영업", "실적"]}, {"w": "대폭", "p": "(부사)", "cat": "adv", "m": "ихээхэн хэмжээгээр, эрс", "k": "큰 폭으로, 많이", "s": "정책이 대폭 수정되었다.", "n": 2, "d": ["인상되다", "영업", "실적"]}, {"w": "대폭", "p": "(부사)", "cat": "adv", "m": "ихээхэн хэмжээгээр, эрс", "k": "큰 폭으로, 많이", "s": "가격을 대폭 낮춰 손님을 끌었다.", "n": 3, "d": ["인상되다", "영업", "실적"]}, {"w": "인상되다", "p": "(동사)", "cat": "verb", "m": "(үнэ, цалин) нэмэгдэх, өсөх", "k": "가격이나 등급 등이 위로 올라가다", "s": "다음 달부터 버스 요금이 인상된다.", "n": 1, "d": ["매진하다", "창출하다", "발목을 잡다"]}, {"w": "인상되다", "p": "(동사)", "cat": "verb", "m": "(үнэ, цалин) нэмэгдэх, өсөх", "k": "가격이나 등급 등이 위로 올라가다", "s": "원가가 오르면서 제품 가격이 인상되었다.", "n": 2, "d": ["매진하다", "창출하다", "발목을 잡다"]}, {"w": "인상되다", "p": "(동사)", "cat": "verb", "m": "(үнэ, цалин) нэмэгдэх, өсөх", "k": "가격이나 등급 등이 위로 올라가다", "s": "최저임금이 인상되어 노동자들이 환영했다.", "n": 3, "d": ["매진하다", "창출하다", "발목을 잡다"]}, {"w": "영업", "p": "(명사)", "cat": "noun", "m": "үйл ажиллагаа, борлуулалт, бизнес", "k": "이익을 얻기 위해 하는 사업 활동", "s": "그 가게는 밤늦게까지 영업을 한다.", "n": 1, "d": ["목돈", "의사", "재방문"]}, {"w": "영업", "p": "(명사)", "cat": "noun", "m": "үйл ажиллагаа, борлуулалт, бизнес", "k": "이익을 얻기 위해 하는 사업 활동", "s": "영업 실적이 꾸준히 늘고 있다.", "n": 2, "d": ["목돈", "의사", "재방문"]}, {"w": "영업", "p": "(명사)", "cat": "noun", "m": "үйл ажиллагаа, борлуулалт, бизнес", "k": "이익을 얻기 위해 하는 사업 활동", "s": "새 지점이 오늘부터 영업을 시작했다.", "n": 3, "d": ["목돈", "의사", "재방문"]}, {"w": "실적", "p": "(명사)", "cat": "noun", "m": "бодит үр дүн, гүйцэтгэл, ажлын амжилт", "k": "실제로 이룬 업적이나 성과", "s": "이번 분기 영업 실적이 좋아졌다.", "n": 1, "d": ["의사", "재방문", "상징성"]}, {"w": "실적", "p": "(명사)", "cat": "noun", "m": "бодит үр дүн, гүйцэтгэл, ажлын амжилт", "k": "실제로 이룬 업적이나 성과", "s": "그는 뛰어난 실적으로 승진했다.", "n": 2, "d": ["의사", "재방문", "상징성"]}, {"w": "실적", "p": "(명사)", "cat": "noun", "m": "бодит үр дүн, гүйцэтгэл, ажлын амжилт", "k": "실제로 이룬 업적이나 성과", "s": "실적이 부진해 대책이 필요하다.", "n": 3, "d": ["의사", "재방문", "상징성"]}, {"w": "성과급", "p": "(명사)", "cat": "noun", "m": "үр дүнгийн урамшуулал, гүйцэтгэлийн нэмэгдэл", "k": "일의 성과에 따라 더 주는 돈", "s": "직원들은 좋은 실적으로 성과급을 받았다.", "n": 1, "d": ["재방문", "상징성", "다수"]}, {"w": "성과급", "p": "(명사)", "cat": "noun", "m": "үр дүнгийн урамшуулал, гүйцэтгэлийн нэмэгдэл", "k": "일의 성과에 따라 더 주는 돈", "s": "성과급 제도가 직원들의 의욕을 높였다.", "n": 2, "d": ["재방문", "상징성", "다수"]}, {"w": "성과급", "p": "(명사)", "cat": "noun", "m": "үр дүнгийн урамшуулал, гүйцэтгэлийн нэмэгдэл", "k": "일의 성과에 따라 더 주는 돈", "s": "올해는 성과급이 작년보다 늘었다.", "n": 3, "d": ["재방문", "상징성", "다수"]}, {"w": "창업하다", "p": "(동사)", "cat": "verb", "m": "бизнес эхлүүлэх, аж ахуй байгуулах", "k": "새로 사업을 시작하다", "s": "그는 작은 카페를 창업했다.", "n": 1, "d": ["등을 돌리다", "견주다", "당선되다"]}, {"w": "창업하다", "p": "(동사)", "cat": "verb", "m": "бизнес эхлүүлэх, аж ахуй байгуулах", "k": "새로 사업을 시작하다", "s": "청년들이 창업하는 사례가 늘고 있다.", "n": 2, "d": ["등을 돌리다", "견주다", "당선되다"]}, {"w": "창업하다", "p": "(동사)", "cat": "verb", "m": "бизнес эхлүүлэх, аж ахуй байгуулах", "k": "새로 사업을 시작하다", "s": "창업한 지 일 년 만에 큰 성공을 거두었다.", "n": 3, "d": ["등을 돌리다", "견주다", "당선되다"]}, {"w": "여윳돈", "p": "(명사)", "cat": "noun", "m": "илүүдэл мөнгө, чөлөөт мөнгө", "k": "쓰고 남아 여유가 있는 돈", "s": "여윳돈이 생기면 저축을 한다.", "n": 1, "d": ["다수", "소수", "원가"]}, {"w": "여윳돈", "p": "(명사)", "cat": "noun", "m": "илүүдэл мөнгө, чөлөөт мөнгө", "k": "쓰고 남아 여유가 있는 돈", "s": "여윳돈으로 작은 투자를 시작했다.", "n": 2, "d": ["다수", "소수", "원가"]}, {"w": "여윳돈", "p": "(명사)", "cat": "noun", "m": "илүүдэл мөнгө, чөлөөт мөнгө", "k": "쓰고 남아 여유가 있는 돈", "s": "여윳돈이 없어 여행을 미뤘다.", "n": 3, "d": ["다수", "소수", "원가"]}, {"w": "목돈", "p": "(명사)", "cat": "noun", "m": "бөөн мөнгө, том дүнгийн мөнгө", "k": "한꺼번에 모인 비교적 큰돈", "s": "적금을 들어 목돈을 마련했다.", "n": 1, "d": ["소수", "원가", "인건비"]}, {"w": "목돈", "p": "(명사)", "cat": "noun", "m": "бөөн мөнгө, том дүнгийн мөнгө", "k": "한꺼번에 모인 비교적 큰돈", "s": "목돈이 들어가는 일이라 신중해야 한다.", "n": 2, "d": ["소수", "원가", "인건비"]}, {"w": "목돈", "p": "(명사)", "cat": "noun", "m": "бөөн мөнгө, том дүнгийн мөнгө", "k": "한꺼번에 모인 비교적 큰돈", "s": "그는 목돈을 모아 집을 샀다.", "n": 3, "d": ["소수", "원가", "인건비"]}, {"w": "의사", "p": "(명사)", "cat": "noun", "m": "санаа зорилго, хүсэл (хийх гэсэн санаа)", "k": "무엇을 하려는 생각이나 마음", "s": "그는 회사를 그만둘 의사를 밝혔다.", "n": 1, "d": ["원가", "인건비", "복리 후생"]}, {"w": "의사", "p": "(명사)", "cat": "noun", "m": "санаа зорилго, хүсэл (хийх гэсэн санаа)", "k": "무엇을 하려는 생각이나 마음", "s": "양측은 협력할 의사가 있음을 확인했다.", "n": 2, "d": ["원가", "인건비", "복리 후생"]}, {"w": "의사", "p": "(명사)", "cat": "noun", "m": "санаа зорилго, хүсэл (хийх гэсэн санаа)", "k": "무엇을 하려는 생각이나 마음", "s": "본인의 의사를 분명히 말해야 한다.", "n": 3, "d": ["원가", "인건비", "복리 후생"]}, {"w": "추첨하다", "p": "(동사)", "cat": "verb", "m": "сугалаа татах, шавга татах", "k": "제비를 뽑아 결정하다", "s": "당첨자를 공정하게 추첨했다.", "n": 1, "d": ["환호성을 지르다", "무릎을 꿇다", "순위를 다투다"]}, {"w": "추첨하다", "p": "(동사)", "cat": "verb", "m": "сугалаа татах, шавга татах", "k": "제비를 뽑아 결정하다", "s": "경품은 추첨하여 나눠 줄 예정이다.", "n": 2, "d": ["환호성을 지르다", "무릎을 꿇다", "순위를 다투다"]}, {"w": "추첨하다", "p": "(동사)", "cat": "verb", "m": "сугалаа татах, шавга татах", "k": "제비를 뽑아 결정하다", "s": "번호를 추첨하는 행사가 열렸다.", "n": 3, "d": ["환호성을 지르다", "무릎을 꿇다", "순위를 다투다"]}, {"w": "재방문", "p": "(명사)", "cat": "noun", "m": "дахин зочлох, дахин ирэх", "k": "다시 찾아옴", "s": "서비스가 좋아 재방문이 잦은 식당이다.", "n": 1, "d": ["복리 후생", "변두리", "원재료"]}, {"w": "재방문", "p": "(명사)", "cat": "noun", "m": "дахин зочлох, дахин ирэх", "k": "다시 찾아옴", "s": "재방문 고객에게 할인을 제공한다.", "n": 2, "d": ["복리 후생", "변두리", "원재료"]}, {"w": "재방문", "p": "(명사)", "cat": "noun", "m": "дахин зочлох, дахин ирэх", "k": "다시 찾아옴", "s": "만족한 손님은 재방문으로 이어진다.", "n": 3, "d": ["복리 후생", "변두리", "원재료"]}, {"w": "용이하다", "p": "(형용사)", "cat": "adj", "m": "амар хялбар, дөхөм", "k": "어렵지 않고 하기 쉽다", "s": "사용법이 간단해서 접근이 용이하다.", "n": 1, "d": ["건전하다", "팽팽하다", "탁월하다"]}, {"w": "용이하다", "p": "(형용사)", "cat": "adj", "m": "амар хялбар, дөхөм", "k": "어렵지 않고 하기 쉽다", "s": "교통이 편리해 이동이 용이한 위치이다.", "n": 2, "d": ["건전하다", "팽팽하다", "탁월하다"]}, {"w": "용이하다", "p": "(형용사)", "cat": "adj", "m": "амар хялбар, дөхөм", "k": "어렵지 않고 하기 쉽다", "s": "자료가 잘 정리되어 검색이 용이하게 되었다.", "n": 3, "d": ["건전하다", "팽팽하다", "탁월하다"]}, {"w": "상징성", "p": "(명사)", "cat": "noun", "m": "бэлгэдлийн чанар, бэлгэдлийн утга", "k": "어떤 것을 대표해 나타내는 성질", "s": "이 건물은 도시의 상징성을 지닌다.", "n": 1, "d": ["원재료", "임대료", "대박"]}, {"w": "상징성", "p": "(명사)", "cat": "noun", "m": "бэлгэдлийн чанар, бэлгэдлийн утга", "k": "어떤 것을 대표해 나타내는 성질", "s": "그 행사는 큰 상징성을 가진다.", "n": 2, "d": ["원재료", "임대료", "대박"]}, {"w": "상징성", "p": "(명사)", "cat": "noun", "m": "бэлгэдлийн чанар, бэлгэдлийн утга", "k": "어떤 것을 대표해 나타내는 성질", "s": "색깔에도 나름의 상징성이 담겨 있다.", "n": 3, "d": ["원재료", "임대료", "대박"]}, {"w": "다수", "p": "(명사)", "cat": "noun", "m": "олонх, олон тоо", "k": "수가 많음. 많은 수", "s": "다수의 의견을 존중해야 한다.", "n": 1, "d": ["임대료", "대박", "소매"]}, {"w": "다수", "p": "(명사)", "cat": "noun", "m": "олонх, олон тоо", "k": "수가 많음. 많은 수", "s": "회의에서 다수가 그 안에 찬성했다.", "n": 2, "d": ["임대료", "대박", "소매"]}, {"w": "다수", "p": "(명사)", "cat": "noun", "m": "олонх, олон тоо", "k": "수가 많음. 많은 수", "s": "다수를 차지한 쪽이 결정권을 가진다.", "n": 3, "d": ["임대료", "대박", "소매"]}, {"w": "소수", "p": "(명사)", "cat": "noun", "m": "цөөнх, цөөн тоо", "k": "적은 수", "s": "소수의 의견도 귀 기울여야 한다.", "n": 1, "d": ["대박", "소매", "도매"]}, {"w": "소수", "p": "(명사)", "cat": "noun", "m": "цөөнх, цөөн тоо", "k": "적은 수", "s": "반대한 사람은 소수에 불과했다.", "n": 2, "d": ["대박", "소매", "도매"]}, {"w": "소수", "p": "(명사)", "cat": "noun", "m": "цөөнх, цөөн тоо", "k": "적은 수", "s": "소수를 배려하는 사회가 성숙한 사회다.", "n": 3, "d": ["대박", "소매", "도매"]}, {"w": "원가", "p": "(명사)", "cat": "noun", "m": "өртөг, анхны үнэ", "k": "물건을 만드는 데 든 본디의 값", "s": "재료비가 올라 원가가 상승했다.", "n": 1, "d": ["소매", "도매", "원산지"]}, {"w": "원가", "p": "(명사)", "cat": "noun", "m": "өртөг, анхны үнэ", "k": "물건을 만드는 데 든 본디의 값", "s": "원가를 낮춰야 이익이 늘어난다.", "n": 2, "d": ["소매", "도매", "원산지"]}, {"w": "원가", "p": "(명사)", "cat": "noun", "m": "өртөг, анхны үнэ", "k": "물건을 만드는 데 든 본디의 값", "s": "판매가는 원가에 이윤을 더해 정한다.", "n": 3, "d": ["소매", "도매", "원산지"]}, {"w": "인건비", "p": "(명사)", "cat": "noun", "m": "цалин хөлсний зардал, хөдөлмөрийн зардал", "k": "사람을 쓰는 데 드는 비용", "s": "인건비 부담으로 직원을 줄였다.", "n": 1, "d": ["도매", "원산지", "직거래"]}, {"w": "인건비", "p": "(명사)", "cat": "noun", "m": "цалин хөлсний зардал, хөдөлмөрийн зардал", "k": "사람을 쓰는 데 드는 비용", "s": "인건비가 전체 비용의 큰 부분을 차지한다.", "n": 2, "d": ["도매", "원산지", "직거래"]}, {"w": "인건비", "p": "(명사)", "cat": "noun", "m": "цалин хөлсний зардал, хөдөлмөрийн зардал", "k": "사람을 쓰는 데 드는 비용", "s": "자동화로 인건비를 절감했다.", "n": 3, "d": ["도매", "원산지", "직거래"]}, {"w": "복리 후생", "p": "(명사)", "cat": "noun", "m": "ажилчдын халамж, нийгмийн хангамж", "k": "직원의 생활을 돕기 위한 여러 혜택", "s": "그 회사는 복리 후생이 잘 갖춰져 있다.", "n": 1, "d": ["원산지", "직거래", "사업체"]}, {"w": "복리 후생", "p": "(명사)", "cat": "noun", "m": "ажилчдын халамж, нийгмийн хангамж", "k": "직원의 생활을 돕기 위한 여러 혜택", "s": "좋은 복리 후생 덕분에 직원 만족도가 높다.", "n": 2, "d": ["원산지", "직거래", "사업체"]}, {"w": "복리 후생", "p": "(명사)", "cat": "noun", "m": "ажилчдын халамж, нийгмийн хангамж", "k": "직원의 생활을 돕기 위한 여러 혜택", "s": "복리 후생을 강화해 인재를 붙잡았다.", "n": 3, "d": ["원산지", "직거래", "사업체"]}, {"w": "변두리", "p": "(명사)", "cat": "noun", "m": "захын хороолол, хот захын зах хязгаар", "k": "도시의 중심에서 멀리 떨어진 가장자리", "s": "그는 도시 변두리의 작은 집에 산다.", "n": 1, "d": ["직거래", "사업체", "각오"]}, {"w": "변두리", "p": "(명사)", "cat": "noun", "m": "захын хороолол, хот захын зах хязгаар", "k": "도시의 중심에서 멀리 떨어진 가장자리", "s": "변두리에는 아직 빈터가 많다.", "n": 2, "d": ["직거래", "사업체", "각오"]}, {"w": "변두리", "p": "(명사)", "cat": "noun", "m": "захын хороолол, хот захын зах хязгаар", "k": "도시의 중심에서 멀리 떨어진 가장자리", "s": "임대료가 싼 변두리로 가게를 옮겼다.", "n": 3, "d": ["직거래", "사업체", "각오"]}, {"w": "원재료", "p": "(명사)", "cat": "noun", "m": "түүхий эд, анхдагч материал", "k": "물건을 만드는 데 바탕이 되는 재료", "s": "원재료 값이 올라 제품 가격도 올랐다.", "n": 1, "d": ["사업체", "각오", "노화"]}, {"w": "원재료", "p": "(명사)", "cat": "noun", "m": "түүхий эд, анхдагч материал", "k": "물건을 만드는 데 바탕이 되는 재료", "s": "신선한 원재료로 음식을 만든다.", "n": 2, "d": ["사업체", "각오", "노화"]}, {"w": "원재료", "p": "(명사)", "cat": "noun", "m": "түүхий эд, анхдагч материал", "k": "물건을 만드는 데 바탕이 되는 재료", "s": "원재료를 안정적으로 공급받는 것이 중요하다.", "n": 3, "d": ["사업체", "각오", "노화"]}, {"w": "임대료", "p": "(명사)", "cat": "noun", "m": "түрээсийн төлбөр", "k": "건물이나 땅을 빌린 값으로 내는 돈", "s": "가게 임대료가 부담스럽게 올랐다.", "n": 1, "d": ["각오", "노화", "잠재력"]}, {"w": "임대료", "p": "(명사)", "cat": "noun", "m": "түрээсийн төлбөр", "k": "건물이나 땅을 빌린 값으로 내는 돈", "s": "매달 임대료를 제때 낸다.", "n": 2, "d": ["각오", "노화", "잠재력"]}, {"w": "임대료", "p": "(명사)", "cat": "noun", "m": "түрээсийн төлбөр", "k": "건물이나 땅을 빌린 값으로 내는 돈", "s": "임대료가 싼 곳을 찾아 이사했다.", "n": 3, "d": ["각오", "노화", "잠재력"]}, {"w": "실직하다", "p": "(동사)", "cat": "verb", "m": "ажилгүй болох, ажлаа алдах", "k": "직장을 잃다", "s": "그는 갑작스럽게 실직하여 생활이 어려워졌다.", "n": 1, "d": ["발목을 잡다", "증대시키다", "등을 돌리다"]}, {"w": "실직하다", "p": "(동사)", "cat": "verb", "m": "ажилгүй болох, ажлаа алдах", "k": "직장을 잃다", "s": "실직한 사람들을 돕는 제도가 마련되었다.", "n": 2, "d": ["발목을 잡다", "증대시키다", "등을 돌리다"]}, {"w": "실직하다", "p": "(동사)", "cat": "verb", "m": "ажилгүй болох, ажлаа алдах", "k": "직장을 잃다", "s": "경기가 나빠지자 실직하는 사람이 늘었다.", "n": 3, "d": ["발목을 잡다", "증대시키다", "등을 돌리다"]}, {"w": "대박", "p": "(명사)", "cat": "noun", "m": "асар амжилт, том хожил", "k": "어떤 일이 크게 잘되어 큰 이익을 봄", "s": "그 가게는 개업하자마자 대박이 났다.", "n": 1, "d": ["잠재력", "점유율", "지점"]}, {"w": "대박", "p": "(명사)", "cat": "noun", "m": "асар амжилт, том хожил", "k": "어떤 일이 크게 잘되어 큰 이익을 봄", "s": "신제품이 대박을 터뜨렸다.", "n": 2, "d": ["잠재력", "점유율", "지점"]}, {"w": "대박", "p": "(명사)", "cat": "noun", "m": "асар амжилт, том хожил", "k": "어떤 일이 크게 잘되어 큰 이익을 봄", "s": "작은 가게가 대박을 꿈꾸며 시작됐다.", "n": 3, "d": ["잠재력", "점유율", "지점"]}, {"w": "소매", "p": "(명사)", "cat": "noun", "m": "жижиглэн худалдаа", "k": "물건을 낱개로 직접 소비자에게 파는 일", "s": "이 제품은 소매로도 살 수 있다.", "n": 1, "d": ["점유율", "지점", "궁극적"]}, {"w": "소매", "p": "(명사)", "cat": "noun", "m": "жижиглэн худалдаа", "k": "물건을 낱개로 직접 소비자에게 파는 일", "s": "소매 가격이 도매가보다 비싸다.", "n": 2, "d": ["점유율", "지점", "궁극적"]}, {"w": "소매", "p": "(명사)", "cat": "noun", "m": "жижиглэн худалдаа", "k": "물건을 낱개로 직접 소비자에게 파는 일", "s": "그는 소매업을 오래 해 왔다.", "n": 3, "d": ["점유율", "지점", "궁극적"]}, {"w": "도매", "p": "(명사)", "cat": "noun", "m": "бөөний худалдаа", "k": "물건을 한꺼번에 많이 파는 일", "s": "도매로 사면 훨씬 저렴하다.", "n": 1, "d": ["지점", "궁극적", "탐색"]}, {"w": "도매", "p": "(명사)", "cat": "noun", "m": "бөөний худалдаа", "k": "물건을 한꺼번에 많이 파는 일", "s": "그는 채소를 도매로 떼어 온다.", "n": 2, "d": ["지점", "궁극적", "탐색"]}, {"w": "도매", "p": "(명사)", "cat": "noun", "m": "бөөний худалдаа", "k": "물건을 한꺼번에 많이 파는 일", "s": "도매 시장은 새벽부터 붐빈다.", "n": 3, "d": ["지점", "궁극적", "탐색"]}, {"w": "원산지", "p": "(명사)", "cat": "noun", "m": "гарал үүслийн газар, үйлдвэрлэсэн газар", "k": "물건이 처음 생산된 곳", "s": "농산물의 원산지를 꼭 확인한다.", "n": 1, "d": ["궁극적", "탐색", "절감"]}, {"w": "원산지", "p": "(명사)", "cat": "noun", "m": "гарал үүслийн газар, үйлдвэрлэсэн газар", "k": "물건이 처음 생산된 곳", "s": "이 커피의 원산지는 에티오피아이다.", "n": 2, "d": ["궁극적", "탐색", "절감"]}, {"w": "원산지", "p": "(명사)", "cat": "noun", "m": "гарал үүслийн газар, үйлдвэрлэсэн газар", "k": "물건이 처음 생산된 곳", "s": "원산지 표시는 법으로 정해져 있다.", "n": 3, "d": ["궁극적", "탐색", "절감"]}, {"w": "직거래", "p": "(명사)", "cat": "noun", "m": "шууд худалдаа, зуучгүй арилжаа", "k": "중간 상인을 거치지 않고 직접 사고팖", "s": "농민과 직거래로 신선한 채소를 산다.", "n": 1, "d": ["탐색", "절감", "식재료"]}, {"w": "직거래", "p": "(명사)", "cat": "noun", "m": "шууд худалдаа, зуучгүй арилжаа", "k": "중간 상인을 거치지 않고 직접 사고팖", "s": "중간 상인을 거치지 않는 직거래가 늘었다.", "n": 2, "d": ["탐색", "절감", "식재료"]}, {"w": "직거래", "p": "(명사)", "cat": "noun", "m": "шууд худалдаа, зуучгүй арилжаа", "k": "중간 상인을 거치지 않고 직접 사고팖", "s": "직거래는 값이 싸고 믿을 만하다.", "n": 3, "d": ["탐색", "절감", "식재료"]}, {"w": "사업체", "p": "(명사)", "cat": "noun", "m": "аж ахуйн нэгж, пүүс байгууллага", "k": "사업을 하는 회사나 조직", "s": "그는 작은 사업체를 운영한다.", "n": 1, "d": ["절감", "식재료", "거머리"]}, {"w": "사업체", "p": "(명사)", "cat": "noun", "m": "аж ахуйн нэгж, пүүс байгууллага", "k": "사업을 하는 회사나 조직", "s": "여러 사업체가 한 건물에 모여 있다.", "n": 2, "d": ["절감", "식재료", "거머리"]}, {"w": "사업체", "p": "(명사)", "cat": "noun", "m": "аж ахуйн нэгж, пүүс байгууллага", "k": "사업을 하는 회사나 조직", "s": "사업체를 키워 직원을 더 뽑았다.", "n": 3, "d": ["절감", "식재료", "거머리"]}, {"w": "각오", "p": "(명사)", "cat": "noun", "m": "бэлэн байх шийдвэр, зориг, бэлтгэл", "k": "어려움을 이겨 내겠다는 마음의 준비", "s": "그는 굳은 각오로 일을 시작했다.", "n": 1, "d": ["식재료", "거머리", "의약품"]}, {"w": "각오", "p": "(명사)", "cat": "noun", "m": "бэлэн байх шийдвэр, зориг, бэлтгэл", "k": "어려움을 이겨 내겠다는 마음의 준비", "s": "실패해도 다시 일어설 각오가 되어 있다.", "n": 2, "d": ["식재료", "거머리", "의약품"]}, {"w": "각오", "p": "(명사)", "cat": "noun", "m": "бэлэн байх шийдвэр, зориг, бэлтгэл", "k": "어려움을 이겨 내겠다는 마음의 준비", "s": "각오를 단단히 하고 도전했다.", "n": 3, "d": ["식재료", "거머리", "의약품"]}, {"w": "매진하다", "p": "(동사)", "cat": "verb", "m": "бүх хүчээ зориулж зүтгэх, урагшлах", "k": "어떤 일에 온 힘을 다해 나아가다", "s": "그는 연구에 밤낮없이 매진했다.", "n": 1, "d": ["순위를 다투다", "승패를 가르다", "어깨를 견주다"]}, {"w": "매진하다", "p": "(동사)", "cat": "verb", "m": "бүх хүчээ зориулж зүтгэх, урагшлах", "k": "어떤 일에 온 힘을 다해 나아가다", "s": "목표 달성을 위해 매진하는 자세가 필요하다.", "n": 2, "d": ["순위를 다투다", "승패를 가르다", "어깨를 견주다"]}, {"w": "매진하다", "p": "(동사)", "cat": "verb", "m": "бүх хүчээ зориулж зүтгэх, урагшлах", "k": "어떤 일에 온 힘을 다해 나아가다", "s": "선수들은 우승을 위해 훈련에 매진하고 있다.", "n": 3, "d": ["순위를 다투다", "승패를 가르다", "어깨를 견주다"]}, {"w": "노화", "p": "(명사)", "cat": "noun", "m": "хөгшрөлт, насжилт, муудах", "k": "나이가 들면서 몸이나 기능이 쇠해지는 일", "s": "규칙적인 운동은 노화를 늦춘다.", "n": 1, "d": ["의약품", "경품", "약관"]}, {"w": "노화", "p": "(명사)", "cat": "noun", "m": "хөгшрөлт, насжилт, муудах", "k": "나이가 들면서 몸이나 기능이 쇠해지는 일", "s": "피부 노화를 막는 방법을 찾는다.", "n": 2, "d": ["의약품", "경품", "약관"]}, {"w": "노화", "p": "(명사)", "cat": "noun", "m": "хөгшрөлт, насжилт, муудах", "k": "나이가 들면서 몸이나 기능이 쇠해지는 일", "s": "기계도 시간이 지나면 노화가 진행된다.", "n": 3, "d": ["의약품", "경품", "약관"]}, {"w": "탁월하다", "p": "(형용사)", "cat": "adj", "m": "онцгой давуу, гойд гарамгай", "k": "남보다 두드러지게 뛰어나다", "s": "그는 사업 수완이 탁월하다.", "n": 1, "d": ["건전하다", "팽팽하다", "용이하다"]}, {"w": "탁월하다", "p": "(형용사)", "cat": "adj", "m": "онцгой давуу, гойд гарамгай", "k": "남보다 두드러지게 뛰어나다", "s": "탁월한 능력으로 회사를 키웠다.", "n": 2, "d": ["건전하다", "팽팽하다", "용이하다"]}, {"w": "탁월하다", "p": "(형용사)", "cat": "adj", "m": "онцгой давуу, гойд гарамгай", "k": "남보다 두드러지게 뛰어나다", "s": "그녀의 판단력은 정말 탁월하다.", "n": 3, "d": ["건전하다", "팽팽하다", "용이하다"]}, {"w": "잠재력", "p": "(명사)", "cat": "noun", "m": "далд боломж, нөөц хүч, потенциал", "k": "겉으로 드러나지 않은 속에 숨은 힘", "s": "그 선수는 큰 잠재력을 지니고 있다.", "n": 1, "d": ["약관", "개정", "상호"]}, {"w": "잠재력", "p": "(명사)", "cat": "noun", "m": "далд боломж, нөөц хүч, потенциал", "k": "겉으로 드러나지 않은 속에 숨은 힘", "s": "시장의 잠재력을 높이 평가했다.", "n": 2, "d": ["약관", "개정", "상호"]}, {"w": "잠재력", "p": "(명사)", "cat": "noun", "m": "далд боломж, нөөц хүч, потенциал", "k": "겉으로 드러나지 않은 속에 숨은 힘", "s": "잠재력을 끌어내는 교육이 필요하다.", "n": 3, "d": ["약관", "개정", "상호"]}, {"w": "창출하다", "p": "(동사)", "cat": "verb", "m": "бий болгох, шинээр бүтээж гаргах", "k": "전에 없던 것을 처음으로 만들어 내다", "s": "새로운 일자리를 창출하는 정책이 중요하다.", "n": 1, "d": ["회수하다", "인상되다", "창업하다"]}, {"w": "창출하다", "p": "(동사)", "cat": "verb", "m": "бий болгох, шинээр бүтээж гаргах", "k": "전에 없던 것을 처음으로 만들어 내다", "s": "회사는 큰 이익을 창출했다.", "n": 2, "d": ["회수하다", "인상되다", "창업하다"]}, {"w": "창출하다", "p": "(동사)", "cat": "verb", "m": "бий болгох, шинээр бүтээж гаргах", "k": "전에 없던 것을 처음으로 만들어 내다", "s": "가치를 창출하는 기업이 살아남는다.", "n": 3, "d": ["회수하다", "인상되다", "창업하다"]}, {"w": "점유율", "p": "(명사)", "cat": "noun", "m": "эзлэх хувь, зах зээлийн хувь", "k": "전체 가운데 차지하는 비율", "s": "그 회사의 시장 점유율이 1위이다.", "n": 1, "d": ["상호", "업종", "접전"]}, {"w": "점유율", "p": "(명사)", "cat": "noun", "m": "эзлэх хувь, зах зээлийн хувь", "k": "전체 가운데 차지하는 비율", "s": "점유율을 높이려고 가격을 낮췄다.", "n": 2, "d": ["상호", "업종", "접전"]}, {"w": "점유율", "p": "(명사)", "cat": "noun", "m": "эзлэх хувь, зах зээлийн хувь", "k": "전체 가운데 차지하는 비율", "s": "신제품이 빠르게 점유율을 늘렸다.", "n": 3, "d": ["상호", "업종", "접전"]}, {"w": "발목을 잡다", "p": "(관용구)", "cat": "verb", "m": "хөлийн шагайнаас барих — саад болох, хойш татах", "k": "어떤 일이 잘되지 못하게 방해하거나 막다", "s": "과거의 실수가 그의 발목을 잡았다.", "n": 1, "d": ["창업하다", "추첨하다", "실직하다"]}, {"w": "발목을 잡다", "p": "(관용구)", "cat": "verb", "m": "хөлийн шагайнаас барих — саад болох, хойш татах", "k": "어떤 일이 잘되지 못하게 방해하거나 막다", "s": "자금 부족이 사업의 발목을 잡고 있다.", "n": 2, "d": ["창업하다", "추첨하다", "실직하다"]}, {"w": "발목을 잡다", "p": "(관용구)", "cat": "verb", "m": "хөлийн шагайнаас барих — саад болох, хойш татах", "k": "어떤 일이 잘되지 못하게 방해하거나 막다", "s": "사소한 문제가 끝내 발목을 잡는 일이 많다.", "n": 3, "d": ["창업하다", "추첨하다", "실직하다"]}, {"w": "지점", "p": "(명사)", "cat": "noun", "m": "салбар (дэлгүүр, банк г.м.)", "k": "본점에서 갈라져 나온 가게나 사무소", "s": "회사는 전국에 여러 지점을 두고 있다.", "n": 1, "d": ["접전", "한 치", "손색"]}, {"w": "지점", "p": "(명사)", "cat": "noun", "m": "салбар (дэлгүүр, банк г.м.)", "k": "본점에서 갈라져 나온 가게나 사무소", "s": "새 지점이 시내에 문을 열었다.", "n": 2, "d": ["접전", "한 치", "손색"]}, {"w": "지점", "p": "(명사)", "cat": "noun", "m": "салбар (дэлгүүр, банк г.м.)", "k": "본점에서 갈라져 나온 가게나 사무소", "s": "가까운 지점에서 상담을 받았다.", "n": 3, "d": ["접전", "한 치", "손색"]}, {"w": "궁극적", "p": "(명사)", "cat": "noun", "m": "эцсийн, гол төгсгөлийн", "k": "더는 갈 수 없는 마지막에 이르는 것", "s": "궁극적인 목표는 모두의 행복이다.", "n": 1, "d": ["한 치", "손색", "골대"]}, {"w": "궁극적", "p": "(명사)", "cat": "noun", "m": "эцсийн, гол төгсгөлийн", "k": "더는 갈 수 없는 마지막에 이르는 것", "s": "궁극적으로 우리는 같은 곳을 향한다.", "n": 2, "d": ["한 치", "손색", "골대"]}, {"w": "궁극적", "p": "(명사)", "cat": "noun", "m": "эцсийн, гол төгсгөлийн", "k": "더는 갈 수 없는 마지막에 이르는 것", "s": "궁극적 해결책을 찾아야 한다.", "n": 3, "d": ["한 치", "손색", "골대"]}, {"w": "증대시키다", "p": "(동사)", "cat": "verb", "m": "нэмэгдүүлэх, өсгөх, ихэсгэх", "k": "양이나 정도를 더 크게 늘리다", "s": "회사는 생산성을 증대시키는 방안을 찾고 있다.", "n": 1, "d": ["매진하다", "창출하다", "발목을 잡다"]}, {"w": "증대시키다", "p": "(동사)", "cat": "verb", "m": "нэмэгдүүлэх, өсгөх, ихэсгэх", "k": "양이나 정도를 더 크게 늘리다", "s": "수출을 늘려 수익을 증대시키고자 노력했다.", "n": 2, "d": ["매진하다", "창출하다", "발목을 잡다"]}, {"w": "증대시키다", "p": "(동사)", "cat": "verb", "m": "нэмэгдүүлэх, өсгөх, ихэсгэх", "k": "양이나 정도를 더 크게 늘리다", "s": "광고가 매출을 증대시키는 데 큰 역할을 했다.", "n": 3, "d": ["매진하다", "창출하다", "발목을 잡다"]}, {"w": "탐색", "p": "(명사)", "cat": "noun", "m": "эрэл хайгуул, судлан тандах", "k": "드러나지 않은 것을 찾아 살핌", "s": "새로운 시장을 탐색하는 중이다.", "n": 1, "d": ["골대", "예년", "고공 행진"]}, {"w": "탐색", "p": "(명사)", "cat": "noun", "m": "эрэл хайгуул, судлан тандах", "k": "드러나지 않은 것을 찾아 살핌", "s": "정보 탐색에 많은 시간을 쏟았다.", "n": 2, "d": ["골대", "예년", "고공 행진"]}, {"w": "탐색", "p": "(명사)", "cat": "noun", "m": "эрэл хайгуул, судлан тандах", "k": "드러나지 않은 것을 찾아 살핌", "s": "가능성을 탐색하기 위한 조사가 진행됐다.", "n": 3, "d": ["골대", "예년", "고공 행진"]}, {"w": "수월하다", "p": "(형용사)", "cat": "adj", "m": "амар хялбар, төвөггүй", "k": "까다롭거나 힘들지 않아 하기 쉽다", "s": "길이 뚫려서 이동이 한결 수월해졌다.", "n": 1, "d": ["팽팽하다", "용이하다", "탁월하다"]}, {"w": "수월하다", "p": "(형용사)", "cat": "adj", "m": "амар хялбар, төвөггүй", "k": "까다롭거나 힘들지 않아 하기 쉽다", "s": "미리 준비하니 일 처리가 수월하다.", "n": 2, "d": ["팽팽하다", "용이하다", "탁월하다"]}, {"w": "수월하다", "p": "(형용사)", "cat": "adj", "m": "амар хялбар, төвөггүй", "k": "까다롭거나 힘들지 않아 하기 쉽다", "s": "좋은 도구 덕분에 작업이 수월하게 진행됐다.", "n": 3, "d": ["팽팽하다", "용이하다", "탁월하다"]}, {"w": "절감", "p": "(명사)", "cat": "noun", "m": "хэмнэлт, бууруулалт (зардал)", "k": "아끼어 줄임", "s": "비용 절감을 위해 노력하고 있다.", "n": 1, "d": ["고공 행진", "금상첨화", "일확천금"]}, {"w": "절감", "p": "(명사)", "cat": "noun", "m": "хэмнэлт, бууруулалт (зардал)", "k": "아끼어 줄임", "s": "에너지 절감 효과가 뚜렷했다.", "n": 2, "d": ["고공 행진", "금상첨화", "일확천금"]}, {"w": "절감", "p": "(명사)", "cat": "noun", "m": "хэмнэлт, бууруулалт (зардал)", "k": "아끼어 줄임", "s": "원가 절감으로 가격 경쟁력을 갖췄다.", "n": 3, "d": ["고공 행진", "금상첨화", "일확천금"]}, {"w": "식재료", "p": "(명사)", "cat": "noun", "m": "хүнсний түүхий эд, хоолны орц", "k": "음식을 만드는 데 쓰는 재료", "s": "신선한 식재료로 요리를 만든다.", "n": 1, "d": ["금상첨화", "일확천금", "천정부지"]}, {"w": "식재료", "p": "(명사)", "cat": "noun", "m": "хүнсний түүхий эд, хоолны орц", "k": "음식을 만드는 데 쓰는 재료", "s": "식재료 값이 올라 외식비도 올랐다.", "n": 2, "d": ["금상첨화", "일확천금", "천정부지"]}, {"w": "식재료", "p": "(명사)", "cat": "noun", "m": "хүнсний түүхий эд, хоолны орц", "k": "음식을 만드는 데 쓰는 재료", "s": "남은 식재료로 간단한 음식을 했다.", "n": 3, "d": ["금상첨화", "일확천금", "천정부지"]}, {"w": "거머리", "p": "(명사)", "cat": "noun", "m": "хануур хорхой; (зүйрлэл) наалдсан/ховдог хүн", "k": "피를 빠는 벌레; (비유) 끈질기게 괴롭히는 사람", "s": "거머리가 다리에 달라붙었다.", "n": 1, "d": ["일확천금", "천정부지", "견물생심"]}, {"w": "거머리", "p": "(명사)", "cat": "noun", "m": "хануур хорхой; (зүйрлэл) наалдсан/ховдог хүн", "k": "피를 빠는 벌레; (비유) 끈질기게 괴롭히는 사람", "s": "그는 거머리처럼 돈을 뜯어 갔다.", "n": 2, "d": ["일확천금", "천정부지", "견물생심"]}, {"w": "거머리", "p": "(명사)", "cat": "noun", "m": "хануур хорхой; (зүйрлэл) наалдсан/ховдог хүн", "k": "피를 빠는 벌레; (비유) 끈질기게 괴롭히는 사람", "s": "빚이 거머리같이 그를 따라다녔다.", "n": 3, "d": ["일확천금", "천정부지", "견물생심"]}, {"w": "의약품", "p": "(명사)", "cat": "noun", "m": "эм тариа, эмийн бүтээгдэхүүн", "k": "병을 치료하거나 예방하는 약", "s": "의약품은 약사의 안내에 따라 사야 한다.", "n": 1, "d": ["천정부지", "견물생심", "다다익선"]}, {"w": "의약품", "p": "(명사)", "cat": "noun", "m": "эм тариа, эмийн бүтээгдэхүүн", "k": "병을 치료하거나 예방하는 약", "s": "이 의약품은 처방전이 필요하다.", "n": 2, "d": ["천정부지", "견물생심", "다다익선"]}, {"w": "의약품", "p": "(명사)", "cat": "noun", "m": "эм тариа, эмийн бүтээгдэхүүн", "k": "병을 치료하거나 예방하는 약", "s": "의약품을 안전하게 보관해야 한다.", "n": 3, "d": ["천정부지", "견물생심", "다다익선"]}, {"w": "경품", "p": "(명사)", "cat": "noun", "m": "бэлэг (худалдан авалтын), сугалааны шагнал", "k": "손님을 끌기 위해 곁들여 주는 상품", "s": "행사장에서 다양한 경품을 나눠 줬다.", "n": 1, "d": ["견물생심", "다다익선", "소탐대실"]}, {"w": "경품", "p": "(명사)", "cat": "noun", "m": "бэлэг (худалдан авалтын), сугалааны шагнал", "k": "손님을 끌기 위해 곁들여 주는 상품", "s": "경품에 당첨되어 기분이 좋았다.", "n": 2, "d": ["견물생심", "다다익선", "소탐대실"]}, {"w": "경품", "p": "(명사)", "cat": "noun", "m": "бэлэг (худалдан авалтын), сугалааны шагнал", "k": "손님을 끌기 위해 곁들여 주는 상품", "s": "경품 행사로 손님이 몰렸다.", "n": 3, "d": ["견물생심", "다다익선", "소탐대실"]}, {"w": "약관", "p": "(명사)", "cat": "noun", "m": "гэрээний нөхцөл, журмын заалт", "k": "계약의 내용을 미리 정해 놓은 조항", "s": "가입 전에 약관을 꼼꼼히 읽어야 한다.", "n": 1, "d": ["다다익선", "소탐대실", "본전"]}, {"w": "약관", "p": "(명사)", "cat": "noun", "m": "гэрээний нөхцөл, журмын заалт", "k": "계약의 내용을 미리 정해 놓은 조항", "s": "약관에 동의해야 서비스를 쓸 수 있다.", "n": 2, "d": ["다다익선", "소탐대실", "본전"]}, {"w": "약관", "p": "(명사)", "cat": "noun", "m": "гэрээний нөхцөл, журмын заалт", "k": "계약의 내용을 미리 정해 놓은 조항", "s": "회사는 불리한 약관을 개정했다.", "n": 3, "d": ["다다익선", "소탐대실", "본전"]}, {"w": "개정", "p": "(명사)", "cat": "noun", "m": "засвар, өөрчлөлт (хууль/журам)", "k": "이미 정해진 것을 고쳐 바르게 함", "s": "법률 개정이 곧 이루어질 예정이다.", "n": 1, "d": ["소탐대실", "본전", "주택 마련 적금"]}, {"w": "개정", "p": "(명사)", "cat": "noun", "m": "засвар, өөрчлөлт (хууль/журам)", "k": "이미 정해진 것을 고쳐 바르게 함", "s": "규정 개정으로 절차가 간단해졌다.", "n": 2, "d": ["소탐대실", "본전", "주택 마련 적금"]}, {"w": "개정", "p": "(명사)", "cat": "noun", "m": "засвар, өөрчлөлт (хууль/журам)", "k": "이미 정해진 것을 고쳐 바르게 함", "s": "약관 개정 사항을 고객에게 알렸다.", "n": 3, "d": ["소탐대실", "본전", "주택 마련 적금"]}, {"w": "등을 돌리다", "p": "(관용구)", "cat": "verb", "m": "нуруугаа эргүүлэх — нүүр буруулах, орхих", "k": "관계를 끊거나 외면하다", "s": "친구마저 그에게 등을 돌리고 떠났다.", "n": 1, "d": ["승패를 가르다", "어깨를 견주다", "접전을 벌이다"]}, {"w": "등을 돌리다", "p": "(관용구)", "cat": "verb", "m": "нуруугаа эргүүлэх — нүүр буруулах, орхих", "k": "관계를 끊거나 외면하다", "s": "소비자들이 그 브랜드에 등을 돌리는 추세이다.", "n": 2, "d": ["승패를 가르다", "어깨를 견주다", "접전을 벌이다"]}, {"w": "등을 돌리다", "p": "(관용구)", "cat": "verb", "m": "нуруугаа эргүүлэх — нүүр буруулах, орхих", "k": "관계를 끊거나 외면하다", "s": "그는 모두에게 등을 돌리며 혼자가 되었다.", "n": 3, "d": ["승패를 가르다", "어깨를 견주다", "접전을 벌이다"]}, {"w": "상호", "p": "(명사)", "cat": "noun", "m": "пүүсийн нэр, худалдааны нэр", "k": "가게나 회사의 이름", "s": "새 가게의 상호를 무엇으로 할지 고민했다.", "n": 1, "d": ["주택 마련 적금", "영업", "실적"]}, {"w": "상호", "p": "(명사)", "cat": "noun", "m": "пүүсийн нэр, худалдааны нэр", "k": "가게나 회사의 이름", "s": "상호를 등록해야 사업을 시작할 수 있다.", "n": 2, "d": ["주택 마련 적금", "영업", "실적"]}, {"w": "상호", "p": "(명사)", "cat": "noun", "m": "пүүсийн нэр, худалдааны нэр", "k": "가게나 회사의 이름", "s": "그 식당은 상호를 바꾼 뒤 손님이 늘었다.", "n": 3, "d": ["주택 마련 적금", "영업", "실적"]}, {"w": "업종", "p": "(명사)", "cat": "noun", "m": "бизнесийн төрөл, салбар", "k": "사업이나 영업의 종류", "s": "요즘 인기 있는 업종을 알아보고 있다.", "n": 1, "d": ["영업", "실적", "성과급"]}, {"w": "업종", "p": "(명사)", "cat": "noun", "m": "бизнесийн төрөл, салбар", "k": "사업이나 영업의 종류", "s": "같은 업종끼리 경쟁이 치열하다.", "n": 2, "d": ["영업", "실적", "성과급"]}, {"w": "업종", "p": "(명사)", "cat": "noun", "m": "бизнесийн төрөл, салбар", "k": "사업이나 영업의 종류", "s": "그는 전혀 다른 업종으로 사업을 바꿨다.", "n": 3, "d": ["영업", "실적", "성과급"]}, {"w": "건전하다", "p": "(형용사)", "cat": "adj", "m": "эрүүл саруул, зөв төлөв (бодол, нийгэм)", "k": "생각이나 상태가 바르고 탈이 없다", "s": "건전한 소비 습관을 기르는 것이 좋다.", "n": 1, "d": ["수월하다", "팽팽하다", "용이하다"]}, {"w": "건전하다", "p": "(형용사)", "cat": "adj", "m": "эрүүл саруул, зөв төлөв (бодол, нийгэм)", "k": "생각이나 상태가 바르고 탈이 없다", "s": "그는 건전한 가치관을 가진 청년이다.", "n": 2, "d": ["수월하다", "팽팽하다", "용이하다"]}, {"w": "건전하다", "p": "(형용사)", "cat": "adj", "m": "эрүүл саруул, зөв төлөв (бодол, нийгэм)", "k": "생각이나 상태가 바르고 탈이 없다", "s": "건전하게 운영되는 기업이 오래간다.", "n": 3, "d": ["수월하다", "팽팽하다", "용이하다"]}, {"w": "견주다", "p": "(동사)", "cat": "verb", "m": "харьцуулах, зэрэгцүүлэх", "k": "둘 이상의 것을 서로 대어 보다", "s": "다른 제품과 견주어 보아도 품질이 뛰어나다.", "n": 1, "d": ["인상되다", "창업하다", "추첨하다"]}, {"w": "견주다", "p": "(동사)", "cat": "verb", "m": "харьцуулах, зэрэгцүүлэх", "k": "둘 이상의 것을 서로 대어 보다", "s": "그의 실력은 전문가와 견주어도 손색이 없다.", "n": 2, "d": ["인상되다", "창업하다", "추첨하다"]}, {"w": "견주다", "p": "(동사)", "cat": "verb", "m": "харьцуулах, зэрэгцүүлэх", "k": "둘 이상의 것을 서로 대어 보다", "s": "두 작품을 견주고 나서야 차이를 알았다.", "n": 3, "d": ["인상되다", "창업하다", "추첨하다"]}, {"w": "접전", "p": "(명사)", "cat": "noun", "m": "ширүүн өрсөлдөөн, тэнцүү тэмцэл", "k": "우열을 가리기 힘든 치열한 싸움", "s": "두 팀의 접전 끝에 승부가 갈렸다.", "n": 1, "d": ["여윳돈", "목돈", "의사"]}, {"w": "접전", "p": "(명사)", "cat": "noun", "m": "ширүүн өрсөлдөөн, тэнцүү тэмцэл", "k": "우열을 가리기 힘든 치열한 싸움", "s": "선거는 막판까지 접전이었다.", "n": 2, "d": ["여윳돈", "목돈", "의사"]}, {"w": "접전", "p": "(명사)", "cat": "noun", "m": "ширүүн өрсөлдөөн, тэнцүү тэмцэл", "k": "우열을 가리기 힘든 치열한 싸움", "s": "손에 땀을 쥐는 접전이 펼쳐졌다.", "n": 3, "d": ["여윳돈", "목돈", "의사"]}, {"w": "한 치", "p": "(명사)", "cat": "noun", "m": "нэг ч ширхэг, өчүүхэн төдий (огт)", "k": "아주 조금. 매우 적은 정도", "s": "그는 한 치의 양보도 없이 맞섰다.", "n": 1, "d": ["목돈", "의사", "재방문"]}, {"w": "한 치", "p": "(명사)", "cat": "noun", "m": "нэг ч ширхэг, өчүүхэн төдий (огт)", "k": "아주 조금. 매우 적은 정도", "s": "한 치 앞도 보이지 않는 안갯속이었다.", "n": 2, "d": ["목돈", "의사", "재방문"]}, {"w": "한 치", "p": "(명사)", "cat": "noun", "m": "нэг ч ширхэг, өчүүхэн төдий (огт)", "k": "아주 조금. 매우 적은 정도", "s": "두 팀은 한 치의 물러섬도 없이 싸웠다.", "n": 3, "d": ["목돈", "의사", "재방문"]}, {"w": "팽팽하다", "p": "(형용사)", "cat": "adj", "m": "чанга татсан; (хүч) тэнцүү, ширүүн өрсөлдөөнтэй", "k": "양쪽의 힘이 서로 비슷하여 맞서다", "s": "두 팀의 경기는 끝까지 팽팽하게 이어졌다.", "n": 1, "d": ["수월하다", "건전하다", "용이하다"]}, {"w": "팽팽하다", "p": "(형용사)", "cat": "adj", "m": "чанга татсан; (хүч) тэнцүү, ширүүн өрсөлдөөнтэй", "k": "양쪽의 힘이 서로 비슷하여 맞서다", "s": "양측의 의견이 팽팽하여 합의가 어려웠다.", "n": 2, "d": ["수월하다", "건전하다", "용이하다"]}, {"w": "팽팽하다", "p": "(형용사)", "cat": "adj", "m": "чанга татсан; (хүч) тэнцүү, ширүүн өрсөлдөөнтэй", "k": "양쪽의 힘이 서로 비슷하여 맞서다", "s": "팽팽한 긴장감 속에서 회의가 진행됐다.", "n": 3, "d": ["수월하다", "건전하다", "용이하다"]}, {"w": "당선되다", "p": "(동사)", "cat": "verb", "m": "сонгогдох, шалгарах (сонгууль/уралдаанд)", "k": "선거나 심사에서 뽑히다", "s": "그는 시장에 당선되어 큰 기대를 받았다.", "n": 1, "d": ["매진하다", "창출하다", "발목을 잡다"]}, {"w": "당선되다", "p": "(동사)", "cat": "verb", "m": "сонгогдох, шалгарах (сонгууль/уралдаанд)", "k": "선거나 심사에서 뽑히다", "s": "공모전에서 그의 작품이 당선되었다.", "n": 2, "d": ["매진하다", "창출하다", "발목을 잡다"]}, {"w": "당선되다", "p": "(동사)", "cat": "verb", "m": "сонгогдох, шалгарах (сонгууль/уралдаанд)", "k": "선거나 심사에서 뽑히다", "s": "당선된 후보가 소감을 밝혔다.", "n": 3, "d": ["매진하다", "창출하다", "발목을 잡다"]}, {"w": "손색", "p": "(명사)", "cat": "noun", "m": "дутагдал, дорддол ('손색이 없다'=огт дутахгүй)", "k": "다른 것과 비교하여 못한 점", "s": "그의 작품은 명작과 견주어도 손색이 없다.", "n": 1, "d": ["상징성", "다수", "소수"]}, {"w": "손색", "p": "(명사)", "cat": "noun", "m": "дутагдал, дорддол ('손색이 없다'=огт дутахгүй)", "k": "다른 것과 비교하여 못한 점", "s": "국산품도 외제에 손색이 없다.", "n": 2, "d": ["상징성", "다수", "소수"]}, {"w": "손색", "p": "(명사)", "cat": "noun", "m": "дутагдал, дорддол ('손색이 없다'=огт дутахгүй)", "k": "다른 것과 비교하여 못한 점", "s": "신인이지만 베테랑에 손색없는 실력이다.", "n": 3, "d": ["상징성", "다수", "소수"]}, {"w": "손에 땀을 쥐다", "p": "(관용구)", "cat": "verb", "m": "гартаа хөлс атгах — амь шохорхон ширтэх, түгшин харах", "k": "아슬아슬하여 마음이 몹시 긴장되다", "s": "관중들은 손에 땀을 쥐고 경기를 지켜봤다.", "n": 1, "d": ["발목을 잡다", "증대시키다", "등을 돌리다"]}, {"w": "손에 땀을 쥐다", "p": "(관용구)", "cat": "verb", "m": "гартаа хөлс атгах — амь шохорхон ширтэх, түгшин харах", "k": "아슬아슬하여 마음이 몹시 긴장되다", "s": "손에 땀을 쥐는 명승부가 펼쳐졌다.", "n": 2, "d": ["발목을 잡다", "증대시키다", "등을 돌리다"]}, {"w": "손에 땀을 쥐다", "p": "(관용구)", "cat": "verb", "m": "гартаа хөлс атгах — амь шохорхон ширтэх, түгшин харах", "k": "아슬아슬하여 마음이 몹시 긴장되다", "s": "결과를 기다리며 손에 땀을 쥐게 되었다.", "n": 3, "d": ["발목을 잡다", "증대시키다", "등을 돌리다"]}, {"w": "골대", "p": "(명사)", "cat": "noun", "m": "хаалганы шон, голын хүрээ", "k": "축구나 농구 등에서 골을 이루는 기둥", "s": "공이 골대를 맞고 튕겨 나왔다.", "n": 1, "d": ["소수", "원가", "인건비"]}, {"w": "골대", "p": "(명사)", "cat": "noun", "m": "хаалганы шон, голын хүрээ", "k": "축구나 농구 등에서 골을 이루는 기둥", "s": "골대 앞에서 아쉽게 골을 놓쳤다.", "n": 2, "d": ["소수", "원가", "인건비"]}, {"w": "골대", "p": "(명사)", "cat": "noun", "m": "хаалганы шон, голын хүрээ", "k": "축구나 농구 등에서 골을 이루는 기둥", "s": "슛이 골대를 살짝 빗나갔다.", "n": 3, "d": ["소수", "원가", "인건비"]}, {"w": "환호성을 지르다", "p": "(관용구)", "cat": "verb", "m": "баярын хашгираан тавих, бахдан хашгирах", "k": "기뻐서 크게 소리를 지르다", "s": "골이 들어가자 관중이 환호성을 지르며 일어섰다.", "n": 1, "d": ["등을 돌리다", "견주다", "당선되다"]}, {"w": "환호성을 지르다", "p": "(관용구)", "cat": "verb", "m": "баярын хашгираан тавих, бахдан хашгирах", "k": "기뻐서 크게 소리를 지르다", "s": "우승 소식에 모두가 환호성을 지르고 기뻐했다.", "n": 2, "d": ["등을 돌리다", "견주다", "당선되다"]}, {"w": "환호성을 지르다", "p": "(관용구)", "cat": "verb", "m": "баярын хашгираан тавих, бахдан хашгирах", "k": "기뻐서 크게 소리를 지르다", "s": "사람들은 환호성을 지르기 시작했다.", "n": 3, "d": ["등을 돌리다", "견주다", "당선되다"]}, {"w": "예년", "p": "(명사)", "cat": "noun", "m": "ердийн жил, жил бүрийн дундаж", "k": "보통의 해. 여느 해", "s": "올해는 예년보다 비가 많이 왔다.", "n": 1, "d": ["인건비", "복리 후생", "변두리"]}, {"w": "예년", "p": "(명사)", "cat": "noun", "m": "ердийн жил, жил бүрийн дундаж", "k": "보통의 해. 여느 해", "s": "예년과 비슷한 수준의 수확을 거뒀다.", "n": 2, "d": ["인건비", "복리 후생", "변두리"]}, {"w": "예년", "p": "(명사)", "cat": "noun", "m": "ердийн жил, жил бүрийн дундаж", "k": "보통의 해. 여느 해", "s": "기온이 예년에 비해 높은 편이다.", "n": 3, "d": ["인건비", "복리 후생", "변두리"]}, {"w": "고공 행진", "p": "(명사)", "cat": "noun", "m": "тэнгэр баганадсан өсөлт, өндөрт өгсөх (үнэ)", "k": "물가나 수치가 높은 수준을 계속 유지함", "s": "물가가 고공 행진을 계속하고 있다.", "n": 1, "d": ["복리 후생", "변두리", "원재료"]}, {"w": "고공 행진", "p": "(명사)", "cat": "noun", "m": "тэнгэр баганадсан өсөлт, өндөрт өгсөх (үнэ)", "k": "물가나 수치가 높은 수준을 계속 유지함", "s": "기름값이 고공 행진을 멈추지 않는다.", "n": 2, "d": ["복리 후생", "변두리", "원재료"]}, {"w": "고공 행진", "p": "(명사)", "cat": "noun", "m": "тэнгэр баганадсан өсөлт, өндөрт өгсөх (үнэ)", "k": "물가나 수치가 높은 수준을 계속 유지함", "s": "부동산 가격이 고공 행진을 이어 갔다.", "n": 3, "d": ["복리 후생", "변두리", "원재료"]}, {"w": "무릎을 꿇다", "p": "(관용구)", "cat": "verb", "m": "өвдөг сөгдөх — бууж өгөх, ялагдах", "k": "굴복하거나 항복하다", "s": "강팀도 결국 무릎을 꿇고 말았다.", "n": 1, "d": ["손에 땀을 쥐다", "환호성을 지르다", "순위를 다투다"]}, {"w": "무릎을 꿇다", "p": "(관용구)", "cat": "verb", "m": "өвдөг сөгдөх — бууж өгөх, ялагдах", "k": "굴복하거나 항복하다", "s": "그는 끝까지 싸웠지만 무릎을 꿇었다.", "n": 2, "d": ["손에 땀을 쥐다", "환호성을 지르다", "순위를 다투다"]}, {"w": "무릎을 꿇다", "p": "(관용구)", "cat": "verb", "m": "өвдөг сөгдөх — бууж өгөх, ялагдах", "k": "굴복하거나 항복하다", "s": "어떤 어려움에도 무릎을 꿇지 않았다.", "n": 3, "d": ["손에 땀을 쥐다", "환호성을 지르다", "순위를 다투다"]}, {"w": "순위를 다투다", "p": "(관용구)", "cat": "verb", "m": "байр эзлэхээр өрсөлдөх, эрэмбэлэлд тэмцэлдэх", "k": "등수를 두고 치열하게 경쟁하다", "s": "두 선수가 1위 순위를 다투고 있다.", "n": 1, "d": ["환호성을 지르다", "무릎을 꿇다", "승패를 가르다"]}, {"w": "순위를 다투다", "p": "(관용구)", "cat": "verb", "m": "байр эзлэхээр өрсөлдөх, эрэмбэлэлд тэмцэлдэх", "k": "등수를 두고 치열하게 경쟁하다", "s": "막판까지 순위를 다투는 치열한 경쟁이었다.", "n": 2, "d": ["환호성을 지르다", "무릎을 꿇다", "승패를 가르다"]}, {"w": "순위를 다투다", "p": "(관용구)", "cat": "verb", "m": "байр эзлэхээр өрсөлдөх, эрэмбэлэлд тэмцэлдэх", "k": "등수를 두고 치열하게 경쟁하다", "s": "여러 팀이 상위 순위를 다투며 접전을 펼쳤다.", "n": 3, "d": ["환호성을 지르다", "무릎을 꿇다", "승패를 가르다"]}, {"w": "승패를 가르다", "p": "(관용구)", "cat": "verb", "m": "ялалт ялагдлыг тодорхойлох/шийдэх", "k": "이기고 지는 것을 결정하다", "s": "마지막 한 골이 승패를 가르고 말았다.", "n": 1, "d": ["무릎을 꿇다", "순위를 다투다", "어깨를 견주다"]}, {"w": "승패를 가르다", "p": "(관용구)", "cat": "verb", "m": "ялалт ялагдлыг тодорхойлох/шийдэх", "k": "이기고 지는 것을 결정하다", "s": "작은 실수가 승패를 가르는 경우가 많다.", "n": 2, "d": ["무릎을 꿇다", "순위를 다투다", "어깨를 견주다"]}, {"w": "승패를 가르다", "p": "(관용구)", "cat": "verb", "m": "ялалт ялагдлыг тодорхойлох/шийдэх", "k": "이기고 지는 것을 결정하다", "s": "연장전이 결국 승패를 가르며 끝났다.", "n": 3, "d": ["무릎을 꿇다", "순위를 다투다", "어깨를 견주다"]}, {"w": "어깨를 견주다", "p": "(관용구)", "cat": "verb", "m": "мөр зэрэгцэх, эн тэнцэх", "k": "서로 비슷한 위치에서 맞서거나 비교되다", "s": "그 기업은 세계적 회사와 어깨를 견주게 되었다.", "n": 1, "d": ["순위를 다투다", "승패를 가르다", "접전을 벌이다"]}, {"w": "어깨를 견주다", "p": "(관용구)", "cat": "verb", "m": "мөр зэрэгцэх, эн тэнцэх", "k": "서로 비슷한 위치에서 맞서거나 비교되다", "s": "신생 팀이 강팀과 어깨를 견주며 선전했다.", "n": 2, "d": ["순위를 다투다", "승패를 가르다", "접전을 벌이다"]}, {"w": "어깨를 견주다", "p": "(관용구)", "cat": "verb", "m": "мөр зэрэгцэх, эн тэнцэх", "k": "서로 비슷한 위치에서 맞서거나 비교되다", "s": "이제는 선진국과 어깨를 견주는 수준이다.", "n": 3, "d": ["순위를 다투다", "승패를 가르다", "접전을 벌이다"]}, {"w": "접전을 벌이다", "p": "(관용구)", "cat": "verb", "m": "ширүүн тулаан/өрсөлдөөн өрнүүлэх", "k": "우열을 가리기 힘든 치열한 경쟁을 하다", "s": "두 팀이 막판까지 접전을 벌이고 있다.", "n": 1, "d": ["승패를 가르다", "어깨를 견주다", "회수하다"]}, {"w": "접전을 벌이다", "p": "(관용구)", "cat": "verb", "m": "ширүүн тулаан/өрсөлдөөн өрнүүлэх", "k": "우열을 가리기 힘든 치열한 경쟁을 하다", "s": "손에 땀을 쥐는 접전을 벌이는 경기였다.", "n": 2, "d": ["승패를 가르다", "어깨를 견주다", "회수하다"]}, {"w": "접전을 벌이다", "p": "(관용구)", "cat": "verb", "m": "ширүүн тулаан/өрсөлдөөн өрнүүлэх", "k": "우열을 가리기 힘든 치열한 경쟁을 하다", "s": "후보들이 치열한 접전을 벌이며 표를 모았다.", "n": 3, "d": ["승패를 가르다", "어깨를 견주다", "회수하다"]}, {"w": "금상첨화", "p": "(사자성어)", "cat": "noun", "m": "торгон дээр цэцэг нэмэх — сайн дээр улам сайжрах", "k": "좋은 일에 또 좋은 일이 더해짐", "s": "맛도 좋고 값도 싸니 금상첨화이다.", "n": 1, "d": ["도매", "원산지", "직거래"]}, {"w": "금상첨화", "p": "(사자성어)", "cat": "noun", "m": "торгон дээр цэцэг нэмэх — сайн дээр улам сайжрах", "k": "좋은 일에 또 좋은 일이 더해짐", "s": "경치도 좋은데 날씨까지 맑으니 금상첨화였다.", "n": 2, "d": ["도매", "원산지", "직거래"]}, {"w": "금상첨화", "p": "(사자성어)", "cat": "noun", "m": "торгон дээр цэцэг нэмэх — сайн дээр улам сайжрах", "k": "좋은 일에 또 좋은 일이 더해짐", "s": "실력에 운까지 따르니 그야말로 금상첨화다.", "n": 3, "d": ["도매", "원산지", "직거래"]}, {"w": "일확천금", "p": "(사자성어)", "cat": "noun", "m": "нэг дор асар их баялаг олох", "k": "단번에 큰돈을 얻음", "s": "일확천금을 노리다가 큰 빚을 졌다.", "n": 1, "d": ["원산지", "직거래", "사업체"]}, {"w": "일확천금", "p": "(사자성어)", "cat": "noun", "m": "нэг дор асар их баялаг олох", "k": "단번에 큰돈을 얻음", "s": "일확천금의 꿈은 헛된 경우가 많다.", "n": 2, "d": ["원산지", "직거래", "사업체"]}, {"w": "일확천금", "p": "(사자성어)", "cat": "noun", "m": "нэг дор асар их баялаг олох", "k": "단번에 큰돈을 얻음", "s": "그는 일확천금을 바라며 도박에 빠졌다.", "n": 3, "d": ["원산지", "직거래", "사업체"]}, {"w": "천정부지", "p": "(사자성어)", "cat": "noun", "m": "тааз мэдэхгүй өсөх — тэнгэр баганадан өсөх (үнэ)", "k": "물가 등이 한없이 높이 오름", "s": "집값이 천정부지로 치솟았다.", "n": 1, "d": ["직거래", "사업체", "각오"]}, {"w": "천정부지", "p": "(사자성어)", "cat": "noun", "m": "тааз мэдэхгүй өсөх — тэнгэр баганадан өсөх (үнэ)", "k": "물가 등이 한없이 높이 오름", "s": "기름값이 천정부지로 올라 부담이 크다.", "n": 2, "d": ["직거래", "사업체", "각오"]}, {"w": "천정부지", "p": "(사자성어)", "cat": "noun", "m": "тааз мэдэхгүй өсөх — тэнгэр баганадан өсөх (үнэ)", "k": "물가 등이 한없이 높이 오름", "s": "물가가 천정부지인 시대이다.", "n": 3, "d": ["직거래", "사업체", "각오"]}, {"w": "견물생심", "p": "(사자성어)", "cat": "noun", "m": "юм харвал авах сэтгэл төрөх", "k": "물건을 보면 갖고 싶은 욕심이 생김", "s": "견물생심이라고 막상 보니 사고 싶어졌다.", "n": 1, "d": ["사업체", "각오", "노화"]}, {"w": "견물생심", "p": "(사자성어)", "cat": "noun", "m": "юм харвал авах сэтгэл төрөх", "k": "물건을 보면 갖고 싶은 욕심이 생김", "s": "견물생심을 경계해 충동구매를 줄였다.", "n": 2, "d": ["사업체", "각오", "노화"]}, {"w": "견물생심", "p": "(사자성어)", "cat": "noun", "m": "юм харвал авах сэтгэл төрөх", "k": "물건을 보면 갖고 싶은 욕심이 생김", "s": "좋은 물건을 보면 견물생심이 생기기 마련이다.", "n": 3, "d": ["사업체", "각오", "노화"]}, {"w": "다다익선", "p": "(사자성어)", "cat": "noun", "m": "их байх тусам сайн", "k": "많으면 많을수록 더 좋음", "s": "경험은 다다익선이라 많을수록 좋다.", "n": 1, "d": ["각오", "노화", "잠재력"]}, {"w": "다다익선", "p": "(사자성어)", "cat": "noun", "m": "их байх тусам сайн", "k": "많으면 많을수록 더 좋음", "s": "자료는 다다익선이니 충분히 모으자.", "n": 2, "d": ["각오", "노화", "잠재력"]}, {"w": "다다익선", "p": "(사자성어)", "cat": "noun", "m": "их байх тусам сайн", "k": "많으면 많을수록 더 좋음", "s": "응원은 다다익선, 많을수록 힘이 난다.", "n": 3, "d": ["각오", "노화", "잠재력"]}, {"w": "소탐대실", "p": "(사자성어)", "cat": "noun", "m": "бага зүйлд шунаж их зүйлээ алдах", "k": "작은 것을 욕심내다 큰 것을 잃음", "s": "눈앞의 이익만 좇다 소탐대실하고 말았다.", "n": 1, "d": ["노화", "잠재력", "점유율"]}, {"w": "소탐대실", "p": "(사자성어)", "cat": "noun", "m": "бага зүйлд шунаж их зүйлээ алдах", "k": "작은 것을 욕심내다 큰 것을 잃음", "s": "작은 것을 아끼려다 소탐대실할 수 있다.", "n": 2, "d": ["노화", "잠재력", "점유율"]}, {"w": "소탐대실", "p": "(사자성어)", "cat": "noun", "m": "бага зүйлд шунаж их зүйлээ алдах", "k": "작은 것을 욕심내다 큰 것을 잃음", "s": "소탐대실의 어리석음을 범하지 말아야 한다.", "n": 3, "d": ["노화", "잠재력", "점유율"]}];
+
+const TOTAL=VOCAB.length;
+const MEANING_TR={"본전": {"mn": "үндсэн хөрөнгө, анхны мөнгө (ашиг алдагдалгүй)", "en": "principal, original capital (break-even amount)", "zh": "本錢、本金（不賺不賠）", "vi": "vốn gốc, tiền vốn ban đầu (hoà vốn)"}, "회수하다": {"mn": "эргүүлэн авах, буцаан цуглуулах", "en": "to recover, take back, collect back", "zh": "回收、收回", "vi": "thu hồi, lấy lại"}, "주택 마련 적금": {"mn": "орон сууц авах зорилгот хадгаламж", "en": "savings plan for buying a home", "zh": "購屋儲蓄存款", "vi": "tiền tiết kiệm định kỳ để mua nhà"}, "대폭": {"mn": "ихээхэн хэмжээгээр, эрс", "en": "greatly, drastically, by a large margin", "zh": "大幅、大大地", "vi": "(với mức độ) lớn, mạnh, đáng kể"}, "인상되다": {"mn": "(үнэ, цалин) нэмэгдэх, өсөх", "en": "(price/wage) to be raised, to rise", "zh": "（價格、薪資）上漲、調升", "vi": "(giá, lương) được tăng lên, tăng"}, "영업": {"mn": "үйл ажиллагаа, борлуулалт, бизнес", "en": "business operations, sales, trading", "zh": "營業、業務、營運", "vi": "kinh doanh, hoạt động bán hàng"}, "실적": {"mn": "бодит үр дүн, гүйцэтгэл, ажлын амжилт", "en": "actual results, performance, track record", "zh": "業績、實際成果", "vi": "thành tích, kết quả thực tế, hiệu suất"}, "성과급": {"mn": "үр дүнгийн урамшуулал, гүйцэтгэлийн нэмэгдэл", "en": "performance-based pay, bonus", "zh": "績效獎金", "vi": "tiền thưởng theo thành tích"}, "창업하다": {"mn": "бизнес эхлүүлэх, аж ахуй байгуулах", "en": "to start a business, found a company", "zh": "創業、開公司", "vi": "khởi nghiệp, lập doanh nghiệp"}, "여윳돈": {"mn": "илүүдэл мөнгө, чөлөөт мөнгө", "en": "spare money, surplus cash", "zh": "餘錢、閒錢", "vi": "tiền dư, tiền nhàn rỗi"}, "목돈": {"mn": "бөөн мөнгө, том дүнгийн мөнгө", "en": "lump sum, large sum of money", "zh": "一筆整錢、大筆款項", "vi": "khoản tiền lớn (gom một lần)"}, "의사": {"mn": "санаа зорилго, хүсэл (хийх гэсэн санаа)", "en": "intention, will (intent to do)", "zh": "意思、意願（打算）", "vi": "ý định, ý muốn"}, "추첨하다": {"mn": "сугалаа татах, шавга татах", "en": "to draw lots, hold a raffle", "zh": "抽籤、抽選", "vi": "rút thăm, bốc thăm"}, "재방문": {"mn": "дахин зочлох, дахин ирэх", "en": "revisit, coming again", "zh": "再次造訪、回訪", "vi": "ghé lại, đến lại lần nữa"}, "용이하다": {"mn": "амар хялбар, дөхөм", "en": "easy, simple to do", "zh": "容易、簡便", "vi": "dễ dàng, thuận tiện"}, "상징성": {"mn": "бэлгэдлийн чанар, бэлгэдлийн утга", "en": "symbolism, symbolic significance", "zh": "象徵性、象徵意義", "vi": "tính biểu tượng, ý nghĩa biểu tượng"}, "다수": {"mn": "олонх, олон тоо", "en": "majority, large number", "zh": "多數、很多", "vi": "đa số, số đông"}, "소수": {"mn": "цөөнх, цөөн тоо", "en": "minority, small number", "zh": "少數", "vi": "thiểu số, số ít"}, "원가": {"mn": "өртөг, анхны үнэ", "en": "cost price, prime cost", "zh": "成本、原價", "vi": "giá vốn, giá gốc"}, "인건비": {"mn": "цалин хөлсний зардал, хөдөлмөрийн зардал", "en": "labor costs, personnel expenses", "zh": "人事費、人力成本", "vi": "chi phí nhân công, chi phí lương"}, "복리 후생": {"mn": "ажилчдын халамж, нийгмийн хангамж", "en": "employee welfare and benefits", "zh": "福利（員工福利）", "vi": "phúc lợi (cho nhân viên)"}, "변두리": {"mn": "захын хороолол, хот захын зах хязгаар", "en": "outskirts, edge of a city", "zh": "市郊、邊緣地帶", "vi": "ngoại ô, vùng rìa thành phố"}, "원재료": {"mn": "түүхий эд, анхдагч материал", "en": "raw materials", "zh": "原材料、原料", "vi": "nguyên liệu thô, nguyên vật liệu"}, "임대료": {"mn": "түрээсийн төлбөр", "en": "rent, rental fee", "zh": "租金、租賃費", "vi": "tiền thuê, phí thuê"}, "실직하다": {"mn": "ажилгүй болох, ажлаа алдах", "en": "to lose one's job, become unemployed", "zh": "失業、丟掉工作", "vi": "mất việc, thất nghiệp"}, "대박": {"mn": "асар амжилт, том хожил", "en": "huge success, jackpot, big hit", "zh": "大成功、大賺、爆紅", "vi": "thành công lớn, trúng đậm"}, "소매": {"mn": "жижиглэн худалдаа", "en": "retail (selling)", "zh": "零售", "vi": "bán lẻ"}, "도매": {"mn": "бөөний худалдаа", "en": "wholesale", "zh": "批發", "vi": "bán buôn, bán sỉ"}, "원산지": {"mn": "гарал үүслийн газар, үйлдвэрлэсэн газар", "en": "place of origin, country of origin", "zh": "原產地", "vi": "xuất xứ, nơi sản xuất"}, "직거래": {"mn": "шууд худалдаа, зуучгүй арилжаа", "en": "direct trade (no middleman)", "zh": "直接交易、產地直購", "vi": "giao dịch trực tiếp (không qua trung gian)"}, "사업체": {"mn": "аж ахуйн нэгж, пүүс байгууллага", "en": "business, enterprise, firm", "zh": "企業、商號、營業單位", "vi": "cơ sở kinh doanh, doanh nghiệp"}, "각오": {"mn": "бэлэн байх шийдвэр, зориг, бэлтгэл", "en": "resolve, determination, readiness", "zh": "覺悟、決心、心理準備", "vi": "quyết tâm, sự sẵn sàng (tinh thần)"}, "매진하다": {"mn": "бүх хүчээ зориулж зүтгэх, урагшлах", "en": "to devote oneself fully, press forward", "zh": "邁進、全力以赴", "vi": "dốc hết sức, nỗ lực tiến lên"}, "노화": {"mn": "хөгшрөлт, насжилт, муудах", "en": "aging, deterioration with age", "zh": "老化、衰老", "vi": "sự lão hoá, xuống cấp theo tuổi"}, "탁월하다": {"mn": "онцгой давуу, гойд гарамгай", "en": "outstanding, excellent, superior", "zh": "卓越、出眾", "vi": "xuất sắc, vượt trội"}, "잠재력": {"mn": "далд боломж, нөөц хүч, потенциал", "en": "potential, latent power", "zh": "潛力、潛在能力", "vi": "tiềm năng, sức tiềm ẩn"}, "창출하다": {"mn": "бий болгох, шинээр бүтээж гаргах", "en": "to create, generate (something new)", "zh": "創造、創出", "vi": "tạo ra, sản sinh (cái mới)"}, "점유율": {"mn": "эзлэх хувь, зах зээлийн хувь", "en": "share, market share, occupancy rate", "zh": "佔有率、市佔率", "vi": "thị phần, tỷ lệ chiếm giữ"}, "발목을 잡다": {"mn": "хөлийн шагайнаас барих — саад болох, хойш татах", "en": "to hold (sb) back, be a hindrance", "zh": "扯後腿、拖累、絆住", "vi": "níu chân, cản trở, kéo lùi"}, "지점": {"mn": "салбар (дэлгүүр, банк г.м.)", "en": "branch (office/store)", "zh": "分店、分行", "vi": "chi nhánh"}, "궁극적": {"mn": "эцсийн, гол төгсгөлийн", "en": "ultimate, final", "zh": "最終的、終極的", "vi": "cuối cùng, tối hậu"}, "증대시키다": {"mn": "нэмэгдүүлэх, өсгөх, ихэсгэх", "en": "to increase, boost, enlarge", "zh": "增大、提升、增加", "vi": "làm tăng, gia tăng, mở rộng"}, "탐색": {"mn": "эрэл хайгуул, судлан тандах", "en": "search, exploration, probing", "zh": "探索、探查", "vi": "sự tìm kiếm, thăm dò"}, "수월하다": {"mn": "амар хялбар, төвөггүй", "en": "easy, smooth, effortless", "zh": "輕鬆、容易、順手", "vi": "dễ dàng, suôn sẻ"}, "절감": {"mn": "хэмнэлт, бууруулалт (зардал)", "en": "reduction, cutting down (costs)", "zh": "節省、削減（成本）", "vi": "sự cắt giảm, tiết kiệm (chi phí)"}, "식재료": {"mn": "хүнсний түүхий эд, хоолны орц", "en": "food ingredients", "zh": "食材", "vi": "nguyên liệu nấu ăn, thực phẩm"}, "거머리": {"mn": "хануур хорхой; (зүйрлэл) наалдсан/ховдог хүн", "en": "leech; (fig.) a clingy, persistent pest", "zh": "水蛭；（比喻）糾纏不放的人", "vi": "con đỉa; (ẩn dụ) kẻ bám dai, gây phiền"}, "의약품": {"mn": "эм тариа, эмийн бүтээгдэхүүн", "en": "medicine, pharmaceutical product", "zh": "醫藥品、藥品", "vi": "dược phẩm, thuốc men"}, "경품": {"mn": "бэлэг (худалдан авалтын), сугалааны шагнал", "en": "free gift, giveaway, prize (promotion)", "zh": "贈品、抽獎獎品", "vi": "quà tặng kèm, phần thưởng (khuyến mãi)"}, "약관": {"mn": "гэрээний нөхцөл, журмын заалт", "en": "terms and conditions (of a contract)", "zh": "條款、約款", "vi": "điều khoản (hợp đồng)"}, "개정": {"mn": "засвар, өөрчлөлт (хууль/журам)", "en": "revision, amendment (law/rules)", "zh": "修訂、修改（法規）", "vi": "sự sửa đổi, cải chính (luật/quy định)"}, "등을 돌리다": {"mn": "нуруугаа эргүүлэх — нүүр буруулах, орхих", "en": "to turn one's back on, forsake", "zh": "轉身背棄、不理會", "vi": "quay lưng lại, ngoảnh mặt"}, "상호": {"mn": "пүүсийн нэр, худалдааны нэр", "en": "trade name, business name", "zh": "商號、店名、字號", "vi": "tên cửa hàng, tên thương mại"}, "업종": {"mn": "бизнесийн төрөл, салбар", "en": "type of business, industry sector", "zh": "行業、業種", "vi": "ngành nghề, loại hình kinh doanh"}, "건전하다": {"mn": "эрүүл саруул, зөв төлөв (бодол, нийгэм)", "en": "sound, healthy, wholesome", "zh": "健全、正當", "vi": "lành mạnh, đúng đắn"}, "견주다": {"mn": "харьцуулах, зэрэгцүүлэх", "en": "to compare, measure against", "zh": "比較、相比", "vi": "so sánh, đối chiếu"}, "접전": {"mn": "ширүүн өрсөлдөөн, тэнцүү тэмцэл", "en": "close contest, neck-and-neck fight", "zh": "激戰、勢均力敵的對決", "vi": "cuộc đua sít sao, trận đấu căng thẳng"}, "한 치": {"mn": "нэг ч ширхэг, өчүүхэн төдий (огт)", "en": "an inch; (fig.) the slightest bit", "zh": "一寸；（比喻）一點點、絲毫", "vi": "một tấc; (ẩn dụ) một chút, mảy may"}, "팽팽하다": {"mn": "чанга татсан; (хүч) тэнцүү, ширүүн өрсөлдөөнтэй", "en": "taut; (forces) evenly matched, tense", "zh": "緊繃；（勢力）勢均力敵、緊張", "vi": "căng; (thế lực) ngang ngửa, căng thẳng"}, "당선되다": {"mn": "сонгогдох, шалгарах (сонгууль/уралдаанд)", "en": "to be elected, win (election/contest)", "zh": "當選、入選", "vi": "được bầu/trúng cử, được chọn"}, "손색": {"mn": "дутагдал, дорддол ('손색이 없다'=огт дутахгүй)", "en": "inferiority ('손색이 없다' = not inferior at all)", "zh": "遜色（손색이 없다＝毫不遜色）", "vi": "điểm thua kém ('손색이 없다' = không hề thua kém)"}, "손에 땀을 쥐다": {"mn": "гартаа хөлс атгах — амь шохорхон ширтэх, түгшин харах", "en": "to be on the edge of one's seat, nail-biting", "zh": "捏一把冷汗、緊張萬分", "vi": "nắm chặt tay (hồi hộp), nín thở theo dõi"}, "골대": {"mn": "хаалганы шон, голын хүрээ", "en": "goalpost, goal frame", "zh": "球門柱、球門框", "vi": "cột gôn, khung thành"}, "환호성을 지르다": {"mn": "баярын хашгираан тавих, бахдан хашгирах", "en": "to let out a cheer, shout with joy", "zh": "歡呼、發出歡呼聲", "vi": "reo hò vui sướng, hò reo"}, "예년": {"mn": "ердийн жил, жил бүрийн дундаж", "en": "an average/normal year, usual years", "zh": "往年、常年（平均）", "vi": "năm thường, mức trung bình các năm"}, "고공 행진": {"mn": "тэнгэр баганадсан өсөлт, өндөрт өгсөх (үнэ)", "en": "soaring, staying at high levels (prices)", "zh": "（物價）持續高漲、居高不下", "vi": "leo thang ở mức cao, (giá) duy trì cao ngất"}, "무릎을 꿇다": {"mn": "өвдөг сөгдөх — бууж өгөх, ялагдах", "en": "to kneel; (fig.) to surrender, give in", "zh": "下跪；（比喻）屈服、認輸", "vi": "quỳ gối; (ẩn dụ) khuất phục, chịu thua"}, "순위를 다투다": {"mn": "байр эзлэхээр өрсөлдөх, эрэмбэлэлд тэмцэлдэх", "en": "to compete for rank/placing", "zh": "爭奪名次、競爭排名", "vi": "tranh giành thứ hạng"}, "승패를 가르다": {"mn": "ялалт ялагдлыг тодорхойлох/шийдэх", "en": "to decide the outcome (win or lose)", "zh": "決定勝負", "vi": "định đoạt thắng bại"}, "어깨를 견주다": {"mn": "мөр зэрэгцэх, эн тэнцэх", "en": "to stand shoulder to shoulder, be on par", "zh": "並駕齊驅、不相上下", "vi": "sánh vai, ngang tầm"}, "접전을 벌이다": {"mn": "ширүүн тулаан/өрсөлдөөн өрнүүлэх", "en": "to wage a close contest, fight neck-and-neck", "zh": "展開激戰、激烈交鋒", "vi": "diễn ra cuộc đua quyết liệt, giành giật sít sao"}, "금상첨화": {"mn": "торгон дээр цэцэг нэмэх — сайн дээр улам сайжрах", "en": "icing on the cake; good upon good", "zh": "錦上添花", "vi": "gấm thêu thêm hoa; tốt lại càng tốt hơn"}, "일확천금": {"mn": "нэг дор асар их баялаг олох", "en": "making a fortune overnight, easy riches", "zh": "一攫千金、一夜致富", "vi": "vớ bẫm, làm giàu trong chốc lát"}, "천정부지": {"mn": "тааз мэдэхгүй өсөх — тэнгэр баганадан өсөх (үнэ)", "en": "skyrocketing (prices), with no ceiling", "zh": "（物價）飛漲不止、漫無止境", "vi": "tăng vọt không trần, (giá) leo thang không ngừng"}, "견물생심": {"mn": "юм харвал авах сэтгэл төрөх", "en": "seeing is wanting; sight breeds desire", "zh": "見物生心、見獵心喜", "vi": "thấy của thì sinh lòng tham"}, "다다익선": {"mn": "их байх тусам сайн", "en": "the more, the better", "zh": "多多益善", "vi": "càng nhiều càng tốt"}, "소탐대실": {"mn": "бага зүйлд шунаж их зүйлээ алдах", "en": "penny wise pound foolish; greed for small loses big", "zh": "小貪大失、因小失大", "vi": "tham bát bỏ mâm; tham nhỏ mất lớn"}};
+const GLOSS_TR={"агаар": {"en": "air", "zh": "空氣", "vi": "không khí"}, "агуулах": {"en": "to contain", "zh": "容納、包含", "vi": "chứa đựng"}, "ажил": {"en": "work, job", "zh": "工作、職務", "vi": "công việc"}, "алдах": {"en": "to lose", "zh": "失去", "vi": "mất, đánh mất"}, "алт": {"en": "gold", "zh": "金、黃金", "vi": "vàng"}, "амар": {"en": "easy", "zh": "容易", "vi": "dễ"}, "амжилт": {"en": "achievement", "zh": "成就、業績", "vi": "thành tích"}, "амьдрал": {"en": "life", "zh": "生活、人生", "vi": "cuộc sống"}, "амьдрах": {"en": "to live", "zh": "居住、生活", "vi": "sống, sinh sống"}, "анагаах": {"en": "to heal, medicine", "zh": "醫治、醫", "vi": "chữa trị, y"}, "асуух": {"en": "to ask", "zh": "詢問", "vi": "hỏi"}, "ахих": {"en": "to advance", "zh": "前進、晉升", "vi": "tiến lên"}, "ашиг": {"en": "benefit, profit", "zh": "利益、好處", "vi": "lợi ích"}, "байгууллага": {"en": "organization", "zh": "機構、組織、團體", "vi": "tổ chức, đơn vị"}, "байдал": {"en": "state, condition", "zh": "狀態、情況", "vi": "tình trạng, cảnh"}, "байх": {"en": "to be, exist", "zh": "在、存在", "vi": "có, tồn tại"}, "байшин": {"en": "building, house", "zh": "房屋、住宅", "vi": "nhà, toà nhà"}, "бараа": {"en": "goods", "zh": "物品、商品", "vi": "hàng hoá"}, "бизнес": {"en": "business", "zh": "事業、生意", "vi": "kinh doanh, nghề"}, "бодит": {"en": "real, actual", "zh": "實際、真實", "vi": "thực, thực tế"}, "бодол  ※'의사(醫師, эмч)'와 다른 단어": {"en": "thought ※ different word from 의사(醫師, doctor)", "zh": "想法 ※與 의사(醫師，醫生) 為不同詞", "vi": "ý nghĩ ※ khác với 의사(醫師, bác sĩ)"}, "болох": {"en": "to become", "zh": "成為、變成", "vi": "trở thành"}, "бүрэн": {"en": "complete, whole", "zh": "完整、齊全", "vi": "trọn vẹn, hoàn toàn"}, "бүтээх": {"en": "to create", "zh": "創造、製作", "vi": "tạo ra, làm"}, "бөөн": {"en": "lump, bulk", "zh": "一整筆、成堆", "vi": "cả cục, số lớn"}, "газар": {"en": "place, land", "zh": "地方、土地", "vi": "nơi, đất"}, "гаргах": {"en": "to bring out", "zh": "拿出、產出", "vi": "đưa ra, tạo ra"}, "гэрээ": {"en": "contract", "zh": "契約、合約", "vi": "hợp đồng, giao kèo"}, "давах": {"en": "to surpass", "zh": "超越", "vi": "vượt qua"}, "далд": {"en": "hidden", "zh": "隱藏、潛藏", "vi": "ẩn, tiềm ẩn"}, "дахин": {"en": "again", "zh": "再、重新", "vi": "lại, lần nữa"}, "дутах": {"en": "to be lacking", "zh": "不足、欠缺", "vi": "thiếu, kém"}, "дэлгүүр": {"en": "shop, store", "zh": "商店、店鋪", "vi": "cửa hàng"}, "дээр": {"en": "above, on", "zh": "上、在…上", "vi": "trên"}, "дээш": {"en": "upward", "zh": "向上", "vi": "lên trên"}, "дүрс": {"en": "shape, image", "zh": "形象、圖像", "vi": "hình tượng, hình"}, "жижиг": {"en": "small", "zh": "小", "vi": "nhỏ"}, "жил": {"en": "year", "zh": "年", "vi": "năm"}, "жишиг": {"en": "standard, norm", "zh": "慣例、標準", "vi": "lệ thường, chuẩn"}, "зардал": {"en": "cost, expense", "zh": "費用、開銷", "vi": "chi phí"}, "засах": {"en": "to fix, correct", "zh": "修改、修正", "vi": "sửa, chỉnh"}, "зочлох": {"en": "to visit", "zh": "拜訪、造訪", "vi": "thăm, ghé"}, "зүйл": {"en": "thing, item", "zh": "事物、項目", "vi": "điều, mục"}, "зүйл заалт  ※원래 목록의 '악관'을 '약관'으로 추정": {"en": "clause, article ※ '악관' presumed to be '약관'", "zh": "條款項目 ※原表「악관」推定為「약관」", "vi": "điều khoản ※ '악관' phỏng đoán là '약관'"}, "зөв": {"en": "right, correct", "zh": "正確、對", "vi": "đúng"}, "ирэх": {"en": "to come", "zh": "來", "vi": "đến"}, "их": {"en": "big, much", "zh": "大、多", "vi": "lớn, nhiều"}, "материал": {"en": "material", "zh": "材料", "vi": "vật liệu"}, "мэдэх": {"en": "to know", "zh": "知道、知曉", "vi": "biết"}, "мянга": {"en": "thousand", "zh": "千", "vi": "nghìn"}, "мөнгө": {"en": "money", "zh": "錢、金錢", "vi": "tiền"}, "наймаа": {"en": "trade, business", "zh": "買賣、生意", "vi": "buôn bán"}, "нэг": {"en": "one", "zh": "一", "vi": "một"}, "нэмэх": {"en": "to add", "zh": "增添、添加", "vi": "thêm"}, "нэр  ※'상호(相互, харилцан)'와 다른 단어": {"en": "name ※ different word from 상호(相互, mutual)", "zh": "名稱 ※與 상호(相互，相互的) 為不同詞", "vi": "tên ※ khác với 상호(相互, lẫn nhau)"}, "ойлгох": {"en": "to understand", "zh": "領悟、理解", "vi": "hiểu, lĩnh hội"}, "ойртох": {"en": "to approach", "zh": "靠近、接近", "vi": "tiếp cận, lại gần"}, "олон": {"en": "many", "zh": "多、眾多", "vi": "nhiều"}, "онох": {"en": "to hit (a target)", "zh": "命中、中選", "vi": "trúng, nhằm trúng"}, "орц": {"en": "ingredient", "zh": "材料、食材", "vi": "nguyên liệu"}, "сайн": {"en": "good", "zh": "好、善", "vi": "tốt, lành"}, "салаа": {"en": "branch", "zh": "分支", "vi": "nhánh, chi"}, "санаа": {"en": "idea, thought", "zh": "想法、念頭", "vi": "ý nghĩ"}, "сонгох": {"en": "to choose, elect", "zh": "選擇、挑選", "vi": "chọn, bầu"}, "сугалаа": {"en": "lottery, lot", "zh": "籤、抽籤", "vi": "thăm, xổ số"}, "сугалах": {"en": "to draw (a lot)", "zh": "抽出、抽籤", "vi": "rút (thăm)"}, "сэтгэл": {"en": "mind, heart", "zh": "心、心思", "vi": "tâm, lòng"}, "тааз": {"en": "ceiling", "zh": "天花板", "vi": "trần (nhà)"}, "татах": {"en": "to pull", "zh": "拉、牽", "vi": "kéo"}, "тоо": {"en": "number", "zh": "數、數目", "vi": "số"}, "торго": {"en": "silk", "zh": "絲、絲綢", "vi": "lụa, tơ"}, "тулаан": {"en": "battle, fight", "zh": "戰鬥、對戰", "vi": "trận chiến, đấu"}, "тэмдэг": {"en": "sign, mark", "zh": "標誌、徵兆", "vi": "dấu hiệu, biểu trưng"}, "тэнгэр": {"en": "sky, heaven", "zh": "天、天空", "vi": "trời, bầu trời"}, "түрээслэх": {"en": "to rent, lease", "zh": "出租、租賃", "vi": "cho thuê, thuê"}, "түүхий эд": {"en": "raw material", "zh": "原料、原材料", "vi": "nguyên liệu thô"}, "төлбөр": {"en": "payment, fee", "zh": "費用、款項", "vi": "phí, khoản trả"}, "төрөл": {"en": "type, kind", "zh": "種類", "vi": "loại, chủng loại"}, "төрөх": {"en": "to be born, arise", "zh": "產生、出生", "vi": "nảy sinh, sinh ra"}, "удирдах": {"en": "to manage, lead", "zh": "經營、管理", "vi": "quản lý, điều hành"}, "улам": {"en": "more", "zh": "更加、越發", "vi": "càng, thêm"}, "урагшлах": {"en": "to advance forward", "zh": "前進", "vi": "tiến tới"}, "ухаарах": {"en": "to realize", "zh": "覺悟、領悟", "vi": "giác ngộ, nhận ra"}, "хайх": {"en": "to search", "zh": "尋找、探尋", "vi": "tìm, tìm kiếm"}, "харах": {"en": "to see, look", "zh": "看、見", "vi": "nhìn, xem"}, "хишиг": {"en": "blessing, fortune", "zh": "福、福氣", "vi": "phúc, may mắn"}, "хоол": {"en": "food, meal", "zh": "食物、飯", "vi": "thức ăn, cơm"}, "хорогдуулах": {"en": "to reduce", "zh": "減少、削減", "vi": "giảm bớt"}, "хувь": {"en": "portion, rate", "zh": "比率、份額", "vi": "tỷ lệ, phần"}, "худалдах": {"en": "to sell", "zh": "賣、販售", "vi": "bán"}, "хураах": {"en": "to collect, levy", "zh": "收取、徵收", "vi": "thu, thu gom"}, "хуримтлуулах": {"en": "to accumulate", "zh": "累積、儲蓄", "vi": "tích luỹ"}, "хэмнэх": {"en": "to save, economize", "zh": "節省、節約", "vi": "tiết kiệm"}, "хэрэг": {"en": "matter, affair", "zh": "事、事情", "vi": "việc, sự"}, "хязгаар": {"en": "limit, edge", "zh": "界限、邊際", "vi": "giới hạn, ranh"}, "хүн": {"en": "person", "zh": "人", "vi": "người"}, "хүч": {"en": "power, force", "zh": "力、力量", "vi": "sức, lực"}, "хөгших": {"en": "to age, grow old", "zh": "變老、老化", "vi": "già đi"}, "хөлс": {"en": "wage, pay", "zh": "工錢、報酬", "vi": "tiền công, thù lao"}, "цалин": {"en": "salary", "zh": "薪水、薪資", "vi": "lương"}, "цэцэг": {"en": "flower", "zh": "花", "vi": "hoa"}, "цөөн": {"en": "few", "zh": "少", "vi": "ít"}, "шинж": {"en": "nature, trait", "zh": "性質、特性", "vi": "tính chất"}, "шунах": {"en": "to covet, be greedy", "zh": "貪、貪求", "vi": "tham lam"}, "шууд": {"en": "direct", "zh": "直接", "vi": "trực tiếp"}, "шүүрэх": {"en": "to snatch, grab", "zh": "攫取、抓取", "vi": "chộp, vồ"}, "эд зүйл": {"en": "goods, object", "zh": "物品、東西", "vi": "đồ vật, vật phẩm"}, "эзлэх": {"en": "to occupy", "zh": "佔有、佔據", "vi": "chiếm, chiếm giữ"}, "эм": {"en": "medicine", "zh": "藥", "vi": "thuốc"}, "эргэх": {"en": "to turn, return", "zh": "回、轉", "vi": "quay, trở"}, "эрэх": {"en": "to seek", "zh": "尋、探", "vi": "tìm kiếm"}, "эрүүл": {"en": "healthy", "zh": "健康", "vi": "khoẻ mạnh"}, "эхлүүлэх": {"en": "to start", "zh": "開始、創始", "vi": "bắt đầu, khởi"}, "эцэс": {"en": "end", "zh": "盡頭、終", "vi": "cuối, tận"}, "явах": {"en": "to go", "zh": "走、去", "vi": "đi"}, "үгүй": {"en": "not, no", "zh": "不、無", "vi": "không"}, "үйлдвэрлэх": {"en": "to produce", "zh": "生產、製造", "vi": "sản xuất"}, "үндсэн": {"en": "basic, fundamental", "zh": "根本、基本", "vi": "căn bản, gốc"}, "үндэс": {"en": "root, basis", "zh": "根源、根本", "vi": "gốc rễ, căn nguyên"}, "үнэ": {"en": "price, value", "zh": "價、價格", "vi": "giá"}, "үр дүн": {"en": "result, outcome", "zh": "成果、結果", "vi": "kết quả, thành quả"}, "үүсгэх": {"en": "to generate, create", "zh": "產生、創出", "vi": "tạo ra, khởi tạo"}, "өнгө": {"en": "color", "zh": "顏色、色", "vi": "màu sắc"}, "өндөр": {"en": "high, tall", "zh": "高", "vi": "cao"}, "өргөн": {"en": "width, broad", "zh": "幅、寬", "vi": "bề rộng, rộng"}, "өтгөн": {"en": "thick, dense", "zh": "厚、濃", "vi": "dày, đậm"}};
+const I18N={"subtitle": {"mn": "77 үг · 231 жишээ өгүүлбэр · 6급 어휘", "en": "77 words · 231 examples · Level 6 Lesson 6", "zh": "77 個單字 · 231 個例句 · 6級 第6課", "vi": "77 từ · 231 câu ví dụ · Cấp 6 Bài 6"}, "install": {"mn": "⬇ Суулгах", "en": "⬇ Install", "zh": "⬇ 安裝", "vi": "⬇ Cài đặt"}, "tab_card": {"mn": "🃏 Карт", "en": "🃏 Cards", "zh": "🃏 單字卡", "vi": "🃏 Thẻ từ"}, "tab_quiz": {"mn": "📝 MC тест", "en": "📝 MC Quiz", "zh": "📝 選擇題", "vi": "📝 Trắc nghiệm"}, "tab_fill": {"mn": "✍️ TOPIK тест", "en": "✍️ TOPIK Test", "zh": "✍️ TOPIK 測驗", "vi": "✍️ Bài TOPIK"}, "tab_list": {"mn": "📋 Жагсаалт", "en": "📋 List", "zh": "📋 清單", "vi": "📋 Danh sách"}, "stat_all": {"mn": "Нийт", "en": "Total", "zh": "全部", "vi": "Tổng"}, "stat_known": {"mn": "Мэдэх", "en": "Known", "zh": "已會", "vi": "Đã biết"}, "stat_unknown": {"mn": "Мэдэхгүй", "en": "Unknown", "zh": "不會", "vi": "Chưa biết"}, "stat_progress": {"mn": "Явц", "en": "Progress", "zh": "進度", "vi": "Tiến độ"}, "filter_all": {"mn": "Бүгд", "en": "All", "zh": "全部", "vi": "Tất cả"}, "filter_unknown": {"mn": "Мэдэхгүй", "en": "Unknown", "zh": "不會", "vi": "Chưa biết"}, "card_search_ph": {"mn": "🔍 Картаас үг хайх… (예: 본전, 대박, мөнгө…)", "en": "🔍 Search cards… (e.g. 본전, 대박, money…)", "zh": "🔍 搜尋卡片… (例：본전、대박、錢…)", "vi": "🔍 Tìm trong thẻ… (vd: 본전, 대박, tiền…)"}, "card_empty_default": {"mn": "Үг олдсонгүй", "en": "No words found", "zh": "找不到單字", "vi": "Không tìm thấy từ"}, "card_empty_sub": {"mn": "Шүүлтүүр эсвэл хайлтаа өөрчилнө үү", "en": "Try changing the filter or search", "zh": "請更改篩選或搜尋", "vi": "Hãy đổi bộ lọc hoặc từ khoá"}, "front_hint": {"mn": "Солонгос үг", "en": "Korean word", "zh": "韓語單字", "vi": "Từ tiếng Hàn"}, "tap_flip": {"mn": "👆 дарж орчуулга харах", "en": "👆 tap to see meaning", "zh": "👆 點擊查看翻譯", "vi": "👆 chạm để xem nghĩa"}, "back_hint": {"mn": "Орчуулга", "en": "Meaning", "zh": "翻譯", "vi": "Nghĩa"}, "btn_no": {"mn": "Мэдэхгүй", "en": "Don't know", "zh": "不會", "vi": "Chưa biết"}, "btn_skip": {"mn": "Алгасах", "en": "Skip", "zh": "跳過", "vi": "Bỏ qua"}, "btn_yes": {"mn": "Мэдэх", "en": "Know", "zh": "已會", "vi": "Đã biết"}, "nav_prev": {"mn": "‹ Өмнөх", "en": "‹ Prev", "zh": "‹ 上一個", "vi": "‹ Trước"}, "nav_shuffle": {"mn": "⇄ Холих", "en": "⇄ Shuffle", "zh": "⇄ 洗牌", "vi": "⇄ Trộn"}, "nav_next": {"mn": "Дараах ›", "en": "Next ›", "zh": "下一個 ›", "vi": "Tiếp ›"}, "done_card": {"mn": "Дууслаа!", "en": "Done!", "zh": "完成！", "vi": "Hoàn thành!"}, "restart": {"mn": "Дахин эхлэх", "en": "Restart", "zh": "重新開始", "vi": "Bắt đầu lại"}, "quiz_prompt": {"mn": "Зөв орчуулгыг сонго", "en": "Choose the meaning", "zh": "選擇正確翻譯", "vi": "Chọn nghĩa đúng"}, "done_quiz": {"mn": "MC тест дууслаа!", "en": "MC Quiz done!", "zh": "選擇題完成！", "vi": "Trắc nghiệm xong!"}, "retry_quiz": {"mn": "Дахин тест өгөх", "en": "Try again", "zh": "再測一次", "vi": "Làm lại"}, "fill_listen": {"mn": "🔊 Өгүүлбэр сонсох", "en": "🔊 Listen to sentence", "zh": "🔊 聽句子", "vi": "🔊 Nghe câu"}, "fill_hint_btn": {"mn": "💡 Тайлбар харах", "en": "💡 Show hint", "zh": "💡 顯示提示", "vi": "💡 Xem gợi ý"}, "fill_next": {"mn": "Дараах →", "en": "Next →", "zh": "下一題 →", "vi": "Tiếp →"}, "fill_restart": {"mn": "🔄 Дахин эхлэх", "en": "🔄 Restart", "zh": "🔄 重新開始", "vi": "🔄 Bắt đầu lại"}, "done_fill": {"mn": "TOPIK тест дууслаа!", "en": "TOPIK Test done!", "zh": "TOPIK 測驗完成！", "vi": "Bài TOPIK xong!"}, "list_search_ph": {"mn": "Үг хайх… (예: 본전, 대박, мөнгө…)", "en": "Search words… (e.g. 본전, 대박, money…)", "zh": "搜尋單字… (例：본전、대박、錢…)", "vi": "Tìm từ… (vd: 본전, 대박, tiền…)"}, "list_filter_all": {"mn": "Бүгд (77)", "en": "All (77)", "zh": "全部 (77)", "vi": "Tất cả (77)"}, "list_filter_known": {"mn": "Мэдэх", "en": "Known", "zh": "已會", "vi": "Đã biết"}, "list_filter_unknown": {"mn": "Мэдэхгүй", "en": "Unknown", "zh": "不會", "vi": "Chưa biết"}, "list_filter_new": {"mn": "Шинэ", "en": "New", "zh": "新", "vi": "Mới"}, "reset_btn": {"mn": "🗑 Бүх дэвшлийг цэвэрлэх", "en": "🗑 Clear all progress", "zh": "🗑 清除所有進度", "vi": "🗑 Xoá toàn bộ tiến độ"}, "list_empty": {"mn": "Тохирох үг олдсонгүй", "en": "No matching words", "zh": "找不到符合的單字", "vi": "Không có từ phù hợp"}, "ex_label": {"mn": "жишээ", "en": "example", "zh": "例句", "vi": "ví dụ"}, "confirm_reset": {"mn": "Бүх тэмдэглэгээ (мэдэх / мэдэхгүй) устах болно. Үргэлжлүүлэх үү?", "en": "All marks (known / unknown) will be erased. Continue?", "zh": "所有標記（已會／不會）將被清除。要繼續嗎？", "vi": "Mọi đánh dấu (đã biết / chưa biết) sẽ bị xoá. Tiếp tục?"}, "empty_unknown": {"mn": "Мэдэхгүй үг байхгүй байна. Карт дээр ✗ тэмдэглэнэ үү", "en": "No unknown words. Mark ✗ on cards first", "zh": "沒有不會的單字。請先在卡片上標記 ✗", "vi": "Không có từ chưa biết. Hãy đánh dấu ✗ trên thẻ trước"}, "meaning_label": {"mn": "Утга", "en": "Meaning", "zh": "詞義", "vi": "Nghĩa"}, "praise_hi": {"mn": "🌟 Гайхалтай!", "en": "🌟 Excellent!", "zh": "🌟 太棒了！", "vi": "🌟 Xuất sắc!"}, "praise_mid": {"mn": "👍 Сайн байна!", "en": "👍 Well done!", "zh": "👍 做得好！", "vi": "👍 Làm tốt lắm!"}, "praise_low": {"mn": "💪 Цаашид давтаарай!", "en": "💪 Keep practicing!", "zh": "💪 再多練習！", "vi": "💪 Luyện thêm nhé!"}};
+const FLAG={mn:'🇲🇳',en:'🇬🇧',zh:'🇹🇼',vi:'🇻🇳'};
+let lang=(function(){try{return localStorage.getItem('ewha6-lang')||'mn';}catch(e){return 'mn';}})();
+let theme=(function(){try{return localStorage.getItem('ewha6-theme')||'light';}catch(e){return 'light';}})();
+function tr(k){var o=I18N[k];return o?(o[lang]||o.mn):k;}
+function meaningOf(w){var m=MEANING_TR[w];return m?(m[lang]||m.mn):'';}
+function hanjaHtml(raw){return raw.split('\n').map(function(line){var i=line.indexOf('=');if(i<0)return line;var left=line.slice(0,i+1),rhs=line.slice(i+1),key=rhs.trim();if(lang==='mn')return left+rhs;var g=GLOSS_TR[key];return left+(g?g[lang]:rhs);}).join('<br>');}
+function applyLang(){document.querySelectorAll('[data-i18n]').forEach(function(el){var o=I18N[el.getAttribute('data-i18n')];if(o)el.textContent=o[lang]||o.mn;});document.querySelectorAll('[data-i18n-ph]').forEach(function(el){var o=I18N[el.getAttribute('data-i18n-ph')];if(o)el.placeholder=o[lang]||o.mn;});var ls=document.getElementById('langSel');if(ls)ls.value=lang;document.documentElement.setAttribute('lang',lang);refreshActiveViews();}
+function refreshActiveViews(){if(!document.getElementById('pg-card').classList.contains('hidden'))showFC();if(!document.getElementById('pg-list').classList.contains('hidden'))renderList();document.querySelectorAll('#q-opts .qopt').forEach(function(b){var w=b.getAttribute('data-word');if(w)b.textContent=meaningOf(w);});var fh=document.getElementById('fill-hint');var item=fillDeck[fillIdx];if(fh&&item&&fh.classList.contains('on')){fh.innerHTML='💡 '+tr('meaning_label')+': <b>'+item.k+'</b><br>'+FLAG[lang]+' '+meaningOf(item.w);}}
+function setLang(l){lang=l;try{localStorage.setItem('ewha6-lang',l);}catch(e){}applyLang();}
+function applyTheme(){document.documentElement.setAttribute('data-theme',theme);var b=document.getElementById('themeBtn');if(b)b.textContent=(theme==='dark')?'☀️':'🌙';var mt=document.querySelector('meta[name=theme-color]');if(mt)mt.setAttribute('content',theme==='dark'?'#0f172a':'#ea580c');}
+function toggleTheme(){theme=(theme==='dark')?'light':'dark';try{localStorage.setItem('ewha6-theme',theme);}catch(e){}applyTheme();}
+
+
+const STORAGE_KEY='ewha6-je6-status-v1';
+let status={};
+try{const raw=localStorage.getItem(STORAGE_KEY);if(raw)status=JSON.parse(raw)||{};}catch(e){status={};}
+function saveStatus(){try{localStorage.setItem(STORAGE_KEY,JSON.stringify(status));}catch(e){}}
+let deck=[...VOCAB], fcIdx=0, fcFlipped=false;
+let fcSetFilter='all', fcSearchTerm='';
+let qDeck=[], qIdx=0, qScore=0, qAns=false;
+let fillDeck=[], fillIdx=0, fillCorrect=0, fillAns=false;
+let lFilt='all', lSearch='';
+
+function gst(w){return status[w]||'new';}
+function sst(w,s){status[w]=s;saveStatus();updStats();}
+function updStats(){
+  const kn=Object.values(status).filter(v=>v==='known').length;
+  const uk=Object.values(status).filter(v=>v==='unknown').length;
+  document.getElementById('s-kn').textContent=kn;
+  document.getElementById('s-uk').textContent=uk;
+  document.getElementById('s-pct').textContent=Math.round(kn/TOTAL*100)+'%';
+  const rev=kn+uk;
+  document.getElementById('prog-txt').textContent=rev+'/'+TOTAL;
+  document.getElementById('pfill').style.width=(rev/TOTAL*100)+'%';
+}
+function shuf(arr){const a=[...arr];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+
+// ---- Text-to-Speech (Korean) ----
+function enc(s){return encodeURIComponent(s).replace(/'/g,'%27');}
+let koVoice=null, ttsOK=('speechSynthesis' in window);
+function pickVoice(){
+  if(!ttsOK)return;
+  try{const vs=window.speechSynthesis.getVoices()||[];
+    koVoice=vs.find(v=>v.lang==='ko-KR')||vs.find(v=>(v.lang||'').toLowerCase().indexOf('ko')===0)||null;
+  }catch(e){}
+}
+if(ttsOK){pickVoice();try{window.speechSynthesis.onvoiceschanged=pickVoice;}catch(e){}}
+function speak(text,ev){
+  if(ev&&ev.stopPropagation)ev.stopPropagation();
+  if(!ttsOK||!text)return;
+  try{window.speechSynthesis.cancel();
+    const u=new SpeechSynthesisUtterance(text);
+    u.lang='ko-KR'; if(koVoice)u.voice=koVoice; u.rate=0.9; u.pitch=1.0;
+    window.speechSynthesis.speak(u);
+  }catch(e){}
+}
+function speakEnc(e64,ev){speak(decodeURIComponent(e64),ev);}
+function speakWord(ev){if(deck[fcIdx])speak(deck[fcIdx].word,ev);}
+function speakQWord(ev){if(qDeck[qIdx])speak(qDeck[qIdx].word,ev);}
+function speakFillSent(ev){if(fillDeck[fillIdx])speak(fillDeck[fillIdx].s,ev);}
+
+function goTab(t,el){
+  document.querySelectorAll('.tab').forEach(b=>b.classList.remove('on'));
+  el.classList.add('on');
+  ['card','quiz','fill','list'].forEach(id=>document.getElementById('pg-'+id).classList.toggle('hidden',id!==t));
+  if(t==='quiz') startQ();
+  if(t==='fill') startFill();
+  if(t==='list') renderList();
+}
+
+function rebuildDeck(){
+  let base;
+  if(fcSetFilter==='s1') base=VOCAB.filter(v=>v.set===3);
+  else if(fcSetFilter==='s2') base=VOCAB.filter(v=>v.set===4);
+  else if(fcSetFilter==='uk') base=VOCAB.filter(v=>gst(v.word)==='unknown');
+  else base=[...VOCAB];
+  const t=fcSearchTerm;
+  if(t) base=base.filter(v=>v.word.toLowerCase().includes(t)||v.mongolian.toLowerCase().includes(t)||v.korean_def.toLowerCase().includes(t));
+  deck=base; fcIdx=0;
+  document.getElementById('fc-done').classList.remove('on');
+  showFC();
+}
+function setDeck(f,btn){
+  document.querySelectorAll('.fc-set').forEach(b=>b.classList.remove('on'));
+  btn.classList.add('on');
+  fcSetFilter=f;
+  rebuildDeck();
+}
+function fcSearch(v){
+  fcSearchTerm=v.toLowerCase().trim();
+  document.getElementById('fc-search-clear').classList.toggle('on',fcSearchTerm.length>0);
+  rebuildDeck();
+}
+function clearFcSearch(){
+  fcSearchTerm='';
+  document.getElementById('fc-search').value='';
+  document.getElementById('fc-search-clear').classList.remove('on');
+  rebuildDeck();
+}
+function showFC(){
+  document.getElementById('fc-done').classList.remove('on');
+  const emptyEl=document.getElementById('fc-empty');
+  const sceneEl=document.querySelector('.scene');
+  const btnsEl=document.getElementById('fc-btns');
+  const navEl=document.getElementById('fc-nav');
+  if(!deck.length){
+    emptyEl.style.display='flex'; sceneEl.style.display='none';
+    btnsEl.style.display='none'; navEl.style.display='none';
+    document.getElementById('fc-cnt').textContent='/ 0';
+    const inp=document.getElementById('fc-num-input');
+    if(inp){inp.value='';inp.max=0;}
+    if(fcSearchTerm){
+      document.getElementById('fc-empty-txt').textContent='“'+fcSearchTerm+'” — '+tr('card_empty_default');
+    } else if(fcSetFilter==='uk'){
+      document.getElementById('fc-empty-txt').textContent=tr('empty_unknown');
+    } else {
+      document.getElementById('fc-empty-txt').textContent=tr('card_empty_default');
+    }
+    return;
+  }
+  emptyEl.style.display='none'; sceneEl.style.display='';
+  navEl.style.display='';
+  if(fcIdx>=deck.length){showFCDone();return;}
+  const d=deck[fcIdx];
+  fcFlipped=false;
+  document.getElementById('fc-card').classList.remove('flip');
+  document.getElementById('fc-w').textContent=d.word;
+  document.getElementById('fc-p').textContent=d.pos;
+  document.getElementById('bk-m').textContent=meaningOf(d.word);
+  document.getElementById('bk-h').innerHTML=hanjaHtml(d.hanja);
+  document.getElementById('bk-k').textContent=d.korean_def;
+  const sentences = SENTS[d.word] || [d.example];
+  function escReg2(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');}
+  function highlightWord(sent, word){
+    let targets = [word];
+    if(word.includes(' ')){
+      targets = word.split(' ').filter(p=>p.length>1);
+    }
+    let result = sent;
+    for(const w of targets){
+      let stem=w;
+      if(w.endsWith('하다')) stem=w.slice(0,-2);
+      else if(w.endsWith('되다')) stem=w.slice(0,-2);
+      else if(w.endsWith('이다')) stem=w.slice(0,-2);
+      else if(w.length>1 && w.endsWith('다')) stem=w.slice(0,-1);
+      const esc=escReg2(stem);
+      const reg=new RegExp(esc+'[가-힣]*','g');
+      if(reg.test(result)){
+        result=result.replace(new RegExp(esc+'[가-힣]*','g'), m=>`<span class="hl">${m}</span>`);
+        break;
+      }
+    }
+    return result;
+  }
+  const exHtml = sentences.map((s,i)=>
+    `<div class="ex-sent-item"><button class="spk" onclick="speakEnc('${enc(s)}',event)" aria-label="өгүүлбэр сонсох">🔊</button><span class="ex-sent-num">${i+1}</span><span class="ex-sent-txt">${highlightWord(s, d.word)}</span></div>`
+  ).join('');
+  document.getElementById('bk-e').innerHTML=exHtml;
+  document.getElementById('fc-cnt').textContent='/ '+deck.length;
+  document.getElementById('fc-btns').style.display='none';
+  document.getElementById('fc-prev').disabled=fcIdx===0;
+  document.getElementById('fc-next').disabled=fcIdx===deck.length-1;
+  const inp=document.getElementById('fc-num-input');
+  if(inp){inp.value=fcIdx+1;inp.max=deck.length;}
+}
+function flipCard(){
+  fcFlipped=!fcFlipped;
+  document.getElementById('fc-card').classList.toggle('flip',fcFlipped);
+  if(fcFlipped) document.getElementById('fc-btns').style.display='flex';
+}
+function markFC(ok){sst(deck[fcIdx].word,ok?'known':'unknown');nextFC();}
+function nextFC(){if(fcIdx<deck.length-1){fcIdx++;showFC();}else showFCDone();}
+function prevFC(){if(fcIdx>0){fcIdx--;showFC();}}
+function shuffleFC(){deck=shuf(deck);fcIdx=0;showFC();}
+function jumpToCard(val){
+  const n=parseInt(val);
+  if(isNaN(n)||n<1||!deck.length) return;
+  fcIdx=Math.min(n,deck.length)-1;
+  document.getElementById('fc-card').classList.remove('flip');
+  fcFlipped=false;
+  document.getElementById('fc-btns').style.display='none';
+  showFC();
+}
+function showFCDone(){
+  const kn=Object.values(status).filter(v=>v==='known').length;
+  const pct=Math.round(kn/TOTAL*100);
+  const M={mn:TOTAL+' үгнээс '+kn+' үгийг мэдэж байна ('+pct+'%). Мэдэхгүй үгсийг давтаарай!',en:'You know '+kn+' of '+TOTAL+' words ('+pct+'%). Review the unknown ones!',zh:TOTAL+' 個單字中已會 '+kn+' 個（'+pct+'%）。複習不會的單字吧！',vi:'Bạn đã biết '+kn+'/'+TOTAL+' từ ('+pct+'%). Hãy ôn lại các từ chưa biết!'};
+  document.getElementById('fc-done-s').textContent=M[lang]||M.mn;
+  document.getElementById('fc-done').classList.add('on');
+}
+function restartFC(){
+  fcSetFilter='all'; fcSearchTerm='';
+  document.getElementById('fc-search').value='';
+  document.getElementById('fc-search-clear').classList.remove('on');
+  document.querySelectorAll('.fc-set').forEach(b=>b.classList.remove('on'));
+  document.querySelector('.fc-set').classList.add('on');
+  deck=[...VOCAB];fcIdx=0;
+  document.getElementById('fc-done').classList.remove('on');showFC();
+}
+
+function startQ(){
+  qDeck=shuf([...VOCAB]);qIdx=0;qScore=0;qAns=false;
+  document.getElementById('q-done').classList.remove('on');
+  document.getElementById('qbox').style.display='';
+  document.getElementById('q-opts').style.display='';
+  showQ();
+}
+function showQ(){
+  if(qIdx>=qDeck.length){
+    document.getElementById('qbox').style.display='none';
+    document.getElementById('q-opts').style.display='none';
+    document.getElementById('q-next').classList.remove('on');
+    document.getElementById('q-expl').classList.remove('on');
+    var qp=Math.round(qScore/qDeck.length*100);var qpr=qScore>=qDeck.length*.8?tr('praise_hi'):qScore>=qDeck.length*.6?tr('praise_mid'):tr('praise_low');var QM={mn:qDeck.length+' асуултаас '+qScore+' зөв! ('+qp+'%) '+qpr,en:qScore+' of '+qDeck.length+' correct! ('+qp+'%) '+qpr,zh:qDeck.length+' 題中答對 '+qScore+' 題！（'+qp+'%）'+qpr,vi:'Đúng '+qScore+'/'+qDeck.length+' câu! ('+qp+'%) '+qpr};document.getElementById('q-done-s').textContent=QM[lang]||QM.mn;
+    document.getElementById('q-done').classList.add('on');
+    return;
+  }
+  qAns=false;
+  document.getElementById('qpf').style.width=(qIdx/qDeck.length*100)+'%';
+  const c=qDeck[qIdx];
+  document.getElementById('q-w').textContent=c.word;
+  document.getElementById('q-p').textContent=c.pos;
+  document.getElementById('q-expl').classList.remove('on');
+  document.getElementById('q-next').classList.remove('on');
+  const pool=shuf(VOCAB.filter(v=>v.word!==c.word)).slice(0,3);
+  const opts=shuf([...pool,c]);
+  document.getElementById('q-opts').innerHTML=opts.map(o=>`<button class="qopt" data-word="${o.word}" onclick="ansQ('${encodeURIComponent(o.word)}','${encodeURIComponent(c.word)}',this)">${meaningOf(o.word)}</button>`).join('');
+}
+function ansQ(cho64,cor64,el){
+  if(qAns)return; qAns=true;
+  const cho=decodeURIComponent(cho64), cor=decodeURIComponent(cor64);
+  document.querySelectorAll('.qopt').forEach(b=>b.disabled=true);
+  if(cho===cor){el.classList.add('ok');qScore++;sst(cor,'known');}
+  else{el.classList.add('no');sst(cor,'unknown');document.querySelectorAll('.qopt').forEach(b=>{if(b.getAttribute('data-word')===cor)b.classList.add('ok');});}
+  const d=VOCAB.find(v=>v.word===cor);
+  document.getElementById('q-expl').innerHTML='<b>'+d.word+'</b> '+d.pos+' — '+d.korean_def+'<br><i>'+d.example+'</i>';
+  document.getElementById('q-expl').classList.add('on');
+  document.getElementById('q-next').classList.add('on');
+}
+function qNext(){qIdx++;showQ();}
+
+function startFill(){
+  fillDeck=shuf([...FILL_RAW]).slice(0,30);
+  fillIdx=0;fillCorrect=0;fillAns=false;
+  document.getElementById('fill-done').classList.remove('on');
+  document.getElementById('fill-q').style.display='';
+  document.getElementById('fill-restart').classList.remove('on');
+  showFill();
+}
+function showFill(){
+  if(fillIdx>=fillDeck.length){
+    document.getElementById('fill-q').style.display='none';
+    document.getElementById('fill-restart').classList.add('on');
+    var fp=Math.round(fillCorrect/fillDeck.length*100);var fpr=fillCorrect>=fillDeck.length*.8?tr('praise_hi'):fillCorrect>=fillDeck.length*.6?tr('praise_mid'):tr('praise_low');var FM={mn:fillDeck.length+' асуултаас '+fillCorrect+' зөв! ('+fp+'%) '+fpr,en:fillCorrect+' of '+fillDeck.length+' correct! ('+fp+'%) '+fpr,zh:fillDeck.length+' 題中答對 '+fillCorrect+' 題！（'+fp+'%）'+fpr,vi:'Đúng '+fillCorrect+'/'+fillDeck.length+' câu! ('+fp+'%) '+fpr};document.getElementById('fill-done-s').textContent=FM[lang]||FM.mn;
+    document.getElementById('fill-done').classList.add('on');
+    return;
+  }
+  fillAns=false;
+  const item=fillDeck[fillIdx];
+  document.getElementById('fill-ptxt').textContent=(fillIdx+1)+' / '+fillDeck.length;
+  document.getElementById('fill-sc').textContent='✓ '+fillCorrect+' / '+fillIdx;
+  document.getElementById('fill-next').style.display='none';
+  document.getElementById('fill-hint').classList.remove('on');
+  const catLabel={'noun':'명사류','verb':'동사류','adj':'형용사류','adv':'부사류','det':'관형사류'}[item.cat]||item.cat;
+  document.getElementById('fill-meta').innerHTML='<span class="fill-pos">'+item.p+'</span><span class="fill-cat-badge">'+catLabel+' 중에서</span><span class="fill-num">'+item.n+'/3번째</span>';
+  const sent=item.s;
+  function escReg(s){return s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&');}
+  function findAndBlank(word,sentence){
+    let stem=word;
+    if(word.endsWith('하다')) stem=word.slice(0,-2);
+    else if(word.endsWith('되다')) stem=word.slice(0,-2);
+    else if(word.endsWith('이다')) stem=word.slice(0,-2);
+    else if(word.endsWith('다')) stem=word.slice(0,-1);
+    const escStem=escReg(stem);
+    const reg=new RegExp(escStem+'[가-힣]*');
+    const m=sentence.match(reg);
+    if(m&&m[0].length>=stem.length&&m[0].length<=word.length+8){
+      return {form:m[0],display:sentence.replace(reg,'<span class="blank" id="bl">______</span>')};
+    }
+    const bi=sentence.indexOf(word);
+    if(bi>=0){
+      let ei=bi+word.length;
+      while(ei<sentence.length&&/[가-힣]/.test(sentence[ei])&&ei-bi<word.length+6) ei++;
+      return {form:sentence.slice(bi,ei),display:sentence.slice(0,bi)+'<span class="blank" id="bl">______</span>'+sentence.slice(ei)};
+    }
+    return {form:word,display:'<span class="blank" id="bl">______</span> — '+sentence};
+  }
+  const {form:foundForm,display:displaySent}=findAndBlank(item.w,sent);
+  document.getElementById('fill-q').dataset.form=foundForm;
+  document.getElementById('fill-sent').innerHTML=displaySent;
+  document.getElementById('fill-hint').innerHTML='💡 '+tr('meaning_label')+': <b>'+item.k+'</b><br>'+FLAG[lang]+' '+meaningOf(item.w);
+  const opts=shuf([item.w,...item.d.slice(0,3)]);
+  document.getElementById('fill-ch').innerHTML=opts.map(o=>`<button class="fill-ch" onclick="ansFill('${encodeURIComponent(o)}','${encodeURIComponent(item.w)}',this)">${o}</button>`).join('');
+}
+function ansFill(cho64,cor64,el){
+  if(fillAns)return; fillAns=true;
+  const cho=decodeURIComponent(cho64), cor=decodeURIComponent(cor64);
+  document.querySelectorAll('.fill-ch').forEach(b=>b.disabled=true);
+  const bl=document.getElementById('bl');
+  const actualForm=document.getElementById('fill-q').dataset.form||cor;
+  if(cho===cor){el.classList.add('ok');fillCorrect++;sst(cor,'known');}
+  else{el.classList.add('no');sst(cor,'unknown');document.querySelectorAll('.fill-ch').forEach(b=>{if(b.textContent===cor)b.classList.add('ok');});}
+  if(bl){bl.textContent=actualForm;bl.classList.add('rev');}
+  document.getElementById('fill-hint').classList.add('on');
+  document.getElementById('fill-next').style.display='block';
+}
+function showHint(){document.getElementById('fill-hint').classList.add('on');}
+function nextFill(){fillIdx++;showFill();}
+
+function onSrch(v){lSearch=v.toLowerCase().trim();renderList();}
+function listFilt(f,btn){
+  lFilt=f;
+  document.querySelectorAll('.fb').forEach(b=>b.classList.remove('on'));
+  if(btn)btn.classList.add('on');
+  renderList();
+}
+function renderList(){
+  let items=VOCAB;
+  if(lFilt==='known') items=items.filter(v=>gst(v.word)==='known');
+  else if(lFilt==='unknown') items=items.filter(v=>gst(v.word)==='unknown');
+  else if(lFilt==='new') items=items.filter(v=>gst(v.word)==='new');
+  else if(lFilt==='s1') items=items.filter(v=>v.set===3);
+  else if(lFilt==='s2') items=items.filter(v=>v.set===4);
+  if(lSearch) items=items.filter(v=>v.word.toLowerCase().includes(lSearch)||v.mongolian.toLowerCase().includes(lSearch)||v.korean_def.toLowerCase().includes(lSearch));
+  document.getElementById('wlist').innerHTML=items.map(d=>{
+    const s=gst(d.word);
+    const cls=s==='known'?'known':s==='unknown'?'unknown':'';
+    const icon=s==='known'?'✓':s==='unknown'?'✗':'';
+    const ws=SENTS[d.word]||[];
+    const exHtml=ws.map((sent,i)=>`<div class="ex-item"><div class="ex-num">${i+1}번째 예문 <button class="spk" onclick="speakEnc('${enc(sent)}',event)" aria-label="өгүүлбэр сонсох">🔊</button></div><div class="ex-sent">${sent}</div></div>`).join('');
+    const safeId='wi_'+d.word.replace(/[^a-zA-Z0-9가-힣]/g,'_');
+    return `<div class="wi ${cls}" id="${safeId}">
+      <div class="wi-head" onclick="toggleWI('${safeId}')">
+        <div class="wi-wc"><div class="wi-word">${d.word} <button class="spk" onclick="speakEnc('${enc(d.word)}',event)" aria-label="дуудлага сонсох">🔊</button></div><div class="wi-pos">${d.pos}</div></div>
+        <div class="wi-ic"><div class="wi-mong">${meaningOf(d.word)}</div><div class="wi-kdef">${d.korean_def}</div></div>
+        <div class="wi-st ${cls}" onclick="event.stopPropagation();cycleWI('${encodeURIComponent(d.word)}',this)">${icon}</div>
+      </div>
+      <div class="wi-body">
+        <div class="wi-hanja">📖 ${hanjaHtml(d.hanja)}</div>
+        <div class="ex-list">${exHtml}</div>
+      </div>
+    </div>`;
+  }).join('')||'<div style="text-align:center;padding:2rem;color:var(--muted)">'+tr('list_empty')+'</div>';
+}
+function toggleWI(id){
+  const wi=document.getElementById(id);
+  const isOpen=wi.classList.contains('open');
+  document.querySelectorAll('.wi.open').forEach(w=>w.classList.remove('open'));
+  if(!isOpen) wi.classList.add('open');
+}
+function cycleWI(w64,iconEl){
+  const w=decodeURIComponent(w64);
+  const s=gst(w), next=s==='new'?'known':s==='known'?'unknown':'new';
+  sst(w,next);
+  const cls=next==='known'?'known':next==='unknown'?'unknown':'';
+  iconEl.className='wi-st '+(cls||'');
+  iconEl.textContent=next==='known'?'✓':next==='unknown'?'✗':'';
+  const wi=iconEl.closest('.wi');
+  wi.className='wi '+(cls||'');
+}
+
+function resetProgress(){
+  if(!confirm(tr('confirm_reset'))) return;
+  status={};saveStatus();updStats();renderList();
+  if(fcSetFilter==='uk') rebuildDeck();
+}
+
+showFC();
+updStats();
+applyTheme();
+applyLang();
+
+// ---- PWA: service worker + install prompt ----
+if('serviceWorker' in navigator){
+  window.addEventListener('load',()=>{navigator.serviceWorker.register('service-worker.js').catch(()=>{});});
+}
+let deferredPrompt=null;
+window.addEventListener('beforeinstallprompt',(e)=>{
+  e.preventDefault();deferredPrompt=e;
+  const b=document.getElementById('installBtn');if(b)b.style.display='inline-flex';
+});
+function doInstall(){
+  if(!deferredPrompt)return;
+  deferredPrompt.prompt();
+  deferredPrompt.userChoice.finally(()=>{deferredPrompt=null;const b=document.getElementById('installBtn');if(b)b.style.display='none';});
+}
+window.addEventListener('appinstalled',()=>{const b=document.getElementById('installBtn');if(b)b.style.display='none';});</script>
+</body>
+</html>
